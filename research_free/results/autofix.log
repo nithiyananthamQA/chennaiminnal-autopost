@@ -1,3 +1,67 @@
-17:10:35 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-17:10:39 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-17:10:40 0 held news to fix: []
+21:05:53 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+21:05:56 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+21:05:57 1 held news to fix: ['RN-361']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Reel script says the land 'has been recovered' (மீட்கப்பட்டுள்ளது) in the first sentence, which is roughly supported, but slide 3 'இடிப்புப் பணிகள் முழுமையாக நிறைவு பெற்றன' (demolition work fully completed) is not stated in the article
+  Slide 2 line 'இந்து சமய அறநிலையத்துறை அதிகாரிகள், காவல்துறையினர், மின்' is a truncated, ungrammatical sentence with no clear meaning
+  Slide 1 says the building was 'இடித்து' by the municipal corporation's demand, but the reel script says the demolition was in the presence of officials, which is fine; however the reel script states the building 'இருந்தது' (was) while the article says the building was demolished and brought under temple control, so the 'நடவடிக்கை எடுக்கப்பட்டது' (action was taken) line is an unsupported paraphrase of the sequence
+  Caption describes the officials as 'இணை ஆணையர் ராமு அறிவுறுத்தல்படி உதவி ஆணையர் புவனேஸ்வரி...' - the article says the demolition was done on instruction of Joint Commissioner Ramu with Assistant Commissioner Buvaneswari present; the reel script attributes the demolition only to 'நடவடிக்கை' and omits that the demolition was carried out by the officials, a minor mismatch
+  Reel script does not mention that the demolition was done by a pokleen machine in the presence of officials and that the land was brought under the temple's control in a clear single fact; the slide 'இடிக்கப்பட்ட கட்டிடம் கோயில் வசம் கொண்டு வரப்பட்டது' conflates the demolished building with the land under temple control
+attempt 1 groq/qwen/qwen3.8-27b: 5 problems
+  fact-check: Reel script says the land 'has been recovered' (மீட்கப்பட்டுள்ளது) in the first sentence, which is roughly supported, but slide 3 'இடிப்புப் பணிகள் முழுமையாக நிறைவு பெற்றன' (demolition work fully completed) is not stated in the article
+  fact-check: Slide 2 line 'இந்து சமய அறநிலையத்துறை அதிகாரிகள், காவல்துறையினர், மின்' is a truncated, ungrammatical sentence with no clear meaning
+  fact-check: Slide 1 says the building was 'இடித்து' by the municipal corporation's demand, but the reel script says the demolition was in the presence of officials, which is fine; however the reel script states the building 'இருந்தது' (was) while the article says the building was demolished and brought under temple control, so the 'நடவடிக்கை எடுக்கப்பட்டது' (action was taken) line is an unsupported paraphrase of the sequence
+  fact-check: Caption describes the officials as 'இணை ஆணையர் ராமு அறிவுறுத்தல்படி உதவி ஆணையர் புவனேஸ்வரி...' - the article says the demolition was done on instruction of Joint Commissioner Ramu with Assistant Commissioner Buvaneswari present; the reel script attributes the demolition only to 'நடவடிக்கை' and omits that the demolition was carried out by the officials, a minor mismatch
+  fact-check: Reel script does not mention that the demolition was done by a pokleen machine in the presence of officials and that the land was brought under the temple's control in a clear single fact; the slide 'இடிக்கப்பட்ட கட்டிடம் கோயில் வசம் கொண்டு வரப்பட்டது' conflates the demolished building with the land under temple control
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'தண்டையார்பேட்டை', e.g. 'தண்டையார்பேட்டை: ...' or 'தண்டையார்பேட்டை-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  The headline and reel_script claim the land was 'recovered' (மீட்பு/மீட்கப்பட்டுள்ளது), but the article states the dilapidated building was demolished and the site was brought into the temple's possession (கோயில் வசம் கொண்டு வரப்பட்டது); the article does not use the term 'recovery' or imply the land was previously lost or seized.
+  The reel_script states 'Kavalathuraignarum Min Vaariyathinrum udanirundhargal' (Police and Electricity Board were present), which is grammatically awkward and unclear in Tamil; the article lists them as present officials (முன்னிலையில்) alongside others, not just 'present' in a vague sense.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The headline and reel_script claim the land was 'recovered' (மீட்பு/மீட்கப்பட்டுள்ளது), but the article states the dilapidated building was demolished and the site was brought into the temple's possession (கோயில் வசம் கொண்டு வரப்பட்டது); the article does not use the term 'recovery' or imply the land was previously lost or seized.
+  fact-check: The reel_script states 'Kavalathuraignarum Min Vaariyathinrum udanirundhargal' (Police and Electricity Board were present), which is grammatically awkward and unclear in Tamil; the article lists them as present officials (முன்னிலையில்) alongside others, not just 'present' in a vague sense.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption copies the article word for word (18 words in a row, 25% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1763. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+21:06:50 RN-361 FIXED - posts with the corrected text: பூக்கடை வரதராஜ பெருமாள் கோயிலுக்கு சொந்தமான பழுதடைந்த கட்டிடம் இடித்து அகற்றம், 
