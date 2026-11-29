@@ -1,6 +1,6 @@
-05:06:23 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:06:25 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:06:27 2 held news to fix: ['RN-370', 'RN-372']
+09:05:27 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:05:31 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:05:32 1 held news to fix: ['RN-370']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -19,82 +19,33 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (3s)
-attempt 1 groq/qwen/qwen3.8-27b: 8 problems
-  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
-  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 10 problems
-  reel_script copies the article word for word (15 words in a row, 39% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
-  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார்,»
-  stray Tamil sign 'ா' after 'ு' in «்பத்துார்,»
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption's 'Ambattur toddler trapped in room rescued by fire fighters | Chennai news' English line is not part of the fixed footer and is not an issue in itself, but the reel_script says Ganesh 'with his wife and daughter was in the house' and the article only says he lives with wife and daughter, which is consistent; however the article does not mention the daughter being 'trapped' by Ganesh's wife specifically, so no problem there.
-  The reel_script says the girl's age is 'இரண்டு வயது' and the slide says '2 வயது' - consistent, no problem.
-  The slides_spec line 'சிறுமி பயத்தில் அழுதார்' and 'கணேஷ், 34 வயது, குடும்பத்துடன் வசிக்கிறார்' are supported by the article.
-  The slides_spec loc field and headline are accurate; the tamil_headline says 'வீட்டு அறைக்குள்' which matches the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption's 'Ambattur toddler trapped in room rescued by fire fighters | Chennai news' English line is not part of the fixed footer and is not an issue in itself, but the reel_script says Ganesh 'with his wife and daughter was in the house' and the article only says he lives with wife and daughter, which is consistent; however the article does not mention the daughter being 'trapped' by Ganesh's wife specifically, so no problem there.
-  fact-check: The reel_script says the girl's age is 'இரண்டு வயது' and the slide says '2 வயது' - consistent, no problem.
-  fact-check: The slides_spec line 'சிறுமி பயத்தில் அழுதார்' and 'கணேஷ், 34 வயது, குடும்பத்துடன் வசிக்கிறார்' are supported by the article.
-  fact-check: The slides_spec loc field and headline are accurate; the tamil_headline says 'வீட்டு அறைக்குள்' which matches the article.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script's opening line says the girl was trapped 'தானியங்கி கதவில்' (in an automatic door), which mischaracterizes the event; the article says she was trapped in a room whose automatic door locked from inside, not that she was caught in the door itself.
-  The reel_script says the father 'கணேஷ்' informed the fire station because the door could not be opened, but the article says he called the fire station after failing to open the door; the reel omits that the parents were also trapped in the room, which the draft states only at the end.
-  The reel_script describes the parents as 'தம்பதியையும்' rescued, but the article says the parents were trapped in the bedroom with the girl's door situation; the draft also mixes the description so that the 'மனைவி' is omitted from the rescued list, a detail not clearly stated in the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script's opening line says the girl was trapped 'தானியங்கி கதவில்' (in an automatic door), which mischaracterizes the event; the article says she was trapped in a room whose automatic door locked from inside, not that she was caught in the door itself.
-  fact-check: The reel_script says the father 'கணேஷ்' informed the fire station because the door could not be opened, but the article says he called the fire station after failing to open the door; the reel omits that the parents were also trapped in the room, which the draft states only at the end.
-  fact-check: The reel_script describes the parents as 'தம்பதியையும்' rescued, but the article says the parents were trapped in the bedroom with the girl's door situation; the draft also mixes the description so that the 'மனைவி' is omitted from the rescued list, a detail not clearly stated in the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-05:07:12 RN-370 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The reel_script's opening line says the girl was trapped 'தானியங்கி கதவில்' (in an automatic door), which mischaracterizes the event; fact-check: The reel_scrip
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script writes ages as newspaper shorthand (பள்ளங்களும், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
-  hl1 (the first headline on screen) must name the place 'சென்னை மாநகராட்சி', e.g. 'சென்னை மாநகராட்சி: ...' or 'சென்னை மாநகராட்சி-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 148 ('சென்னையில் மழையால் சேதமடைந்த சாலைகளைச் சீரமைக்க பல கோடி ரூபா'); 11,645 ('இதையடுத்து, உட்புறச் சாலைகளில் 11,645 இடங்களிலும், போக்குவரத'); 2,494 ('இதையடுத்து, உட்புறச் சாலைகளில் 11,645 இடங்களிலும், போக்குவரத')
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  caption has letters of another script (്) - write only Tamil (and English names)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning (34); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  letters of another script inside Tamil words: ് - write every word only in Tamil letters
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7,393 ('கடந்த அக்டோபா் மாதத்தில் மட்டும் உட்புறச் சாலைகளில் 7,393 பள'); 1,910 ('கடந்த அக்டோபா் மாதத்தில் மட்டும் உட்புறச் சாலைகளில் 7,393 பள')
+  reel_script copies the article word for word (15 words in a row, 35% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  slides_spec 'எப்படி மீட்பு?' says the fire fighters broke/forced the door open (கதவை உடைத்து), but the article only says they opened the door (கதவை திறந்து)
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'சென்னை மாநகராட்சி', e.g. 'சென்னை மாநகராட்சி: ...' or 'சென்னை மாநகராட்சி-இல் ...' - viewers share news of their own area
+  fact-check: slides_spec 'எப்படி மீட்பு?' says the fire fighters broke/forced the door open (கதவை உடைத்து), but the article only says they opened the door (கதவை திறந்து)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-05:07:45 RN-372 FIXED - posts with the corrected text: சென்னையில் ரூ.21 கோடியில் சாலை சீரமைப்பு: மாநகராட்சி அலுவலகம் அருகிலேயே சீரமைக்க
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1811. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+09:06:24 RN-370 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - fact-check: slides_spec 'எப்படி மீட்பு?' says the fire fighters broke/forced the door open (கதவை உடைத்து), but the article only says they opened the door (கதவை திறந்து)
