@@ -82,6 +82,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-30 | `b4d9aac` | Same code as Kovai Minnal a9f918cba A ticked story never skips the power-cut day, and never posts after 30 hours (Chennai RN-367) |
+| 2026-11-30 | `a41b887` | powercut: notices written |
+| 2026-11-30 | `c806e1b` | powercut: notices written |
+| 2026-11-30 | `b820bfa` | facebook RN-412 |
+| 2026-11-30 | `4328070` | facebook RN-367 |
+| 2026-11-30 | `b601c01` | facebook RN-413 |
+| 2026-11-30 | `f46a6f5` | facebook RN-411 |
+| 2026-11-30 | `3e754f7` | facebook RN-410 |
+| 2026-11-30 | `a65ec17` | pick: written and posted |
+| 2026-11-30 | `cfa8494` | pick: picked news saved |
+| 2026-11-30 | `244403a` | pick: picked news saved |
+| 2026-11-30 | `d3de869` | pick: list sent |
+| 2026-11-30 | `f1fabb1` | powercut: notices written |
 | 2026-11-30 | `360e31e` | Same code as Kovai Minnal 8c47366ad Power-cut pages: own storage on R2 instead of Cloudinary, cleaned every day |
 | 2026-11-30 | `b7c6ce4` | powercut: notices written |
 | 2026-11-30 | `1d1f69b` | comments: normal comments recorded (not e-mailed) |
@@ -99,17 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-30 | `a7975fe` | pick: written and posted |
 | 2026-11-30 | `2ba4d28` | pick: picked news saved |
 | 2026-11-30 | `49b569e` | pick: picked news saved |
-| 2026-11-30 | `1fa3c29` | pick: list sent |
-| 2026-11-30 | `d02cf18` | powercut: notices written |
-| 2026-11-30 | `7c75ab7` | powercut: notices written |
-| 2026-11-30 | `dc967a4` | comments: normal comments recorded (not e-mailed) |
-| 2026-11-30 | `baecb6a` | powercut: notices written |
-| 2026-11-30 | `b14472f` | pick: written and posted |
-| 2026-11-30 | `baabf37` | facebook RN-402 |
-| 2026-11-30 | `a307bd6` | powercut: notices written |
-| 2026-11-30 | `8ef4b67` | comments: normal comments recorded (not e-mailed) |
-| 2026-11-30 | `4d0a845` | goldrate posted |
-| 2026-11-30 | `bc2efb9` | facebook RN-401 |
-| 2026-11-30 | `00a2a18` | facebook RN-404 |
-| 2026-11-30 | `cf4af72` | facebook RN-405 |
 <!-- recent-changes:end -->
