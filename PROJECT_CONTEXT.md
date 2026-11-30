@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-27 | `fb4af00` | powercut: notices written |
-| 2026-11-27 | `4b06eb9` | powercut: notices written |
-| 2026-11-27 | `1f10e61` | pick: written and posted |
-| 2026-11-27 | `e1dd7d6` | facebook RN-327 |
-| 2026-11-27 | `2da78e9` | goldrate posted |
-| 2026-11-27 | `1db037d` | facebook RN-324 |
-| 2026-11-27 | `d44cca5` | facebook RN-328 |
-| 2026-11-27 | `56644b0` | facebook RN-302 |
-| 2026-11-27 | `88defa0` | facebook RN-325 |
-| 2026-11-27 | `6056747` | pick: picked news saved |
-| 2026-11-27 | `bb4eb23` | pick: picked news saved |
-| 2026-11-27 | `77975a7` | pick: list sent |
-| 2026-11-27 | `bf728c7` | powercut: notices written |
-| 2026-11-27 | `21dec84` | facebook RN-321 |
-| 2026-11-27 | `b3d2e81` | facebook RN-318 |
-| 2026-11-27 | `3d018da` | powercut: notices written |
-| 2026-11-27 | `d238467` | facebook RN-317 |
-| 2026-11-27 | `3200db1` | facebook RN-310 |
-| 2026-11-27 | `ce1773d` | powercut: notices written |
-| 2026-11-27 | `281adcb` | facebook RN-311 |
-| 2026-11-27 | `6f98ba4` | facebook RN-277 |
-| 2026-11-27 | `9ecc95b` | facebook RN-322 |
-| 2026-11-27 | `50d3be9` | facebook RN-323 |
-| 2026-11-27 | `f0289a5` | facebook RN-319 |
-| 2026-11-27 | `00a6550` | facebook RN-320 |
-| 2026-11-27 | `a70023a` | facebook RN-315 |
-| 2026-11-27 | `9770b5a` | powercut: notices written |
-| 2026-11-26 | `46ffcc0` | pick: written and posted |
-| 2026-11-26 | `aa2c17f` | pick: picked news saved |
-| 2026-11-26 | `cb4db3f` | pick: picked news saved |
+| 2026-11-30 | `360e31e` | Same code as Kovai Minnal 8c47366ad Power-cut pages: own storage on R2 instead of Cloudinary, cleaned every day |
+| 2026-11-30 | `b7c6ce4` | powercut: notices written |
+| 2026-11-30 | `1d1f69b` | comments: normal comments recorded (not e-mailed) |
+| 2026-11-30 | `1f961ec` | facebook RN-409 |
+| 2026-11-30 | `82b1022` | Same code as Kovai Minnal 5dbb9cc46 GitHub safety: the next posting check starts only when something can post |
+| 2026-11-30 | `bea348b` | Same code as Kovai Minnal 2e50d11b6 Power-cut pages: one Apps Script and one AI set; Tiruvallur is a power-cut page |
+| 2026-11-30 | `52f70de` | facebook RN-407 |
+| 2026-11-30 | `e6f2496` | Same code as Kovai Minnal 6b425b09d Power cuts: the late-notice check judges the day the notice's title says |
+| 2026-11-30 | `1d74123` | facebook RN-408 |
+| 2026-11-30 | `5f08d76` | facebook RN-406 |
+| 2026-11-30 | `e64879d` | Same code as Kovai Minnal 66c2a0e41 Power cuts are never missed: a held notice is rewritten in every check (owner 30 Nov: "fix the salem") |
+| 2026-11-30 | `819b524` | powercut: notices written |
+| 2026-11-30 | `4771ad3` | powercut: notices written |
+| 2026-11-30 | `6718fef` | powercut: notices written |
+| 2026-11-30 | `a7975fe` | pick: written and posted |
+| 2026-11-30 | `2ba4d28` | pick: picked news saved |
+| 2026-11-30 | `49b569e` | pick: picked news saved |
+| 2026-11-30 | `1fa3c29` | pick: list sent |
+| 2026-11-30 | `d02cf18` | powercut: notices written |
+| 2026-11-30 | `7c75ab7` | powercut: notices written |
+| 2026-11-30 | `dc967a4` | comments: normal comments recorded (not e-mailed) |
+| 2026-11-30 | `baecb6a` | powercut: notices written |
+| 2026-11-30 | `b14472f` | pick: written and posted |
+| 2026-11-30 | `baabf37` | facebook RN-402 |
+| 2026-11-30 | `a307bd6` | powercut: notices written |
+| 2026-11-30 | `8ef4b67` | comments: normal comments recorded (not e-mailed) |
+| 2026-11-30 | `4d0a845` | goldrate posted |
+| 2026-11-30 | `bc2efb9` | facebook RN-401 |
+| 2026-11-30 | `00a2a18` | facebook RN-404 |
+| 2026-11-30 | `cf4af72` | facebook RN-405 |
 <!-- recent-changes:end -->
