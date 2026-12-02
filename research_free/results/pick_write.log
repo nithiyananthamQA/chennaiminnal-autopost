@@ -1,6 +1,14 @@
-writing [N]: மது போதையில் பெண்ணிடம் அத்துமீறல்: தலைமைக் காவலா் பணியிடை நீ
+writing [N]: சென்னை ஐகோர்ட்டு, மதுரை கிளைக்கு அடுத்த ஆண்டு 70 நாட்கள் விட
+writing [N]: பழநி கோயிலுக்கு சொந்தமான ரூ.100 கோடி நிலம் மோசடி: அதிகாரிகள்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,278 +19,219 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: மாடியில் இருந்து விழுந்த எலக்ட்ரீஷியன் உயிரிழப்பு
-writing [N]: கார் மீது ஸ்கூட்டர் மோதி ஒருவர் பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (6s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The slides_spec 'loc' and the first slide describe the officer as working at an 'அண்ணா சாலை போக்குவரத்து அலுவலகம்' (Anna Salai traffic office), while the article says 'போக்குவரத்து அமலாக்கப்பிரிவு காவல் நிலையம்' (traffic enforcement police station); the slide wording is a different place name than the article gives.
-  The reel_script says the officer was 'பேருந்து நிறுத்தத்தில் நின்ற ஒரு பெண்ணிடம்' - the article says the woman was standing at a bus stop, which matches, but the reel_script omits that the misconduct was reported by complaint to senior officials as a case initiated before the inquiry; this is minor and consistent.
-  The caption and slides refer to the officer as 'சென்னை காவலர்' and the English line in the caption says 'Chennai police inspector', which is not in the article: the article says தலைமைக் காவலர் (head constable), not inspector.
-  The caption's posting-date-independent line 'நாள்: கடந்த திங்கள்கிழமை (சம்பவம்)' is fine, but the reel_script's headline text in slide 2 'பணியிடை நீக்கம் உத்தரவு' is acceptable; however the slide 'சம்பவம்' line 'மதுபோதையில் இருந்த அவர் பேருந்து நிறுத்தத்தில் நின்ற' is cut mid-sentence and ungrammatical with no clear meaning.
-attempt 1 groq/qwen/qwen3.8-27b: 4 problems
-  fact-check: The slides_spec 'loc' and the first slide describe the officer as working at an 'அண்ணா சாலை போக்குவரத்து அலுவலகம்' (Anna Salai traffic office), while the article says 'போக்குவரத்து அமலாக்கப்பிரிவு காவல் நிலையம்' (traffic enforcement police station); the slide wording is a different place name than the article gives.
-  fact-check: The reel_script says the officer was 'பேருந்து நிறுத்தத்தில் நின்ற ஒரு பெண்ணிடம்' - the article says the woman was standing at a bus stop, which matches, but the reel_script omits that the misconduct was reported by complaint to senior officials as a case initiated before the inquiry; this is minor and consistent.
-  fact-check: The caption and slides refer to the officer as 'சென்னை காவலர்' and the English line in the caption says 'Chennai police inspector', which is not in the article: the article says தலைமைக் காவலர் (head constable), not inspector.
-  fact-check: The caption's posting-date-independent line 'நாள்: கடந்த திங்கள்கிழமை (சம்பவம்)' is fine, but the reel_script's headline text in slide 2 'பணியிடை நீக்கம் உத்தரவு' is acceptable; however the slide 'சம்பவம்' line 'மதுபோதையில் இருந்த அவர் பேருந்து நிறுத்தத்தில் நின்ற' is cut mid-sentence and ungrammatical with no clear meaning.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: உதவி தொகை உயர்வு கோரி மாற்றுத்திறனாளிகள் மறியல்: கலெக்டர் அல
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+free models unavailable: no free model answered: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your p
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'அண்ணா சாலை', e.g. 'அண்ணா சாலை: ...' or 'அண்ணா சாலை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('இதைத் தொடர்ந்து குற்​றம்​சாட்​டப்​பட்​ட​வர்​கள் ஜாமீன் கோரி '); 4 ('தற்​போது துணை குற்​றப்​பத்​தி​ரிகை தாக்கல் செய்​வதற்​கான நட​')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 92 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 8
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 75 ('அவர்களில், 75 சதவீதம் வரை ஊனமுள்ளோருக்கு, 1,500 ரூபாய்; அதற்'); 1,500 ('அவர்களில், 75 சதவீதம் வரை ஊனமுள்ளோருக்கு, 1,500 ரூபாய்; அதற்'); 3,000 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய'); 4,800 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய'); 10 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய'); 15 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
 claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script copies the article word for word (15 words in a row, 17% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+real photo step skipped for 'Madras High Court and Madurai bench get ': real photos switched off
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Scooter hits U-turning car near Padappai': real photos switched off
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 74 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 8
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய'); 15 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய')
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 182 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: location 'திண்டுக்கல்' is not in the article
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('இதைத் தொடர்ந்து குற்​றம்​சாட்​டப்​பட்​ட​வர்​கள் ஜாமீன் கோரி '); 4 ('தற்​போது துணை குற்​றப்​பத்​தி​ரிகை தாக்கல் செய்​வதற்​கான நட​')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say the officer was 'on duty' / 'performing traffic duty' at the time, which the article supports, so no issue there; however, the slide line 'காவலர் சீருடையில் இருந்தபோது இச்சம்பவம்' is fine, but the reel_script states the Anna Salai traffic enforcement station posting while the headline and reel_script place the incident on 'Anna Salai' as the location, whereas the article places it at Smith Road near Anna Salai (location mismatch in headline, slides_spec loc, and hl1)
-  The reel_script says 'கடந்த திங்கள்கிழமை அவர் போக்குவரத்தை ஒழுங்குப்படுத்தும் பணியில் ஈடுபட்டிருந்தார்' - consistent; but the reel_script omits the fact that the complaint was made to senior police officials before the inquiry, which is present, so no omission; however the reel_script omits nothing critical
-  The caption's first sentence and headline state the incident occurred 'அண்ணா சாலையில' (on Anna Salai), while the article specifies Smith Road area near Anna Salai (inconsistent place)
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say the officer was 'on duty' / 'performing traffic duty' at the time, which the article supports, so no issue there; however, the slide line 'காவலர் சீருடையில் இருந்தபோது இச்சம்பவம்' is fine, but the reel_script states the Anna Salai traffic enforcement station posting while the headline and reel_script place the incident on 'Anna Salai' as the location, whereas the article places it at Smith Road near Anna Salai (location mismatch in headline, slides_spec loc, and hl1)
-  fact-check: The reel_script says 'கடந்த திங்கள்கிழமை அவர் போக்குவரத்தை ஒழுங்குப்படுத்தும் பணியில் ஈடுபட்டிருந்தார்' - consistent; but the reel_script omits the fact that the complaint was made to senior police officials before the inquiry, which is present, so no omission; however the reel_script omits nothing critical
-  fact-check: The caption's first sentence and headline state the incident occurred 'அண்ணா சாலையில' (on Anna Salai), while the article specifies Smith Road area near Anna Salai (inconsistent place)
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-images made: 2 for 'Scooter hits U-turning car near Padappai'
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The article says the fall happened the day before yesterday ('நேற்று முன்தினம்') and the death was yesterday, but the draft's reel_script and caption say 'நேற்று' for the death without the time context; this is a minor point but the draft does not reflect the article's day sequence accurately (the reel says he died 'நேற்று', which matches the article)
-  The article does not say the victim was 'பலியானவர்' in a way that adds new meaning, but the reel_script states the building is 'ஐ டி நிறுவன மாடி' in Semmancheri while the article places the IT firm in the Sholinganallur ELCOT complex, mixing location details into one sentence
-  The caption's English footer line 'Chennai electrician dies after 20 ft fall at IT firm | Chennai news' is part of the excluded footer and is not counted
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The article says the fall happened the day before yesterday ('நேற்று முன்தினம்') and the death was yesterday, but the draft's reel_script and caption say 'நேற்று' for the death without the time context; this is a minor point but the draft does not reflect the article's day sequence accurately (the reel says he died 'நேற்று', which matches the article)
-  fact-check: The article does not say the victim was 'பலியானவர்' in a way that adds new meaning, but the reel_script states the building is 'ஐ டி நிறுவன மாடி' in Semmancheri while the article places the IT firm in the Sholinganallur ELCOT complex, mixing location details into one sentence
-  fact-check: The caption's English footer line 'Chennai electrician dies after 20 ft fall at IT firm | Chennai news' is part of the excluded footer and is not counted
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0503","first":"RN-447"}
+images made: 2 for 'Madras High Court and Madurai bench get '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0905","first":"RN-456"}
 posting job started at once
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'ஸ்மித் சாலை', e.g. 'ஸ்மித் சாலை: ...' or 'ஸ்மித் சாலை-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: லூப் சாலையில் உள்ள மீன் கடைகளை தூக்கி வீச சொல்லவில்லை: ஐகோர்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Head constable suspended for misbehaving': real photos switched off
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'சோழிங்கநல்லூர்', e.g. 'சோழிங்கநல்லூர்: ...' or 'சோழிங்கநல்லூர்-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Head constable suspended for misbehaving'
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0504","first":"RN-448"}
-real photo step skipped for 'Electrician dies after 20-ft fall from I': real photos switched off
-writing [N]: ரயிலில் பெண்ணுக்கு பாலியல் தொல்லை அளித்தவா் போலீஸில் ஒப்படைப
+writing [N]: பணியிடங்களில் பெண்களுக்கு பாலியல் துன்புறுத்தல் தடைச் சட்டத்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Electrician dies after 20-ft fall from I'
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'சேத்துப்பட்டு', e.g. 'சேத்துப்பட்டு: ...' or 'சேத்துப்பட்டு-இல் ...' - viewers share news of their own area
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0504","first":"RN-449"}
-writing [N]: 190 விடுதிகளில் திடீா் சோதனை: போதைப் பொருள்கள் வைத்திருந்த 1
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'மெரினா', e.g. 'மெரினா: ...' or 'மெரினா-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption copies the article word for word (16 words in a row, 24% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Madras High Court says it did not order ': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'சேத்துப்பட்டு', e.g. 'சேத்துப்பட்டு: ...' or 'சேத்துப்பட்டு-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Madras High Court says it did not order '
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption copies the article word for word (16 words in a row, 21% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0504","first":"RN-450"}
-real photo step skipped for 'Man held after sexually harassing woman ': real photos switched off
-writing [N]: சிறுமியை சென்னைக்கு கடத்திய வாலிபர் போக்சோவில் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Man held after sexually harassing woman '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0504","first":"RN-451"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'கலசபாக்கம்', e.g. 'கலசபாக்கம்: ...' or 'கலசபாக்கம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('இவர் அரசு பள்ளியில் பிளஸ்1 படித்து வருகிறார்.'); 3 ('இவரும், அதே கிராமத்தைச் சேர்ந்த 28 வயது வாலிபரும் கடந்த 3 ஆண')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'திருவல்லிக்கேணி', e.g. 'திருவல்லிக்கேணி: ...' or 'திருவல்லிக்கேணி-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Police raid 190 hotels in Chennai's Trip': real photos switched off
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The draft names the Plus-1 student's age and school class and describes her as a minor victim of a POCSO case, but these identifying details are acceptable only if the victim is not named; here the draft does not name the girl, so this is not a violation.
-  The reel_script says the girl was 'கடத்தினார்' from the village and the caption repeats details; the article does not say the girl's parents' complaint identified the village, which is fine, but the caption states 'சிறுமியின் பெற்றோர்' as complainants correctly.
-  The reel_script and caption say the youth was 'கைது செய்யப்பட்டார்' in Kalasapakkam area context; the article says he was arrested in Chennai and brought to Kalasapakkam, which the reel_script omits (it says police 'சென்னைக்கு விரைந்து சென்று சிறுமியை மீட்டனர்' and then arrest without stating location), so the arrest location fact is incomplete but not contradicted.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The draft names the Plus-1 student's age and school class and describes her as a minor victim of a POCSO case, but these identifying details are acceptable only if the victim is not named; here the draft does not name the girl, so this is not a violation.
-  fact-check: The reel_script says the girl was 'கடத்தினார்' from the village and the caption repeats details; the article does not say the girl's parents' complaint identified the village, which is fine, but the caption states 'சிறுமியின் பெற்றோர்' as complainants correctly.
-  fact-check: The reel_script and caption say the youth was 'கைது செய்யப்பட்டார்' in Kalasapakkam area context; the article says he was arrested in Chennai and brought to Kalasapakkam, which the reel_script omits (it says police 'சென்னைக்கு விரைந்து சென்று சிறுமியை மீட்டனர்' and then arrest without stating location), so the arrest location fact is incomplete but not contradicted.
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Police raid 190 hotels in Chennai's Trip'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0505","first":"RN-452"}
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  not grounded: location 'திருவண்ணாமலை' is not in the article
-  hl1 (the first headline on screen) must name the place 'கலசபாக்கம்', e.g. 'கலசபாக்கம்: ...' or 'கலசபாக்கம்-இல் ...' - viewers share news of their own area
+  reel_script has 85 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 8
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய'); 15 ('மாற்றுத்திறனாளிகளுக்கு டில்லியில், 6,000 ரூபாய்; புதுச்சேரிய')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 93 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Differently-abled people block road dema': real photos switched off
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Differently-abled people block road dema'
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft says the Chennai High Court ordered the state government to form the committee, which the article supports, but the reel_script and caption say the complaint against the MLA is about sending obscene text messages to the woman collector - this matches the article. However, the reel_script names 'சென்னை உயர்நீதிமன்றம்' as 'சென்னை' and includes the phrase 'இதற்கு வழக்கு தொடர்ந்தார்' which mis-links the case to the complaint in a garbled way ('இதற்கு' means 'for this', not 'on this matter'); the sentence is ungrammatical/unclear in Tamil
+  The reel_script states the MLA's and collector's complaint was filed 'against' the MLA, but the article says the case was filed seeking an order to register a case against the MLA; the draft reports the complaint as already existing ('புகார் உள்ளது'), which is a slight change from the article's description of a petition for an FIR
+  The reel_script says the investigation officer 'அவர் கள்ளக்குறிச்சி அனைத்து மகளிர் காவல் நிலையத்தில் இருந்து ஆவணங்களைப் பெற்று' - this is accurate to the article
+  The reel_script omits that the state-level committee was already formed (ACS, two secretaries, one social worker) as a stated fact by police, and the draft presents it only as the state's position without noting it was described by the government lawyer; this is acceptable, but the draft also omits the detail that the High Court earlier had ordered a permanent committee and no complaints had come from state-level officials
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The draft says the Chennai High Court ordered the state government to form the committee, which the article supports, but the reel_script and caption say the complaint against the MLA is about sending obscene text messages to the woman collector - this matches the article. However, the reel_script names 'சென்னை உயர்நீதிமன்றம்' as 'சென்னை' and includes the phrase 'இதற்கு வழக்கு தொடர்ந்தார்' which mis-links the case to the complaint in a garbled way ('இதற்கு' means 'for this', not 'on this matter'); the sentence is ungrammatical/unclear in Tamil
+  fact-check: The reel_script states the MLA's and collector's complaint was filed 'against' the MLA, but the article says the case was filed seeking an order to register a case against the MLA; the draft reports the complaint as already existing ('புகார் உள்ளது'), which is a slight change from the article's description of a petition for an FIR
+  fact-check: The reel_script says the investigation officer 'அவர் கள்ளக்குறிச்சி அனைத்து மகளிர் காவல் நிலையத்தில் இருந்து ஆவணங்களைப் பெற்று' - this is accurate to the article
+  fact-check: The reel_script omits that the state-level committee was already formed (ACS, two secretaries, one social worker) as a stated fact by police, and the draft presents it only as the state's position without noting it was described by the government lawyer; this is acceptable, but the draft also omits the detail that the High Court earlier had ordered a permanent committee and no complaints had come from state-level officials
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0905","first":"RN-457"}
+real photo step skipped for 'Palani temple land fraud: Rs 100 crore l': real photos switched off
+writing [N]: திருவல்லிக்கேணி விடுதிகளில் சோதனை: ஓய்வு பெற்ற ராணுவ வீரரிடம
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Palani temple land fraud: Rs 100 crore l'
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Youth who allegedly abducted a minor gir': real photos switched off
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption's bottom line 'Triplicane hotel raid, pistol and ganja seized | Chennai news' is an English line that is not part of the Tamil draft and is not a footer item, so it is an unexpected extra element; more substantively, the caption and reel script say the raid is 'நடத்தப்படுகிறது' / 'நடைபெற்று வருகிறது' (ongoing), which is a mild claim not stated in the article, and the caption's 'நாள்: 2 டிசம்பர் 2026 (நேற்று காலை முதல் சோதனை)' presents a specific date that the article does not give (the article only says 'நேற்று')
+  The reel_script omits the detail that the seized pistol belonged to a retired army man found during the raid in a lodge, and the list of seized items in the reel is incomplete regarding the article's core result that the man was the one from whom the pistol was seized (the reel mentions this, so this is minor); the main missing element is that the article's ganja/pistol seizure is attributed to a specific individual, which the reel does mention, so no key omission beyond the above
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The caption's bottom line 'Triplicane hotel raid, pistol and ganja seized | Chennai news' is an English line that is not part of the Tamil draft and is not a footer item, so it is an unexpected extra element; more substantively, the caption and reel script say the raid is 'நடத்தப்படுகிறது' / 'நடைபெற்று வருகிறது' (ongoing), which is a mild claim not stated in the article, and the caption's 'நாள்: 2 டிசம்பர் 2026 (நேற்று காலை முதல் சோதனை)' presents a specific date that the article does not give (the article only says 'நேற்று')
+  fact-check: The reel_script omits the detail that the seized pistol belonged to a retired army man found during the raid in a lodge, and the list of seized items in the reel is incomplete regarding the article's core result that the man was the one from whom the pistol was seized (the reel mentions this, so this is minor); the main missing element is that the article's ganja/pistol seizure is attributed to a specific individual, which the reel does mention, so no key omission beyond the above
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0905","first":"RN-458"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 184 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 92 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption copies the article word for word (16 words in a row, 13% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script and slides_spec say the 12 people were 'arrested/caught' (பிடிபட்டனர்) for 'போதைப்பொருள் வழக்கில் சிக்கியவர்கள்', but the article says only that 12 people were caught with a criminal background, and the drug-case framing is a stretch of the source wording
+  reel_script omits the article's '12 பேர் பிடிபட்டனர்' detail's context accurately: the article says those caught had drug-case involvement or criminal background, which the draft merges into one sentence, mixing two groups into one fact
+  The article reports the raids were 'நேற்று காலை முதல்' but the draft's caption and reel say 'நேற்று' without any date link, which is consistent; however the caption's 'சென்னை போலீசார்' is a repeated claim not an error
+  The caption states 'ℹ️ மக்கள் கவனத்திற்கு: சந்தேகத்திற்குரிய நடமாட்டம் இருந்தால் போலீசுக்குத் தெரிவியுங்கள்' - a public appeal not in the article, which is an invented detail
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script and slides_spec say the 12 people were 'arrested/caught' (பிடிபட்டனர்) for 'போதைப்பொருள் வழக்கில் சிக்கியவர்கள்', but the article says only that 12 people were caught with a criminal background, and the drug-case framing is a stretch of the source wording
+  fact-check: reel_script omits the article's '12 பேர் பிடிபட்டனர்' detail's context accurately: the article says those caught had drug-case involvement or criminal background, which the draft merges into one sentence, mixing two groups into one fact
+  fact-check: The article reports the raids were 'நேற்று காலை முதல்' but the draft's caption and reel say 'நேற்று' without any date link, which is consistent; however the caption's 'சென்னை போலீசார்' is a repeated claim not an error
+  fact-check: The caption states 'ℹ️ மக்கள் கவனத்திற்கு: சந்தேகத்திற்குரிய நடமாட்டம் இருந்தால் போலீசுக்குத் தெரிவியுங்கள்' - a public appeal not in the article, which is an invented detail
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Madras High Court orders state-level inq': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Youth who allegedly abducted a minor gir'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0505","first":"RN-453"}
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+images made: 2 for 'Madras High Court orders state-level inq'
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the pistol was seized from a retired army personnel, but also states 12 people were caught with criminal backgrounds; the article says 12 people were caught, not that they had criminal backgrounds as a group - the article says 'போதைப்பொருள் வழக்கில் சிக்கியவர்கள், குற்ற பின்னணி கொண்டவர்கள் என 12 பேர் பிடிபட்டனர்' which is consistent, so this is not a problem.
+  The caption includes an English line ('Triplicane hotel police raid, pistol and ganja seized | Chennai news') which is not Tamil text and adds an unsourced English headline to the Tamil caption.
+  The reel_script and slides_spec describe 'போதைப்பொருள் பயன்பாடும்' being examined, and the article mentions checks of drug use - this is fine; however the slides say '12 பேர் பிடிபட்டனர்' is listed as 'குற்ற பின்னணி கொண்ட' people, which mixes the arrested-people count with a criminal-background description not explicitly tied to the same 12 in the article's arrest sentence.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the pistol was seized from a retired army personnel, but also states 12 people were caught with criminal backgrounds; the article says 12 people were caught, not that they had criminal backgrounds as a group - the article says 'போதைப்பொருள் வழக்கில் சிக்கியவர்கள், குற்ற பின்னணி கொண்டவர்கள் என 12 பேர் பிடிபட்டனர்' which is consistent, so this is not a problem.
+  fact-check: The caption includes an English line ('Triplicane hotel police raid, pistol and ganja seized | Chennai news') which is not Tamil text and adds an unsourced English headline to the Tamil caption.
+  fact-check: The reel_script and slides_spec describe 'போதைப்பொருள் பயன்பாடும்' being examined, and the article mentions checks of drug use - this is fine; however the slides say '12 பேர் பிடிபட்டனர்' is listed as 'குற்ற பின்னணி கொண்ட' people, which mixes the arrested-people count with a criminal-background description not explicitly tied to the same 12 in the article's arrest sentence.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0906","first":"RN-459"}
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Police raids on hotels in Triplicane: re': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Police raids on hotels in Triplicane: re'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0906","first":"RN-460"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/district/tiruvannamalai-021226-3/amp
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/01/190-விடுதிகளில்-திடீா்-சோதனை-போதைப்-பொருள்கள்-வைத்திருந்த-12-போ்-கைது
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/01/ரயிலில்-பெண்ணுக்கு-பாலியல்-தொல்லை-அளித்தவா்-போலீஸில்-ஒப்படைப்பு
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/not-asked-to-blow-up-fish-stalls-on-loop-road-hc-judges-unhappy-over-police-commissioner-s-absence/4391665
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/01/மது-போதையில்-பெண்ணிடம்-அத்துமீறல்-தலைமைக்-காவலா்-பணியிடை-நீக்கம்
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/electrician-falls-from-rooftop-dies/4391701
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/one-killed-as-car-rams-into-scooter/4391702
-candidate filter: collected=7
-to write: 7 Chennai district candidates (max 7 stories)
-round: top 7 of 7 candidates
-candidates waiting: 7 Chennai; time left 79 min
+manual link added: https://www.hindutamil.in/news/crime/raids-at-triplicane-lodges
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/02/state-level-inquiry-committee-under-the-sexual-harassment-of-women-at-workplaces-prevention-act
+manual link added: https://www.hindutamil.in/news/tamilnadu/palani-temple-land-scam-worth-rs-100-crore-supreme-court-questions-tn-govt
+manual link added: https://www.dailythanthi.com/news/tamilnadu/70-days-of-holidays-for-the-madurai-bench-of-the-chennai-high-court-next-year
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/200-people-gathered-at-the-collectorate-for-a-protest-by-people-with-disabilities-demanding-an-increase-in-the-amount-of-aid-arrested/4391420
+candidate filter: collected=5
+to write: 5 Chennai district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Chennai; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/70-days-of-holid
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/palani-temple-land-
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/02/state-level-i
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
+try (N) manual=True: https://www.hindutamil.in/news/crime/raids-at-triplicane-lod
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-try (N) manual=True: https://www.dinakaran.com/district/tiruvannamalai-021226-3/a
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 14})
-candidate loop ended: left 0, tried={'N': 7}, done={'N': 7}, time left 77 min
-filed: 7 Chennai district stories (target 7), reels only
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 78 min
+filed: 5 Chennai district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":7,"updated":0} 
-stories: 7
+All News sheet: {"ok":true,"added":5,"updated":0} 
+stories: 5
