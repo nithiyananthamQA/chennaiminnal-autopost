@@ -585,3 +585,148 @@ filed: 1 Chennai district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
 stories: 1
+writing [N]: இன்றைய மின்நிறுத்தம்
+writing [N]: இன்றைய மின்நிறுத்தம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft gives the date as 2 December (டிசம்பர் 2ஆம் தேதி, புதன்கிழமை) in the reel_script, slides_spec and caption, but the article does not state any date or weekday for the power cut.
+  The draft says the power cut is 'இன்று' (today) and the slides say 'இன்று 2 டிசம்பர் (புதன்கிழமை)'; the article only says 'இன்றைய மின்நிறுத்தம்' with no specific date, so the date and weekday are invented.
+  The slides_spec says 'பணி முடிந்ததும் மின்சாரம் வரும்' (power returns when work is finished) and 'மின்சார சாதனங்களை அணைத்து வையுங்கள்' (switch off electrical appliances), which are advice/details not in the article.
+  The caption lists 'திருவள்ளுவர் நகர்' and 'பெருமாள் கோவில் வீதி' among the areas and the reel_script omits some listed areas, but the reel_script and caption area lists are not consistent with the article as a whole and the reel_script omits 'வெங்கட்டா நகர்' area names that the caption includes, creating inconsistency; additionally the caption area list includes 'திருவள்ளுவர் நகர்' and 'பெருமாள் கோவில் வீதி' which the reel_script summary attributes differently.
+  The reel_script says 'மின்விநியோகம் இருக்காது' and 'மின்தடை ஏற்படும்' with the 'வெங்கட்டா நகர் துணை மின் நிலையப் பகுதிகளில்' framing, while the article says the outage is for the Venkatta Nagar substation areas listed; the claim that the whole Venkatta Nagar area is affected is an extension beyond the article's list.
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft gives the date as 2 December (டிசம்பர் 2ஆம் தேதி, புதன்கிழமை) in the reel_script, slides_spec and caption, but the article does not state any date or weekday for the power cut.
+  fact-check: The draft says the power cut is 'இன்று' (today) and the slides say 'இன்று 2 டிசம்பர் (புதன்கிழமை)'; the article only says 'இன்றைய மின்நிறுத்தம்' with no specific date, so the date and weekday are invented.
+  fact-check: The slides_spec says 'பணி முடிந்ததும் மின்சாரம் வரும்' (power returns when work is finished) and 'மின்சார சாதனங்களை அணைத்து வையுங்கள்' (switch off electrical appliances), which are advice/details not in the article.
+  fact-check: The caption lists 'திருவள்ளுவர் நகர்' and 'பெருமாள் கோவில் வீதி' among the areas and the reel_script omits some listed areas, but the reel_script and caption area lists are not consistent with the article as a whole and the reel_script omits 'வெங்கட்டா நகர்' area names that the caption includes, creating inconsistency; additionally the caption area list includes 'திருவள்ளுவர் நகர்' and 'பெருமாள் கோவில் வீதி' which the reel_script summary attributes differently.
+  fact-check: The reel_script says 'மின்விநியோகம் இருக்காது' and 'மின்தடை ஏற்படும்' with the 'வெங்கட்டா நகர் துணை மின் நிலையப் பகுதிகளில்' framing, while the article says the outage is for the Venkatta Nagar substation areas listed; the claim that the whole Venkatta Nagar area is affected is an extension beyond the article's list.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft gives the date as டிசம்பர் 2 (Wednesday/புதன்கிழமை) in the reel_script, slides_spec and caption, but the article does not state any date or weekday; this date/day is an invented detail.
+  The reel_script says 'இன்று 9 மணி நேரம் மின்நிறுத்தம்' and the caption and slides say the power cut is 'today' — 'today' is supported by the article's heading 'இன்றைய மின்நிறுத்தம்', so this is fine; however the date and weekday added to it are not in the article.
+  The reel_script states that 'Mobile charging and drinking water should be prepared in advance' — this advice is not in the article and is an added claim.
+  The caption and reel_script add 'Puducherry power cut today 9 AM to 6 PM | Puducherry news' as an English line not supported by the article's Tamil content as a separate claim; the text itself is a restatement, but the caption also adds 'முழு விவரம்' framing that implies extra detail not present in the article.
+  The reel_script lists 'ரெயின்போ நகர் முதல் குறுக்குத் தெரு, செல்லான் நகர், ராஜராஜேஸ்வரி நகர், திருவள்ளுவர் நகர் பகுதிகள் பாதிக்கப்படும்' and similar sentences grouping areas under 'மின்தடை' correctly, but the sentence 'ஜமீன்தார் கார்டன், பாரதிதாசன் பெண்கள் கல்லூரி, ரங்கவிலாஸ் தோட்டம், பூக்கார வீதி பகுதிகளிலும் மின்தடை இருக்கும்' is grammatically acceptable; no issue there.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft gives the date as டிசம்பர் 2 (Wednesday/புதன்கிழமை) in the reel_script, slides_spec and caption, but the article does not state any date or weekday; this date/day is an invented detail.
+  fact-check: The reel_script says 'இன்று 9 மணி நேரம் மின்நிறுத்தம்' and the caption and slides say the power cut is 'today' — 'today' is supported by the article's heading 'இன்றைய மின்நிறுத்தம்', so this is fine; however the date and weekday added to it are not in the article.
+  fact-check: The reel_script states that 'Mobile charging and drinking water should be prepared in advance' — this advice is not in the article and is an added claim.
+  fact-check: The caption and reel_script add 'Puducherry power cut today 9 AM to 6 PM | Puducherry news' as an English line not supported by the article's Tamil content as a separate claim; the text itself is a restatement, but the caption also adds 'முழு விவரம்' framing that implies extra detail not present in the article.
+  fact-check: The reel_script lists 'ரெயின்போ நகர் முதல் குறுக்குத் தெரு, செல்லான் நகர், ராஜராஜேஸ்வரி நகர், திருவள்ளுவர் நகர் பகுதிகள் பாதிக்கப்படும்' and similar sentences grouping areas under 'மின்தடை' correctly, but the sentence 'ஜமீன்தார் கார்டன், பாரதிதாசன் பெண்கள் கல்லூரி, ரங்கவிலாஸ் தோட்டம், பூக்கார வீதி பகுதிகளிலும் மின்தடை இருக்கும்' is grammatically acceptable; no issue there.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the power cut affects 'ஆம்பூர் சாலை, செஞ்சி சாலை, வைத்திக்குப்பம், குருக்குப்பம், குபேர் நகர், கல்வே பங்களா, கன்டாக்டர் தோட்டம்' etc. and the spec lists these, which are all in the article, so no issue there; however the reel_script claims 'புதுச்சேரியின் பல பகுதிகளில் இன்று 9 மணி நேரம் மின்நிறுத்தம்' which is acceptable.
+  The reel_script states 'இன்று டிசம்பர் 2ஆம் தேதி புதன்கிழமை' as the date of the power cut; the article gives no date, so this date is not supported by the article (the caption also asserts it).
+  The caption and slides state the date 'டிசம்பர் 2, புதன்கிழமை' and 'புதன்கிழமை', which the article does not contain.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the power cut affects 'ஆம்பூர் சாலை, செஞ்சி சாலை, வைத்திக்குப்பம், குருக்குப்பம், குபேர் நகர், கல்வே பங்களா, கன்டாக்டர் தோட்டம்' etc. and the spec lists these, which are all in the article, so no issue there; however the reel_script claims 'புதுச்சேரியின் பல பகுதிகளில் இன்று 9 மணி நேரம் மின்நிறுத்தம்' which is acceptable.
+  fact-check: The reel_script states 'இன்று டிசம்பர் 2ஆம் தேதி புதன்கிழமை' as the date of the power cut; the article gives no date, so this date is not supported by the article (the caption also asserts it).
+  fact-check: The caption and slides state the date 'டிசம்பர் 2, புதன்கிழமை' and 'புதன்கிழமை', which the article does not contain.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Puducherry power cut today from 9 AM to ': real photos switched off
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Puducherry power cut today from 9 AM to '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0555","first":"RN-454"}
+posting job started at once
+real photo step skipped for 'Puducherry Venkatta Nagar substation: po': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Puducherry Venkatta Nagar substation: po'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0555","first":"RN-455"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/amp/news/puducherry/today-s-power-outage/4391694
+manual link added: https://www.dinamalar.com/news/puducherry/today-s-power-outage/4391694
+candidate filter: collected=2
+to write: 2 Chennai district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Chennai; time left 39 min
+try (N) manual=True: https://www.dinamalar.com/news/puducherry/today-s-power-outa
+try (N) manual=True: https://www.dinamalar.com/amp/news/puducherry/today-s-power-
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 38 min
+filed: 2 Chennai district stories (target 2), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":2,"updated":0} 
+stories: 2
