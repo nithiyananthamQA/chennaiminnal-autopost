@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-01 | `5b4deea` | Same code as Kovai Minnal fed4091cd Merge branch 'main' of https://github.com/nithiyananthamQA/kovaiminnal-autopost |
-| 2026-12-01 | `8a0c9f8` | pick: written and posted |
-| 2026-12-01 | `50ec1f1` | pick: picked news saved |
-| 2026-12-01 | `94a5907` | pick: picked news saved |
-| 2026-12-01 | `8aab6d9` | pick: list sent |
-| 2026-12-01 | `5449934` | powercut: notices written |
-| 2026-12-01 | `57f0f32` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-01 | `ec016d5` | facebook RN-431 |
-| 2026-12-01 | `9b934c3` | powercut: notices written |
-| 2026-12-01 | `ea121bf` | powercut: notices written |
-| 2026-12-01 | `15c7048` | powercut: notices written |
-| 2026-12-01 | `190367c` | goldrate posted |
-| 2026-12-01 | `e8bbc16` | facebook RN-427 |
-| 2026-12-01 | `fe13b88` | facebook RN-429 |
-| 2026-12-01 | `b16fee9` | facebook RN-430 |
-| 2026-12-01 | `fefac0a` | facebook RN-426 |
-| 2026-12-01 | `21a73bb` | facebook RN-428 |
-| 2026-12-01 | `2229fcd` | pick: written and posted |
-| 2026-12-01 | `e6d0152` | pick: picked news saved |
-| 2026-12-01 | `19020b3` | pick: picked news saved |
-| 2026-12-01 | `3e051fb` | pick: list sent |
-| 2026-12-01 | `5832dea` | powercut: notices written |
-| 2026-12-01 | `d95b2f5` | facebook RN-417 |
-| 2026-12-01 | `1c67ef2` | facebook RN-423 |
-| 2026-12-01 | `6ca384f` | facebook RN-420 |
-| 2026-12-01 | `0a5905d` | powercut: notices written |
-| 2026-12-01 | `da4bf7d` | facebook RN-418 |
-| 2026-12-01 | `6017cbb` | facebook RN-424 |
-| 2026-12-01 | `4e30b6d` | facebook RN-414 |
-| 2026-12-01 | `402908e` | powercut: notices written |
+| 2026-12-02 | `815bcdc` | Same code as Kovai Minnal ce6e449cb Merge branch 'main' of https://github.com/nithiyananthamQA/kovaiminnal-autopost |
+| 2026-12-02 | `489eb3b` | facebook RN-466 |
+| 2026-12-02 | `050a22b` | facebook RN-468 |
+| 2026-12-02 | `ba66976` | facebook RN-465 |
+| 2026-12-02 | `2c5f6f5` | pick: written and posted |
+| 2026-12-02 | `a7933aa` | pick: picked news saved |
+| 2026-12-02 | `03482b1` | pick: picked news saved |
+| 2026-12-02 | `bcb1db0` | pick: list sent |
+| 2026-12-02 | `e05c2ef` | powercut: notices written |
+| 2026-12-02 | `7ebe479` | powercut: notices written |
+| 2026-12-02 | `561d965` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-02 | `d868511` | powercut: notices written |
+| 2026-12-02 | `f2c4cd2` | powercut: notices written |
+| 2026-12-02 | `73c7c4d` | pick: written and posted |
+| 2026-12-02 | `77284eb` | pick: picked news saved |
+| 2026-12-02 | `1a55f13` | pick: picked news saved |
+| 2026-12-02 | `dc9aee5` | pick: list sent |
+| 2026-12-02 | `d3ea3dc` | powercut: notices written |
+| 2026-12-02 | `29ce8cd` | powercut: notices written |
+| 2026-12-02 | `eee55ce` | powercut: notices written |
+| 2026-12-02 | `3add95b` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-02 | `2cf5ab6` | powercut: notices written |
+| 2026-12-02 | `eed6a34` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-02 | `a758593` | facebook RN-456 |
+| 2026-12-02 | `9ba8863` | goldrate posted |
+| 2026-12-02 | `1005889` | facebook RN-459 |
+| 2026-12-02 | `115802d` | facebook RN-460 |
+| 2026-12-02 | `4606b60` | facebook RN-458 |
+| 2026-12-02 | `e1e59b2` | facebook RN-457 |
+| 2026-12-02 | `7482a5c` | pick: written and posted |
 <!-- recent-changes:end -->
