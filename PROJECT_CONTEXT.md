@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-02 | `815bcdc` | Same code as Kovai Minnal ce6e449cb Merge branch 'main' of https://github.com/nithiyananthamQA/kovaiminnal-autopost |
-| 2026-12-02 | `489eb3b` | facebook RN-466 |
-| 2026-12-02 | `050a22b` | facebook RN-468 |
-| 2026-12-02 | `ba66976` | facebook RN-465 |
-| 2026-12-02 | `2c5f6f5` | pick: written and posted |
-| 2026-12-02 | `a7933aa` | pick: picked news saved |
-| 2026-12-02 | `03482b1` | pick: picked news saved |
-| 2026-12-02 | `bcb1db0` | pick: list sent |
-| 2026-12-02 | `e05c2ef` | powercut: notices written |
-| 2026-12-02 | `7ebe479` | powercut: notices written |
-| 2026-12-02 | `561d965` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-02 | `d868511` | powercut: notices written |
-| 2026-12-02 | `f2c4cd2` | powercut: notices written |
-| 2026-12-02 | `73c7c4d` | pick: written and posted |
-| 2026-12-02 | `77284eb` | pick: picked news saved |
-| 2026-12-02 | `1a55f13` | pick: picked news saved |
-| 2026-12-02 | `dc9aee5` | pick: list sent |
-| 2026-12-02 | `d3ea3dc` | powercut: notices written |
-| 2026-12-02 | `29ce8cd` | powercut: notices written |
-| 2026-12-02 | `eee55ce` | powercut: notices written |
-| 2026-12-02 | `3add95b` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-02 | `2cf5ab6` | powercut: notices written |
-| 2026-12-02 | `eed6a34` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-02 | `a758593` | facebook RN-456 |
-| 2026-12-02 | `9ba8863` | goldrate posted |
-| 2026-12-02 | `1005889` | facebook RN-459 |
-| 2026-12-02 | `115802d` | facebook RN-460 |
-| 2026-12-02 | `4606b60` | facebook RN-458 |
-| 2026-12-02 | `e1e59b2` | facebook RN-457 |
-| 2026-12-02 | `7482a5c` | pick: written and posted |
+| 2026-12-04 | `1f84957` | Same code as Kovai Minnal db835e7c9 Merge branch 'main' of https://github.com/nithiyananthamQA/kovaiminnal-autopost |
+| 2026-12-04 | `1f6d1fe` | facebook RN-500 |
+| 2026-12-04 | `ec111cc` | facebook RN-502 |
+| 2026-12-04 | `ba3cef7` | facebook RN-501 |
+| 2026-12-04 | `39dae62` | powercut: notices written |
+| 2026-12-04 | `52a107c` | powercut: notices written |
+| 2026-12-04 | `61ca6c2` | pick: written and posted |
+| 2026-12-04 | `422c14f` | pick: picked news saved |
+| 2026-12-04 | `0d0590b` | pick: picked news saved |
+| 2026-12-04 | `9f47cb3` | pick: picked news saved |
+| 2026-12-04 | `9ac11c4` | pick: list sent |
+| 2026-12-04 | `833fcf6` | powercut: notices written |
+| 2026-12-04 | `50fab23` | powercut: notices written |
+| 2026-12-04 | `9dbe273` | powercut: notices written |
+| 2026-12-04 | `9c2651d` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-04 | `4c8f8a8` | powercut: notices written |
+| 2026-12-04 | `245b7f1` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-04 | `b712465` | goldrate posted |
+| 2026-12-04 | `8c67a3a` | facebook RN-497 |
+| 2026-12-04 | `a7dde75` | facebook RN-499 |
+| 2026-12-04 | `19139b7` | facebook RN-498 |
+| 2026-12-04 | `73d626e` | pick: written and posted |
+| 2026-12-04 | `49ba6aa` | pick: picked news saved |
+| 2026-12-04 | `c6bdcfe` | pick: picked news saved |
+| 2026-12-04 | `b55d2b3` | pick: list sent |
+| 2026-12-04 | `50cb52d` | powercut: notices written |
+| 2026-12-04 | `cc7e0bd` | powercut: notices written |
+| 2026-12-04 | `2c1be15` | facebook RN-496 |
+| 2026-12-04 | `a4dd76a` | facebook RN-492 |
+| 2026-12-04 | `b040c8a` | facebook RN-491 |
 <!-- recent-changes:end -->
