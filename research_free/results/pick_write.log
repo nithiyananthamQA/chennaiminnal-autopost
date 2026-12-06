@@ -1,163 +1,193 @@
-writing [N]: பூங்காவில் தேங்கும் மழைநீர்
-writing [N]: சாலையில் கொட்டப்படும் குப்பைகள்
-writing [N]: சேதமடைந்த மழைநீர் வடிகால் மூடி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: பாலின அடிப்படையிலான வன்முறைக்கு எதிராக சென்னை மாநகராட்சி விழ
+writing [N]: வளர்ச்சி என்ற பெயரில் வேளாண்மையை பலி கொடுக்கக் கூடாது - அன்ப
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: வேதாந்தா அகாடமி சி.பி.எஸ்.இ., பள்ளி ‘பட்டம்’ வினாடி – வினா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.6-flash (33s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4395378 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439537820261205180405 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.6-flash (34s)
+attempt 2 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4395378 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439537820261205180405 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('அப்போது தான் 1.5 லட்சம் கோடி அமெரிக்க டாலர் என்ற பொருளாதார உ'); 5 ('அப்போது தான் 1.5 லட்சம் கோடி அமெரிக்க டாலர் என்ற பொருளாதார உ'); 12 ('அப்போது தான் 1.5 லட்சம் கோடி அமெரிக்க டாலர் என்ற பொருளாதார உ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  reel_script has 41 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generati
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Ple
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the Mandeep/Montek Singh Ahluwalia recommendation was made 'in Chennai' - the article says he spoke at an event in Chennai, which matches, so no issue; however the reel_script says 'சென்னையில் விளைநிலப் பயன்பாட்டுக் கட்டுப்பாடுகளை நீக்கும் பரிந்துரைக்கு' placing the recommendation's location in Chennai, which is a slight conflation but acceptable
+  slides_spec headline 'சென்னையில் விளைநிலக் கட்டுப்பாடு' and the cat/loc fields imply the policy is Chennai-specific, while the article concerns the Tamil Nadu government's economic goals; the 'loc' tag 'சென்னை' is a stretch but the event location is Chennai
+  reel_script states the 12% annual growth target as 'பொருளாதார இலக்கை எட்ட' without the 1.5 lakh crore US dollar figure - omission of a minor detail, not a factual error
+  reel_script omits the key claim that the ban/curbs removal is to be done with 'சட்டத் திருத்தங்கள்' is included, but the claim that food shortage need not be worried about is omitted from the reel_script
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the Mandeep/Montek Singh Ahluwalia recommendation was made 'in Chennai' - the article says he spoke at an event in Chennai, which matches, so no issue; however the reel_script says 'சென்னையில் விளைநிலப் பயன்பாட்டுக் கட்டுப்பாடுகளை நீக்கும் பரிந்துரைக்கு' placing the recommendation's location in Chennai, which is a slight conflation but acceptable
+  fact-check: slides_spec headline 'சென்னையில் விளைநிலக் கட்டுப்பாடு' and the cat/loc fields imply the policy is Chennai-specific, while the article concerns the Tamil Nadu government's economic goals; the 'loc' tag 'சென்னை' is a stretch but the event location is Chennai
+  fact-check: reel_script states the 12% annual growth target as 'பொருளாதார இலக்கை எட்ட' without the 1.5 lakh crore US dollar figure - omission of a minor detail, not a factual error
+  fact-check: reel_script omits the key claim that the ban/curbs removal is to be done with 'சட்டத் திருத்தங்கள்' is included, but the claim that food shortage need not be worried about is omitted from the reel_script
+ok gemini/gemini-3-flash-preview (25s)
+attempt 3 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4395378 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439537820261205180405 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('அப்போது தான் 1.5 லட்சம் கோடி அமெரிக்க டாலர் என்ற பொருளாதார உ'); 5 ('அப்போது தான் 1.5 லட்சம் கோடி அமெரிக்க டாலர் என்ற பொருளாதார உ')
+ok gemini/gemini-3.5-flash (48s)
+attempt 1 gemini/gemini-3.5-flash: 2 problems
+  caption copies the article word for word (20 words in a row, 45% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 05 ('சென்னை,பெருநகர சென்னை மாநகராட்சியின் பாலினம் மற்றும் கொள்கை '); 12 ('சென்னை,பெருநகர சென்னை மாநகராட்சியின் பாலினம் மற்றும் கொள்கை ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  source/outlet name or link appears: தினமலர்
+  caption copies the article word for word (18 words in a row, 52% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4395378 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439537820261205180405 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 44 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 74 words; need 88-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 46 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+factcheck by anthropic/claude-haiku-5-5: 8 problems
+  Reel script says Mandeep/Montek Singh Ahluwalia spoke 'in Chennai at an event' and tamil_headline/slides say the proposal is a Chennai matter, but the article says the remark was made at an event in Chennai — this matches; however the reel_script states 'சென்னையில் விளைநிலங்கள் பாதுகாப்பு குறித்து' as the topic, which the article does not frame as a Chennai land issue (the article discusses Tamil Nadu statewide).
+  Reel script says 'ஏற்கனவே அறிவித்த நில எடுப்புத் திட்டங்களை கைவிட வேண்டும்' is fine, but the reel_script omits the article's key claim that the proposal is 'உழவர்கள் வாழ்வாதாரத்தை இழந்து' linked to land acquisition ending with farmers losing income — partially covered; not a major omission.
+  Reel script says Anbumani 'கட்சியின் நிலைப்பாடு' that growth and agriculture must grow together — the article says the party's firm stance is that industrial growth must not come at the cost of agriculture; acceptable.
+  Slide 'அவரின் கருத்து' and reel say the 1.5 lakh crore USD target requires 12% annual growth — article attributes this to Ahluwalia, consistent.
+  Caption and reel state the rice price rose from Rs.50 to Rs.100 'this year due to drought' — article says kuruvai cultivation fell due to drought, consistent.
+  Slide 'அன்புமணியின்' line 'நில எடுப்பால் உழவர்கள் வாழ்வாதாரம் இழந்தனர்' is a generalization; article says many farmers lost livelihood after selling land, acceptable.
+  Reel script calls Ahluwalia 'தமிழ்நாடு அரசின் வருவாய்ப் பெருக்கக் குழுத் தலைவரும் பொருளாதார வல்லுநருமான' — correct per article.
+  The reel_script opening line 'விளைநிலங்களின் பயன்பாட்டுக் கட்டுப்பாடுகளை நீக்க வேண்டும் என்ற பரிந்துரைக்கு அவர் எதிர்ப்பு' is repeated nearly verbatim in the caption and the same sentence structure appears twice in the script; redundancy rather than error.
+claude rewrite 3 anthropic/claude-haiku-5-5: 8 problems
+  fact-check: Reel script says Mandeep/Montek Singh Ahluwalia spoke 'in Chennai at an event' and tamil_headline/slides say the proposal is a Chennai matter, but the article says the remark was made at an event in Chennai — this matches; however the reel_script states 'சென்னையில் விளைநிலங்கள் பாதுகாப்பு குறித்து' as the topic, which the article does not frame as a Chennai land issue (the article discusses Tamil Nadu statewide).
+  fact-check: Reel script says 'ஏற்கனவே அறிவித்த நில எடுப்புத் திட்டங்களை கைவிட வேண்டும்' is fine, but the reel_script omits the article's key claim that the proposal is 'உழவர்கள் வாழ்வாதாரத்தை இழந்து' linked to land acquisition ending with farmers losing income — partially covered; not a major omission.
+  fact-check: Reel script says Anbumani 'கட்சியின் நிலைப்பாடு' that growth and agriculture must grow together — the article says the party's firm stance is that industrial growth must not come at the cost of agriculture; acceptable.
+  fact-check: Slide 'அவரின் கருத்து' and reel say the 1.5 lakh crore USD target requires 12% annual growth — article attributes this to Ahluwalia, consistent.
+  fact-check: Caption and reel state the rice price rose from Rs.50 to Rs.100 'this year due to drought' — article says kuruvai cultivation fell due to drought, consistent.
+  fact-check: Slide 'அன்புமணியின்' line 'நில எடுப்பால் உழவர்கள் வாழ்வாதாரம் இழந்தனர்' is a generalization; article says many farmers lost livelihood after selling land, acceptable.
+  fact-check: Reel script calls Ahluwalia 'தமிழ்நாடு அரசின் வருவாய்ப் பெருக்கக் குழுத் தலைவரும் பொருளாதார வல்லுநருமான' — correct per article.
+  fact-check: The reel_script opening line 'விளைநிலங்களின் பயன்பாட்டுக் கட்டுப்பாடுகளை நீக்க வேண்டும் என்ற பரிந்துரைக்கு அவர் எதிர்ப்பு' is repeated nearly verbatim in the caption and the same sentence structure appears twice in the script; redundancy rather than error.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Damaged storm water drain cover on 6th C': real photos switched off
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  source/outlet name or link appears: தினமலர்
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4395378 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439537820261205180405 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 50 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 83 words; need 88-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Anbumani Ramadoss opposes proposal to re': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption copies the article word for word (18 words in a row, 56% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4395378 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439537820261205180405 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 49 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 82 words; need 88-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption copies the article word for word (17 words in a row, 26% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Damaged storm water drain cover on 6th C'
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude answer not JSON (Expecting ',' delimiter: line 1 column 3053 (char 3052)); stop_reason=end_turn blocks=['text'] usage={'input_tokens': 885, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 13632, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1961, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'} head='{"tamil_headline": "திருவேற்காடு பல்லவன் நகர் பூங்காவில் மழைநீர் தேக்கம்: சுகாதாரச் சீர்கேடு", "english_headline": "Rainwater stagnates in Pallavan Nagar park in Thiruverkadu, Tiruvallur district; gar'
-claude rewrite failed: Expecting ',' delimiter: line 1 column 3053 (char 3052)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1304","first":"RN-534"}
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+image match: False The image is an AI-generated conceptual illustration depicting farmlands near an industrial plant and does not show Anbu
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Anbumani Ramadoss opposes proposal to re'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1707","first":"RN-537"}
 posting job started at once
-real photo step skipped for 'Garbage dumped on road near Ilavapureesw': real photos switched off
-ok anthropic/claude-haiku-5-5
+real photo step skipped for ''Pattam' Quiz competition held at Vedant': real photos switched off
+image match: False The photo lacks any branding, banners, or logos indicating the 'Pattam' Quiz competition or Vedanta Academy CBSE School,
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Garbage dumped on road near Ilavapureesw'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1305","first":"RN-535"}
-real photo step skipped for 'Rainwater stagnates in Pallavan Nagar pa': real photos switched off
+images made: 2 for ''Pattam' Quiz competition held at Vedant'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1708","first":"RN-538"}
+real photo step skipped for 'Chennai Corporation holds night safety w': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Rainwater stagnates in Pallavan Nagar pa'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1305","first":"RN-536"}
+images made: 2 for 'Chennai Corporation holds night safety w'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1708","first":"RN-539"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://pukaarpetti.dailythanthi.com/road/news-69047
-manual link added: https://pukaarpetti.dailythanthi.com/public-parks/news-69051
-manual link added: https://pukaarpetti.dailythanthi.com/garbage/news-69052
+manual link added: https://www.dailythanthi.com/news/tamilnadu/agriculture-should-not-be-sacrificed-in-the-name-of-development-anbumani-ramadoss
+manual link added: https://www.dailythanthi.com/news/tamilnadu/greater-chennai-corporation-launches-an-awareness-campaign-against-gender-based-violence
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/vedanta-academy-cbse-school-degree-quiz/4395807
 candidate filter: collected=3
 to write: 3 Chennai district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Chennai; time left 79 min
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/garbage/news-69052
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/public-parks/news-69051
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69047
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/greater-chennai-
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/agriculture-shou
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 75 min
 filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
