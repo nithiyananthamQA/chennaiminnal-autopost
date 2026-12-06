@@ -1,7 +1,7 @@
-01:05:21 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-01:05:21 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-01:05:25 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-01:05:25 1 held news to fix: ['RN-542']
+05:06:16 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+05:06:17 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+05:06:21 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+05:06:21 1 held news to fix: ['RN-547']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -19,48 +19,59 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (4s)
+ok groq/openai/gpt-oss-120b (7s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-ok groq/openai/gpt-oss-120b (5s)
-factcheck by groq/openai/gpt-oss-120b: 1 problems
-  Slide claims that 4 youths released the manja, but the article only says some youths did so and does not specify the number
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  fact-check: Slide claims that 4 youths released the manja, but the article only says some youths did so and does not specify the number
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 4 problems
+  Slide 1 line 2 is incomplete/unclear (ends with “500க்கும் மேற்பட்ட” without specifying what)
+  Slide 2 line 1 is incomplete/unclear (ends with “300க்கும் மேற்பட்ட” without stating what)
+  Slide 2 line 3 is incomplete/unclear (missing verb after “சோதனை”)
+  Reel script omits the article’s mention that the police’s surprise action caused commotion in Anna Salai
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Slide 1 line 2 is incomplete/unclear (ends with “500க்கும் மேற்பட்ட” without specifying what)
+  fact-check: Slide 2 line 1 is incomplete/unclear (ends with “300க்கும் மேற்பட்ட” without stating what)
+  fact-check: Slide 2 line 3 is incomplete/unclear (missing verb after “சோதனை”)
+  fact-check: Reel script omits the article’s mention that the police’s surprise action caused commotion in Anna Salai
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The draft says the 300+ vehicles were fined for being parked, but the article says the fines were for the parked vehicles and for not wearing helmets and drink-driving checks; the reel_script and slides say 'போலீசார் அபராதம் விதித்தனர்' on parked vehicles, which is consistent, but the caption says 'நள்ளிரவு வாகன நிறுத்தம்' fines - no direct error here; however, the reel_script lists 'நள்ளிரவில் நிறுத்தப்பட்ட 300க்கும் மேற்பட்ட வாகனங்களுக்கு' which conflates the 300 fined vehicles with the 500 parked vehicles in the same sentence context, mixing two different counts
+  The reel_script and slides say 'நள்ளிரவு 12 மணி முதல் அதிகாலை 4 மணி வரை 500க்கும் மேற்பட்ட சொகுசு கார்கள், பைக்குகள் நிறுத்தப்பட்டன' - the article says vehicles were parked between 12 am and 4 am, which matches, but the reel_script also says 'அதிகாலை 4 மணி வரை' attributed to the police action context in the caption, mixing timing of parking and fining
+  The article says the vehicles were fined 'அந்த இடத்திலேயே' (on the spot), which the draft omits as a key fact of the action, though minor
+  The reel_script states 'போதைப் பொருள் நடமாட்டம் மற்றும் பாலியல் தொடர்பான சம்பவங்கள் அதிகம் இருப்பதாக' as established cause of the action, while the article only reports it as an intelligence warning - a framing that overstates it as fact
+  The reel_script and caption describe the people at the restaurants as 'இளைஞர்களும் குடும்பத்தினரும்' while the article says 'வாலிபர்கள் மற்றும் குடும்பத்தினர்' - acceptable wording, not a problem
+  The article's wording of the 500+ vehicles is 'நிறுத்தி வைக்கின்றனர்' (habitual) while the draft presents it as a specific night's event; the caption then says 'நேற்று நள்ளிரவு 300க்கும் மேற்பட்ட பைக், கார்களுக்கு அபராதம்' which is consistent but the 500 figure is described as happening every night without the article saying so
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The draft says the 300+ vehicles were fined for being parked, but the article says the fines were for the parked vehicles and for not wearing helmets and drink-driving checks; the reel_script and slides say 'போலீசார் அபராதம் விதித்தனர்' on parked vehicles, which is consistent, but the caption says 'நள்ளிரவு வாகன நிறுத்தம்' fines - no direct error here; however, the reel_script lists 'நள்ளிரவில் நிறுத்தப்பட்ட 300க்கும் மேற்பட்ட வாகனங்களுக்கு' which conflates the 300 fined vehicles with the 500 parked vehicles in the same sentence context, mixing two different counts
+  fact-check: The reel_script and slides say 'நள்ளிரவு 12 மணி முதல் அதிகாலை 4 மணி வரை 500க்கும் மேற்பட்ட சொகுசு கார்கள், பைக்குகள் நிறுத்தப்பட்டன' - the article says vehicles were parked between 12 am and 4 am, which matches, but the reel_script also says 'அதிகாலை 4 மணி வரை' attributed to the police action context in the caption, mixing timing of parking and fining
+  fact-check: The article says the vehicles were fined 'அந்த இடத்திலேயே' (on the spot), which the draft omits as a key fact of the action, though minor
+  fact-check: The reel_script states 'போதைப் பொருள் நடமாட்டம் மற்றும் பாலியல் தொடர்பான சம்பவங்கள் அதிகம் இருப்பதாக' as established cause of the action, while the article only reports it as an intelligence warning - a framing that overstates it as fact
+  fact-check: The reel_script and caption describe the people at the restaurants as 'இளைஞர்களும் குடும்பத்தினரும்' while the article says 'வாலிபர்கள் மற்றும் குடும்பத்தினர்' - acceptable wording, not a problem
+  fact-check: The article's wording of the 500+ vehicles is 'நிறுத்தி வைக்கின்றனர்' (habitual) while the draft presents it as a specific night's event; the caption then says 'நேற்று நள்ளிரவு 300க்கும் மேற்பட்ட பைக், கார்களுக்கு அபராதம்' which is consistent but the 500 figure is described as happening every night without the article saying so
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  slide 3 line 2 longer than 60 characters
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'ஓட்டேரி' and the news itself, e.g. 'ஓட்டேரி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('பெரம்பூர்: பைக்கில் சென்றபோது மாஞ்சா நூல் கழுத்தை அறுத்து பட'); 2 ('இவர் கடந்த 2 ஆண்டுகளாக வியாசர்பாடி போக்குவரத்து பிரிவில் ஏட்'); 4 ('இதுகுறித்து மணி கொடுத்த புகாரின்படி, ஓட்டேரி இன்ஸ்பெக்டர் ரா')
-ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption states the posting date as 2026 டிசம்பர் 6 (yesterday), which is not in the article; the article only says 'நேற்று' without a date.
-  The caption invents ages for the accused (முகிலன் 25 வயது, பரத் 25 வயது, ஜனா 23 வயது, அருண் 34 வயது); the article gives the ages 25, 25, 23 and 34 only in parentheses after their names, so this is consistent, but the caption also adds 'வயது' labels that are fine — no problem found here.
-  The caption's 'நாள்: 2026 டிசம்பர் 6' is an invented date for the incident, not supported by the article.
-  The caption contains an English line ('Policeman's neck slit by manja string in Ottery...') that is not part of the article and adds an unsupported English headline, which is extra content not in the source.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption states the posting date as 2026 டிசம்பர் 6 (yesterday), which is not in the article; the article only says 'நேற்று' without a date.
-  fact-check: The caption invents ages for the accused (முகிலன் 25 வயது, பரத் 25 வயது, ஜனா 23 வயது, அருண் 34 வயது); the article gives the ages 25, 25, 23 and 34 only in parentheses after their names, so this is consistent, but the caption also adds 'வயது' labels that are fine — no problem found here.
-  fact-check: The caption's 'நாள்: 2026 டிசம்பர் 6' is an invented date for the incident, not supported by the article.
-  fact-check: The caption contains an English line ('Policeman's neck slit by manja string in Ottery...') that is not part of the article and adds an unsupported English headline, which is extra content not in the source.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-01:06:48 RN-542 FIXED - posts with the corrected text: ஒட்டேரியில் பைக்கில் சென்ற போலீஸ் ஏட்டின் கழுத்தை மாஞ்சா நூல் அறுத்தது
+ok groq/qwen/qwen3.8-27b (3s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+05:07:44 RN-547 FIXED - posts with the corrected text: அண்ணாசாலையில் நள்ளிரவு இடையூறு: 300க்கும் மேற்பட்ட வாகனங்களுக்கு அபராதம்
