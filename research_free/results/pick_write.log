@@ -1,153 +1,179 @@
-writing [N]: மணல் கடத்திய டிப்பர் லாரியை மடக்கி பிடித்த பெண் அதிகாரிகள்: 
-writing [N]: ரூ.50 லட்சம் போதைப்பொருள் பறிமுதல்: வீட்டில் பதுக்கிய பெண் ச
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: 'பார்ட்னரிடம்' ரூ.22 கோடி மோசடி: ரியல் எஸ்டேட் அதிபருக்கு 'க
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: ரூ.40 லட்சம் நில மோசடி பட்டாபிராம் நபர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: வழக்கறிஞரை தாக்கியோர் மீது நடவடிக்கை: போலீஸ் உறுதி
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50, ('ஆவடி: கொரட்டூரில் 40 லட்சம் ரூபாய் மதிப்பு நிலத்தை போலி ஆவணங'); 47 ('கர்நாடக மாநிலம், மாலூர் தாலுகாவைச் சேர்ந்தவர் மோகன கிருஷ்ணன்'); 50, ('இது குறித்து விசாரித்த இன்ஸ்பெக்டர் விஜயகுமார், நில மோசடியில')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (54s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  reel_script copies the article word for word (15 words in a row, 9% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 58 ('அமைந்தகரை, நெல்சன் மாணிக்கம் சாலையைச் சேர்ந்தவர் ராதாகிருஷ்ண'); 14 ('இதில், 14 ஏக்கர் நிலத்தை மட்டும் குடியிருப்புகளாக மாற்றி விற'); 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 40 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4398071 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439807120261208212045 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3-flash-preview (19s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('திருவள்ளூரைச் சேர்ந்த வழக்கறிஞர் சிவகுமாரை, கடந்த ஆக., 17ம் ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  reel_script copies the article word for word (15 words in a row, 18% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 40 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4398071 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439807120261208212045 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 08 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1,353 ('இவரது தாய் லைலாவின் பெயரில் சென்னை, கொரட்டூர், ஸ்ரீ குமரன் ந')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'திருவொற்றியூர்', e.g. 'திருவொற்றியூர்: ...' or 'திருவொற்றியூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 40 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4398071 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439807120261208212045 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 08 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (4s)
-factcheck by groq/openai/gpt-oss-120b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-free models unavailable: no free model answered: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-1
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1682. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'எழும்பூர்', e.g. 'எழும்பூர்: ...' or 'எழும்பூர்-இல் ...' - viewers share news of their own area
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('திருவள்ளூரைச் சேர்ந்த வழக்கறிஞர் சிவகுமாரை, கடந்த ஆக., 17ம் '); 25 ('அதைத்தொடர்ந்து, காவல் துறை உதவியுடன், வழக்கில் தொடர்புடைய சொ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script says the owner's son Mohana Krishnan did not visit the land; the article says the mother's name Laila was on the land and Mohana Krishnan is the son only by implication but the article gives him as a Karnataka resident aged 47 — the draft's 'அவரது மகன்' relationship is not stated in the article.
+  The caption and reel_script state the land-owner Laila's 'மகன்' relationship, which the article does not explicitly establish.
+  The reel_script says the land was sold by Sasikumar 'சதீஷ்' — article says Sasikumar sold to Satish, but the draft's reel_script omits that Sasikumar was given power of attorney through impersonation by the fake documents; it mixes the power-of-attorney and sale events into one sentence ('அந்த ஆவணங்களின்படி, சசிகுமார் என்பவருக்குப் பொது அதிகாரம் வழங்கப்பட்டது' is ungrammatical/unclear as to who granted it).
+  The reel_script says the 40 lakh loan was taken by Satish against the land documents deposited with LIC, but the article says Satish mortgaged the documents; the reel_script states the land itself was worth 40 lakh and the loan is also 40 lakh, conflating two facts.
+  The caption's 'தண்டுரை பகுதியைச் சேர்ந்த சசிகுமாரை' and the headline 'பட்டாபிராம் நபர்' are consistent, but the reel_script's 'பட்டாபிராம், தண்டுரை பகுதியைச் சேர்ந்த' phrasing is a garbled sentence with two place names and no clear meaning.
+  The reel_script omits the key fact that the arrest was made after investigation by Inspector Vijayakumar, and says 'நேற்று' without the article's date context; the reel_script also omits the fact that the complaint was filed by the son at Avadi central crime branch being linked to the discovery during the land sale.
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script says the owner's son Mohana Krishnan did not visit the land; the article says the mother's name Laila was on the land and Mohana Krishnan is the son only by implication but the article gives him as a Karnataka resident aged 47 — the draft's 'அவரது மகன்' relationship is not stated in the article.
+  fact-check: The caption and reel_script state the land-owner Laila's 'மகன்' relationship, which the article does not explicitly establish.
+  fact-check: The reel_script says the land was sold by Sasikumar 'சதீஷ்' — article says Sasikumar sold to Satish, but the draft's reel_script omits that Sasikumar was given power of attorney through impersonation by the fake documents; it mixes the power-of-attorney and sale events into one sentence ('அந்த ஆவணங்களின்படி, சசிகுமார் என்பவருக்குப் பொது அதிகாரம் வழங்கப்பட்டது' is ungrammatical/unclear as to who granted it).
+  fact-check: The reel_script says the 40 lakh loan was taken by Satish against the land documents deposited with LIC, but the article says Satish mortgaged the documents; the reel_script states the land itself was worth 40 lakh and the loan is also 40 lakh, conflating two facts.
+  fact-check: The caption's 'தண்டுரை பகுதியைச் சேர்ந்த சசிகுமாரை' and the headline 'பட்டாபிராம் நபர்' are consistent, but the reel_script's 'பட்டாபிராம், தண்டுரை பகுதியைச் சேர்ந்த' phrasing is a garbled sentence with two place names and no clear meaning.
+  fact-check: The reel_script omits the key fact that the arrest was made after investigation by Inspector Vijayakumar, and says 'நேற்று' without the article's date context; the reel_script also omits the fact that the complaint was filed by the son at Avadi central crime branch being linked to the discovery during the land sale.
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Police assure action against those who a': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 40 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4398071 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 439807120261208212045 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 08 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the woman was arrested/caught with the drugs hidden at home, but the article does not explicitly state she was arrested in this case; it only says she was found with drugs in her bag, questioned, and that police are questioning her.
-  The reel_script and slides say the 1.2 kg was found at her 'Naravarikuppam home' in a bundle; the article says the search was at her home in Naravarikuppam, which is consistent, but the slide 'யார் இவர்?' adds 'செங்குன்றம் அருகே' which is taken from the article and fine; however the slide 'இவ்வழக்கில் வேறு தொடர்புகள் உள்ளனவா என விசாரணை' (investigating whether other links exist) is an invented detail not in the article.
-  The caption and reel_script state the posting/event date as 'டிசம்பர் 7, 2026' tied to the seizure, which matches the article's 'டிச.,7' date, so no problem there.
-  The caption's 'நடவடிக்கை' line and the headline's 'சிக்கினார்' imply an arrest, which the article does not explicitly describe as an arrest.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the woman was arrested/caught with the drugs hidden at home, but the article does not explicitly state she was arrested in this case; it only says she was found with drugs in her bag, questioned, and that police are questioning her.
-  fact-check: The reel_script and slides say the 1.2 kg was found at her 'Naravarikuppam home' in a bundle; the article says the search was at her home in Naravarikuppam, which is consistent, but the slide 'யார் இவர்?' adds 'செங்குன்றம் அருகே' which is taken from the article and fine; however the slide 'இவ்வழக்கில் வேறு தொடர்புகள் உள்ளனவா என விசாரணை' (investigating whether other links exist) is an invented detail not in the article.
-  fact-check: The caption and reel_script state the posting/event date as 'டிசம்பர் 7, 2026' tied to the seizure, which matches the article's 'டிச.,7' date, so no problem there.
-  fact-check: The caption's 'நடவடிக்கை' line and the headline's 'சிக்கினார்' imply an arrest, which the article does not explicitly describe as an arrest.
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 4 must have 2-3 lines
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Thiruvottiyur: Women mining officials ca': real photos switched off
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-image match: False The image is an AI-generated conceptual graphic showing hands holding paperwork near a sand-loaded truck, not an actual 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and slides say the woman was arrested/detained ('பெண் கைது' in slide headline, 'பெண் கைது விசாரணை' in caption) — the article only says she was found with drugs and is being questioned; 'arrested' status is not explicitly stated for this case (only that she had a prior arrest).
-  The reel_script says 'ஜாமினில் வெளியே வந்தவர்' and the slide says 'ஜாமினில் வெளியே வந்தவர்' — fine — but slide 2 headline 'வீட்டில் பதுக்கிய பெண் கைது' asserts an arrest not stated in the article.
-  The reel_script and slides say the drugs were seized from 'her' home, which is supported, but the caption's 'நடவடிக்கை: ... பெண் கைது' again claims an arrest not in the article.
-  The reel_script says the bag was 'பேருந்தில் பயணம் செய்த ஒரு பெண்ணின் பையைச் சோதித்தபோது' — consistent with the article. However the caption says 'பேருந்தில் பயணம் செய்த பெண்ணின் பையில் மெத் ஆம்பெட்டமைன் இருந்தது' — consistent as well. No issue there.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and slides say the woman was arrested/detained ('பெண் கைது' in slide headline, 'பெண் கைது விசாரணை' in caption) — the article only says she was found with drugs and is being questioned; 'arrested' status is not explicitly stated for this case (only that she had a prior arrest).
-  fact-check: The reel_script says 'ஜாமினில் வெளியே வந்தவர்' and the slide says 'ஜாமினில் வெளியே வந்தவர்' — fine — but slide 2 headline 'வீட்டில் பதுக்கிய பெண் கைது' asserts an arrest not stated in the article.
-  fact-check: The reel_script and slides say the drugs were seized from 'her' home, which is supported, but the caption's 'நடவடிக்கை: ... பெண் கைது' again claims an arrest not in the article.
-  fact-check: The reel_script says the bag was 'பேருந்தில் பயணம் செய்த ஒரு பெண்ணின் பையைச் சோதித்தபோது' — consistent with the article. However the caption says 'பேருந்தில் பயணம் செய்த பெண்ணின் பையில் மெத் ஆம்பெட்டமைன் இருந்தது' — consistent as well. No issue there.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1682. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Thiruvottiyur: Women mining officials ca'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-2108","first":"RN-577"}
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the 'Mohana Krishnan' property was 'அபகரித்தது' (grabbed) but also says lands were 'விற்றார்' — no issue; however slides_spec line 'சதீஷ் ... ரூ.40' is truncated: the line '<b>ரூ.40' is cut off and missing 'லட்சம் கடன்' and the closing </b> tag, making it ungrammatical/unclear
+  The reel_script and caption state the land was worth Rs 40 lakh and the loan was Rs 40 lakh, which the article does not clearly support as the same figure for the loan (article says Satish got a loan of Rs 40 lakh on the documents — consistent), so no problem there; but the reel_script says 'லைலா பெயரில்' and then 'லைலா இறந்த பிறகு... நிலத்தைப் பார்வையிடவில்லை' — the article's 'lands owned by Mohana Krishnan's mother' is correctly reflected, so no problem
+  The reel_script and caption describe Mohana Krishnan's (the complainant's) mother Laila's name as the owner; the article says Laila's name was on the land, which matches, no issue
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the 'Mohana Krishnan' property was 'அபகரித்தது' (grabbed) but also says lands were 'விற்றார்' — no issue; however slides_spec line 'சதீஷ் ... ரூ.40' is truncated: the line '<b>ரூ.40' is cut off and missing 'லட்சம் கடன்' and the closing </b> tag, making it ungrammatical/unclear
+  fact-check: The reel_script and caption state the land was worth Rs 40 lakh and the loan was Rs 40 lakh, which the article does not clearly support as the same figure for the loan (article says Satish got a loan of Rs 40 lakh on the documents — consistent), so no problem there; but the reel_script says 'லைலா பெயரில்' and then 'லைலா இறந்த பிறகு... நிலத்தைப் பார்வையிடவில்லை' — the article's 'lands owned by Mohana Krishnan's mother' is correctly reflected, so no problem
+  fact-check: The reel_script and caption describe Mohana Krishnan's (the complainant's) mother Laila's name as the owner; the article says Laila's name was on the land, which matches, no issue
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Police assure action against those who a'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0107","first":"RN-579"}
 posting job started at once
-real photo step skipped for 'Drugs worth Rs 50 lakh seized in Madhava': real photos switched off
+real photo step skipped for 'Rs 40 lakh land fraud: Sasikumar of Patt': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Drugs worth Rs 50 lakh seized in Madhava'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-2108","first":"RN-578"}
+images made: 2 for 'Rs 40 lakh land fraud: Sasikumar of Patt'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0108","first":"RN-580"}
+real photo step skipped for 'Real estate owner Dharmesh arrested in A': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Real estate owner Dharmesh arrested in A'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0108","first":"RN-581"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/rs-50-lakh-woman-trapped-in-drug-seized-house/4397750
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/woman-officers-snatch-away-sand-smuggling-tipper-lorry/4397843
-candidate filter: collected=2
-to write: 2 Chennai district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Chennai; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/rs-40-lakh-land-fraud-person-arrested/4398071
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/rs-22-crores-fraud-with-partner-protects-real-estate-owner/4398145
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/action-against-those-who-attacked-lawyer-police/4398101
+candidate filter: collected=3
+to write: 3 Chennai district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Chennai; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
-filed: 2 Chennai district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 75 min
+filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
