@@ -3,90 +3,93 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/chennai-drug-bust-worth-1-crore",
-  "manual link added: https://www.dinakaran.com/news/tiger-vehicle-driver-vandalur-traffic-change",
-  "manual link added: https://www.polimernews.com/video/tiger-ventures-onto-road-in-vandalur-shocking-video-12876186",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/auto-driver-attacks-woman-after-forcing-her-to-fall-in-love-arrested/4397732",
+  "manual link added: https://www.dailythanthi.com/news/tamilnadu/death-on-duty-police-provide-financial-assistance-to-constables-family",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/deer-rescued-after-falling-into-dilapidated-well/4397681",
   "candidate filter: collected=3",
   "to write: 3 Chennai district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Chennai; time left 79 min",
-  "try (N) manual=True: https://www.polimernews.com/video/tiger-ventures-onto-road-i",
-  "try (N) manual=True: https://www.dinakaran.com/news/tiger-vehicle-driver-vandalur",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/chennai-drug-bus",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/death-on-duty-po",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min",
   "filed: 3 Chennai district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.6-flash for 10 min",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "ok gemini/gemini-3-flash-preview (10s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok gemini/gemini-3-flash-preview (16s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (6s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
@@ -95,182 +98,186 @@
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (8s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "வண்டலூரில் புலி சாலைக்கு வந்ததால் MTC பேருந்துகள் மாற்றுப்பாதையில்",
-   "english_headline": "Tiger on road at Vandalur: MTC buses diverted on alternate routes until further orders",
-   "category": "Roads & Transport",
-   "location": "Vandalur, Chennai district",
+   "tamil_headline": "பெரம்பூரில் பெண்ணை தாக்கிய ஆட்டோ ஓட்டுநர் சதீஷ் கைது",
+   "english_headline": "Auto driver Satheesh arrested for assaulting woman in Perambur who refused his advances",
+   "category": "Crime & Safety",
+   "location": "Perambur, Thiru.Vi.Ka. Nagar, Chennai district",
    "importance": "High",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "போக்குவரத்து மாற்றம்",
-    "loc": "வண்டலூர், சென்னை",
-    "hl1": "வண்டலூரில் புலி: பேருந்துகள்",
-    "hl2": "மறு உத்தரவு வரும் வரை",
-    "slides": [
-     {
-      "title": "ஏன் மாற்றம்?",
-      "lines": [
-       "வண்டலூர் புலி சாலைக்கு வந்ததால் போக்குவரத்து தடை",
-       "வண்டலூர் - கேளம்பாக்கம் சாலையில் தடை விதிக்கப்பட்டது",
-       "MTC பேருந்துகள் மாற்றுப்பாதையில் இயக்கப்படும்"
-      ]
-     },
-     {
-      "title": "தாம்பரம்",
-      "lines": [
-       "வண்டலூர் பூங்கா வழியாகச் செல்லும் பேருந்துகள் மாற்றம்",
-       "பெருங்களத்தூர், சதாநாதபுரம், நெடுங்குன்றம், கொளப்பாக்கம் வழி",
-       "கேளம்பாக்கம் செல்லும்"
-      ]
-     },
-     {
-      "title": "கிளாம்பாக்கம்",
-      "lines": [
-       "கேளம்பாக்கம், திருப்போரூர், மாமல்லபுரம் பேருந்துகள் மாற்றம்",
-       "கூடுவாஞ்சேரி, நெல்லிக்குப்பம், கொட்டமேடு வழியாக இயக்கம்",
-       "கொட்டமேட்டில் இடதுபுறம் திரும்பித் திருப்போரூர் வழி"
-      ]
-     },
-     {
-      "title": "பயணிகளுக்கு",
-      "lines": [
-       "மறு உத்தரவு வரும் வரை மாற்றம் நடைமுறையில் இருக்கும்",
-       "பயணத்தை முன்கூட்டியே திட்டமிட்டுக் கொள்ளுங்கள்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "வண்டலூர் புலி சாலைக்கு வந்ததால் அந்தப் பகுதியில் போக்குவரத்துக்குத் தடை விதிக்கப்பட்டுள்ளது. வண்டலூர் - கேளம்பாக்கம் சாலையில் பேருந்துகள் இயக்கப்படாது. அவ்வழியே இயக்கப்படும் எம் டி சி பேருந்துகள் மாற்றுப்பாதையில் செல்லும் என சென்னை மாநகர் போக்குவரத்துக் கழகம் அறிவித்துள்ளது. தாம்பரத்திலிருந்து வண்டலூர் பூங்கா வழியாகக் கேளம்பாக்கம் செல்லும் பேருந்துகள், பெருங்களத்தூர், சதாநாதபுரம், நெடுங்குன்றம், கொளப்பாக்கம் வழியாகச் செல்லும். கேளம்பாக்கத்திலிருந்து வண்டலூர் வழியாக வரும் பேருந்துகள் சோழிங்கநல்லூர் - கிழக்கு தாம்பரம் வழியாகக் கிளாம்பாக்கம் செல்லும். கிளாம்பாக்கத்திலிருந்து கேளம்பாக்கம், திருப்போரூர், மாமல்லபுரம் செல்லும் பேருந்துகள் கூடுவாஞ்சேரி, நெல்லிக்குப்பம், கொட்டமேடு வழியாக இயக்கப்படும். கொட்டமேட்டில் இடதுபுறம் திரும்பித் திருப்போரூர் வழியாகச் செல்லும். இந்த மாற்றங்கள் மறு உத்தரவு வரும் வரை நடைமுறையில் இருக்கும். பயணிகள் தங்கள் பயணத்தை முன்கூட்டியே திட்டமிட்டுக் கொள்ளுமாறு கேட்டுக்கொள்ளப்படுகிறார்கள். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 வண்டலூரில் புலி சாலைக்கு வந்ததால் MTC பேருந்துகள் மாற்றுப்பாதையில்\n\n📰 முழு விவரம்:\nவண்டலூர் புலி சாலைக்கு வந்ததால் வண்டலூர் - கேளம்பாக்கம் சாலையில் போக்குவரத்துக்குத் தடை விதிக்கப்பட்டுள்ளது. அவ்வழியே இயக்கப்படும் MTC பேருந்துகள் மாற்றுப்பாதையில் இயக்கப்படுகின்றன என சென்னை மாநகர் போக்குவரத்துக் கழகம் அறிவித்துள்ளது.\n🚌 தாம்பரம் - கேளம்பாக்கம்: வண்டலூர் பூங்கா வழியாகச் செல்லும் பேருந்துகள் பெருங்களத்தூர், சதாநாதபுரம், நெடுங்குன்றம், கொளப்பாக்கம் வழியாகச் செல்கின்றன.\n🚌 கேளம்பாக்கம் - கிளாம்பாக்கம் / தாம்பரம்: சோழிங்கநல்லூர் - கிழக்கு தாம்பரம் வழியாகச் செல்கின்றன.\n🚌 கிளாம்பாக்கம் - கேளம்பாக்கம் / திருப்போரூர் / மாமல்லபுரம்: கூடுவாஞ்சேரி, நெல்லிக்குப்பம், கொட்டமேடு வழியாக இயக்கப்படுகின்றன. கொட்டமேட்டில் இடதுபுறம் திரும்பித் திருப்போரூர் வழியாகச் செல்கின்றன.\nℹ️ மக்கள் கவனத்திற்கு: இந்த மாற்றங்கள் மறு உத்தரவு வரும் வரை நடைமுறையில் இருக்கும். பயணத்தை முன்கூட்டியே திட்டமிட்டுக் கொள்ளுங்கள்.\n\nChennai Vandalur tiger MTC bus diversion | Chennai news\n📍 வண்டலூர், சென்னை மாவட்டம் | 08 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Vandalur #ChennaiNews #சென்னை",
-   "prompts": "A Chennai MTC bus turns off a suburban highway at Vandalur, taking a diversion as police and forest staff stand behind barricades that block the road toward Kelambakkam. The road runs past the edge of the Vandalur zoo park, with dense green trees, a low boundary wall and roadside shops on one side. Two or three uniformed Tamil Nadu police officers in khaki stand at a distance, facing away, and a few commuters on two-wheelers and autorickshaws wait behind a line of orange traffic cones. The bus, in its usual green and white body, is seen from behind as it leaves the closed stretch. It is morning in soft daylight with a pale sky. Camera at eye level, 35 mm, wide enough to show the road, the barricades and the park greenery. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a row of orange traffic cones and a metal barricade placed across an empty tarmac road at Vandalur, with a stretch of dense zoo-park greenery and tall trees rising behind it. A small police barricade rests across the lane, and dry leaves and a broken edge of road lie on the asphalt in the foreground. Far in the background, a single MTC bus is seen turning away from the road. The light is early morning daylight, slightly hazy, with no people in the foreground. The scene conveys that the road is closed and traffic is being diverted. Camera low and close, 50 mm, shallow depth of field so the barricade is sharp and the background trees are softly blurred. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/tiger-vehicle-driver-vandalur-traffic-change",
-   "published": "2026-12-08T10:05:23+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/36f686a9c0e187b3.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/7cdb8373a6a6ed9b.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "வண்டலூர் சாலையில் புலி ஓடுதல் - பேருந்து ஹாரன் அடித்தது",
-   "english_headline": "Tiger spotted on Vandalur road; bus honks as it crosses",
-   "category": "Crime & Safety",
-   "location": "Vandalur, Chennai district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "விலங்கு எச்சரிக்கை",
-    "loc": "வண்டலூர், சென்னை",
-    "hl1": "வண்டலூர் சாலையில் புலி ஓடுதல்",
-    "hl2": "பேருந்து ஹாரன் அடித்தது",
-    "slides": [
-     {
-      "title": "சம்பவம்",
-      "lines": [
-       "வண்டலூர் பகுதி சாலையில் புலி தென்பட்டது",
-       "பராமரிப்பு மையத்தில் இருந்து புலி தப்பியது"
-      ]
-     },
-     {
-      "title": "பேருந்து காட்சி",
-      "lines": [
-       "பேருந்து ஓட்டுநர் ஹாரன் அடித்தார்",
-       "புலி சாலையை கடந்து ஓடியது"
-      ]
-     },
-     {
-      "title": "அதிர்ச்சி",
-      "lines": [
-       "சாலைப் பகுதியில் புலி ஓடுவது வீடியோவில் பதிவானது",
-       "மக்கள் மத்தியில் பெரும் அதிர்ச்சி ஏற்பட்டது"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "வண்டலூர் சாலையில் புலி ஓடுவது பதிவான வீடியோ மக்களை அதிர்ச்சிக்குள்ளாக்கியது. பராமரிப்பு மையத்தில் இருந்து புலி தப்பி வெளியேறியது. அந்த புலி வண்டலூர் பகுதி சாலையில் தென்பட்டது. அப்போது அங்கு ஒரு பேருந்து வந்தது. பேருந்து ஓட்டுநர் ஹாரன் அடித்தார். ஹாரன் அடித்தபடி பேருந்து சென்றது. அந்த நேரத்தில் புலி சாலையை கடந்து ஓடியது. இந்த பரபரப்பு காட்சிகள் வீடியோவில் பதிவாகி உள்ளன. சாலைப் பகுதியில் புலி இருப்பதால் மக்கள் மத்தியில் பெரும் கவலை நிலவுகிறது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 வண்டலூர் சாலையில் புலி ஓடுதல் - பேருந்து ஹாரன் அடித்தது\n\n📰 முழு விவரம்:\nபராமரிப்பு மையத்தில் இருந்து ஒரு புலி தப்பி வெளியேறியுள்ளது. அந்த புலி வண்டலூர் பகுதி சாலையில் தென்பட்டது. அப்போது அங்கு ஒரு பேருந்து வந்தது. பேருந்து ஓட்டுநர் ஹாரன் அடித்தார். ஹாரன் அடித்தபடி பேருந்து சென்றது. அந்த நேரத்தில் புலி சாலையை கடந்து ஓடியது. இந்த பரபரப்பு காட்சிகள் வீடியோவில் பதிவாகி உள்ளன. சாலைப் பகுதியில் புலி இருப்பதால் மக்கள் மத்தியில் பெரும் அதிர்ச்சி ஏற்பட்டுள்ளது.\n\n📍 இடம்: வண்டலூர், சென்னை\nℹ️ மக்கள் கவனத்திற்கு: சாலைப் பகுதியில் புலி இருப்பதால் கவனமாக இருக்கவும்.\n\nTiger spotted on Vandalur road | Chennai news\n📍 Vandalur, Chennai | 08/12/2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Vandalur #ChennaiNews #சென்னை",
-   "prompts": "A tiger crosses a tarred two-lane road at the edge of Vandalur in Chennai district, its striped body in mid-stride as it moves away from a public bus stopped a short distance behind it. The bus, a red-and-white MTC-style town bus, has its horn sounding, and its front lights are on in the daylight. Along the roadside are a low compound wall, a few roadside trees and the green edge of a forest-like landscape, while a two-wheeler and an autorickshaw are halted on the shoulder. Two forest department staff in khaki uniform stand far away near the roadside, seen from behind and slightly blurred, with a few onlookers at a safe distance. It is bright daylight with a clear sky and soft morning light, and the camera is at eye level, 35 mm wide, showing the full road, the bus and the tiger together. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the tiger's front paws and striped legs on the tarred road surface, captured mid-crossing with the dusty road markings and loose gravel visible under its feet. Behind the animal, slightly out of focus, the front bumper and headlight of a stopped bus are visible, with its horn-blaring stance suggested by the stillness of the vehicle. The road edge shows a low roadside drain, dry grass and a bit of green shrub, and the light is warm and natural daylight with a soft haze. The camera is low and close, around 35 mm, focused on the tiger's movement while keeping the bus and roadside blurred in the background. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.polimernews.com/video/tiger-ventures-onto-road-in-vandalur-shocking-video-12876186",
-   "published": "2026-12-08T12:08:55+05:30",
-   "verification": "DRAFT (groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: fact-check: The draft says the bus driver sounded the horn, but the article only says the bus was moving while honking (\"ஹாரன் அடித்தபடி பேருந்து சென்றபோது\"); the driver is not named or described, so 'ஓட்டுநர்' is an added detail, though minor.; fact-check: The reel_script and caption state the tiger 'escaped' from a maintenance centre and 'தப்பி வெளியேறியது' as a cause, which the article does mention (பராமரிப்பு மையத்தில் தப்பிய புலி), so this is consistent; however the draft's statement that the video 'recorded' the scene and public 'great fear' (பெரும் கவலை / பெரும் அதிர்ச்சி) are embellishments not stated in the article.; fact-check: The caption's 'மக்கள் கவனத்திற்கு: ... கவனமாக இருக்கவும்' safety advisory is an addition not present in the article.",
-   "note": "free-model draft groq/qwen/qwen3.8-27b, 1 attempt(s), 3 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/b79acf7332bfb628.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/4e5d9831e7bb7aa9.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "சென்னையில் ரூ. 1 கோடி மதிப்புள்ள போதைப்பொருள் பறிமுதல்: ஒரு பெண் கைது",
-   "english_headline": "Drugs worth Rs 1 crore seized in Chennai; woman arrested",
-   "category": "Crime & Safety",
-   "location": "Sengundram, Chennai district",
-   "importance": "High",
-   "scope": "",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "போதைப்பொருள் கைது",
-    "loc": "செங்குன்றம், சென்னை",
-    "hl1": "செங்குன்றத்தில் ரூ. 1 கோடி போதைப்பொருள்",
-    "hl2": "ஒரு பெண் கைது",
+    "cat": "குற்றம்",
+    "loc": "பெரம்பூர், சென்னை",
+    "hl1": "பெரம்பூரில் பெண்ணை தாக்கிய ஆட்டோ",
+    "hl2": "காதலிக்க வற்புறுத்தியதால்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "செங்குன்றம் நாரவாரிகுப்பத்தில் போதைப்பொருள் பறிமுதல்",
-       "சந்தை மதிப்பு <b>ரூ. 1 கோடி</b> என போலீசார் தெரிவிப்பு",
-       "ரகசியத் தகவலின் அடிப்படையில் சோதனை நடத்தப்பட்டது"
+       "பெரம்பூரில் ஆட்டோ ஓட்டுநர் சதீஷ் (27 வயது), கைது",
+       "தன்னுடன் பழகும்படி பெண்ணை வற்புறுத்தி தாக்கினார்",
+       "பெண் மறுத்ததால் சதீஷ் ஆத்திரமடைந்தார்"
       ]
      },
      {
-      "title": "யார் கைது?",
+      "title": "எங்கே, எப்போது?",
       "lines": [
-       "கவுசியா (<b>36 வயது</b>) என்ற பெண் கைது",
-       "வீட்டில் <b>1.14 கிலோ</b> மெத்தபெட்டமைன் கண்டுபிடிப்பு",
-       "மாதவரம் போலீஸ் நிலையத்தில் ஒப்படைக்கப்பட்டார்"
+       "திரு.வி.க.நகர், தணிகைவேல் தெருவில் நடந்தது",
+       "<b>நேற்று முன்தினம்</b> இரவு சுமார் <b>10 மணி</b>க்கு",
+       "தாக்கப்பட்ட 30 வயது பெண், ரேபிடோ ஸ்கூட்டர் ஓட்டுநர்"
+      ]
+     },
+     {
+      "title": "காயமும்",
+      "lines": [
+       "முகத்தில் பலத்த காயம், பல் உடைந்தது",
+       "பெரியார் நகர் அரசு மருத்துவமனையில் சிகிச்சை",
+       "போலீசார் வழக்குப் பதிவு செய்து கைது; சிறையில் அடைப்பு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "பெரம்பூரில் பெண்ணை தாக்கிய ஆட்டோ ஓட்டுநர் சதீஷ் (27 வயது), கைது செய்யப்பட்டுள்ளார். தன்னுடன் பழகும்படி அவர் பெண்ணை வற்புறுத்தியுள்ளார். பெரம்பூரைச் சேர்ந்த 30 வயது பெண் ரேபிடோ நிறுவனத்தில் ஸ்கூட்டர் ஓட்டி வருகிறார். மூன்று ஆண்டுகளாக கணவரை பிரிந்து தனியாக வசிக்கிறார். சதீஷுடன் நட்பாகப் பழகி வந்த அவர், பின்னர் பேசுவதை நிறுத்திவிட்டார். இதனால் ஆத்திரமடைந்த சதீஷ், நேற்று முன்தினம் இரவு சுமார் 10 மணிக்கு திரு.வி க நகர், தணிகைவேல் தெரு வழியாகச் சென்ற அப்பெண்ணை வழிமறித்தார். தொடர்ந்து பழகும்படி வற்புறுத்தினார். அப்பெண் மறுத்ததால் சரமாரியாகத் தாக்கினார். இதில் முகத்தில் பலத்த காயமடைந்து பல் உடைந்தது. பெரியார் நகர் அரசு மருத்துவமனையில் அப்பெண் சிகிச்சை பெற்று வருகிறார். புகாரின்படி திரு.வி க நகர் போலீசார் வழக்குப் பதிவு செய்தனர். வெற்றி நகரைச் சேர்ந்த ஆட்டோ ஓட்டுநர் சதீஷை கைது செய்தனர். அவர் மீது பெண் வன்கொடுமை தடுப்புச் சட்டத்தின் கீழ் வழக்குப் பதிவு செய்யப்பட்டது. நீதிமன்றத்தில் ஆஜர்படுத்தி, நேற்று சிறையில் அடைக்கப்பட்டார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 பெரம்பூரில் பெண்ணை தாக்கிய ஆட்டோ ஓட்டுநர் சதீஷ் கைது\n\n📰 முழு விவரம்:\nபெரம்பூரைச் சேர்ந்த 30 வயது பெண், ரேபிடோ நிறுவனத்தில் ஸ்கூட்டர் ஓட்டி வருகிறார். மூன்று ஆண்டுகளாக கணவரைப் பிரிந்து தனியாக வசிக்கிறார்.\nசதீஷுடன் நட்பாகப் பழகி வந்த அவர், பின்னர் பேசுவதை நிறுத்திவிட்டார். இதனால் ஆத்திரமடைந்த சதீஷ், நேற்று முன்தினம் இரவு சுமார் 10 மணிக்கு திரு.வி.க.நகர், தணிகைவேல் தெருவில் அப்பெண்ணை வழிமறித்து, தன்னுடன் பழகும்படி வற்புறுத்தினார்.\nஅவர் மறுத்ததால் சரமாரியாகத் தாக்கினார். இதில் முகத்தில் பலத்த காயமடைந்து பல் உடைந்தது. பெரியார் நகர் அரசு மருத்துவமனையில் சிகிச்சை பெற்று வருகிறார்.\n👮 புகாரின்படி திரு.வி.க.நகர் போலீசார் வழக்குப் பதிவு செய்து, வெற்றி நகரைச் சேர்ந்த ஆட்டோ ஓட்டுநர் சதீஷ் (27 வயது), என்பவரை கைது செய்தனர். அவர் மீது பெண் வன்கொடுமை தடுப்புச் சட்டத்தின் கீழ் வழக்குப் பதிவு செய்து, நீதிமன்றத்தில் ஆஜர்படுத்தி நேற்று சிறையில் அடைத்தனர்.\n\nAuto driver arrested for assaulting woman in Perambur | Chennai news\n📍 பெரம்பூர், சென்னை மாவட்டம் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Perambur #குற்றம் #ChennaiNews",
+   "prompts": "A Tamil Nadu police sub-inspector in khaki uniform stands beside a white-and-black Chennai police jeep as a young auto-rickshaw driver in a plain shirt and trousers is led by the arm toward a court van, his face turned away from the camera. The setting is a narrow residential street in Perambur, Thiru.Vi.Ka. Nagar, Chennai, lined with low concrete houses, tiled roofs and a few parked two-wheelers. It is night, around 10 pm, lit by yellowish street lamps. Two other police constables in khaki stand at a distance near the jeep. A few neighbours in sarees and lungis watch quietly from doorways far off, seen from behind and slightly blurred. The arrested man is seen from behind or in profile with no face detail. Shot at eye level on a 35 mm lens, wide enough to show the street and the police vehicle, with the dark night sky above. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a cracked black Rapido-style scooter helmet resting on the seat of a parked two-wheeler on a Chennai residential street at night, beside a small roadside drain and a crumpled dupatta lying on the pavement. Behind it, slightly out of focus, a Tamil Nadu police jeep with its lights on and two constables in khaki standing at a distance. The street is in Perambur, lined with low concrete houses and a dim street lamp casting yellow light. Time is around 10 pm, the air quiet and empty. No people are clearly visible, only the blurred figures of police far behind. Shot at low angle on a 50 mm lens, shallow depth of field, emphasising the helmet and the empty scooter as a quiet sign of the assault. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/auto-driver-attacks-woman-after-forcing-her-to-fall-in-love-arrested/4397732",
+   "published": "2026-12-08T16:50:15+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption copies the article word for word (18 words in a row, 31% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/8a15b4d721cc38ad.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/a28404fe3ff605fb.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "சேலையூரில் பாழடைந்த கிணற்றில் விழுந்த புள்ளிமான் குட்டி மீட்பு",
+   "english_headline": "Spotted deer fawn rescued from abandoned well in Chennai's Selaiyur",
+   "category": "Civic Issues",
+   "location": "Selaiyur, Karnan Street - Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "விலங்கு மீட்பு",
+    "loc": "சேலையூர், சென்னை",
+    "hl1": "சேலையூரில் கிணற்றில் விழுந்த மான் மீட்பு",
+    "hl2": "தீயணைப்புத் துறை மீட்பு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "சேலையூர், கர்ணன் தெருவில் புள்ளி மான் குட்டி கிணற்றில்",
+       "இன்று <b>8 டிசம்பர்</b> அதிகாலை கிணற்றில் விழுந்தது",
+       "கிணறு மூடப்படாமல் இருந்தது"
+      ]
+     },
+     {
+      "title": "எப்படி மீட்பு?",
+      "lines": [
+       "மேடவாக்கம் தீயணைப்பு வீரர்கள் வந்தனர்",
+       "அரை மணி நேர போராட்டத்துக்கு பின் மீட்டனர்",
+       "மான் குட்டி உயிருடன் மீட்கப்பட்டது"
       ]
      },
      {
       "title": "அடுத்து என்ன?",
       "lines": [
-       "போதைப்பொருள் எங்கிருந்து கிடைத்தது என விசாரணை",
-       "இந்தக் கடத்தலில் யார் யாருக்குத் தொடர்பு என விசாரணை",
-       "விசாரணை தொடர்ந்து நடைபெற்று வருகிறது"
+       "மானை வன அலுவலரிடம் ஒப்படைத்தனர்",
+       "சொத்துப் பிரச்னையால் கிணறு பயன்படுத்தப்படாமல் உள்ளது",
+       "கிணற்றை முறைப்படி மூட வேண்டும் என கோரிக்கை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "செங்குன்றத்தில் ஒரு கோடி ரூபாய் மதிப்புள்ள போதைப்பொருள் பறிமுதல் செய்யப்பட்டுள்ளது. சென்னையை அடுத்த செங்குன்றம் நாரவாரிகுப்பம் பகுதியில் போதைப்பொருள் பதுக்கி வைக்கப்பட்டிருப்பதாக உளவுத்துறை போலீசாருக்கு ரகசியத் தகவல் கிடைத்தது. அந்தத் தகவலின் அடிப்படையில் போதைப்பொருள் தடுப்பு உளவுத்துறை போலீசார் நேற்று மாலை அதிரடி சோதனை நடத்தினர். கவுசியா என்ற 36 வயது பெண்ணின் வீட்டில் சோதனை நடைபெற்றது. அந்த வீட்டில் 1.14 கிலோ மெத்தபெட்டமைன் போதைப்பொருள் பதுக்கி வைக்கப்பட்டிருந்தது. போலீசார் போதைப்பொருளைப் பறிமுதல் செய்து, கவுசியாவைக் கைது செய்தனர். கைது செய்யப்பட்ட அவரை மாதவரம் போலீஸ் நிலையத்தில் ஒப்படைத்தனர். பறிமுதல் செய்யப்பட்ட போதைப்பொருளின் சந்தை மதிப்பு ஒரு கோடி ரூபாய் என போலீசார் தெரிவித்துள்ளனர். போதைப்பொருள் எங்கிருந்து கிடைத்தது, இந்தக் கடத்தலில் யார் யாருக்குத் தொடர்பு என்பது குறித்து போலீசார் விசாரணை நடத்தி வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 செங்குன்றத்தில் ரூ. 1 கோடி போதைப்பொருள் பறிமுதல் - ஒரு பெண் கைது\n\n📰 முழு விவரம்:\nசென்னையை அடுத்த செங்குன்றம் நாரவாரிகுப்பத்தில் போதைப்பொருள் பதுக்கி வைக்கப்பட்டிருப்பதாக உளவுத்துறை போலீசாருக்கு ரகசியத் தகவல் கிடைத்தது. அதன் அடிப்படையில் போதைப்பொருள் தடுப்பு உளவுத்துறை போலீசார் நேற்று மாலை கவுசியா (36 வயது) வீட்டில் சோதனை நடத்தினர். வீட்டில் 1.14 கிலோ மெத்தபெட்டமைன் போதைப்பொருள் இருந்தது. போலீசார் பறிமுதல் செய்து கவுசியாவைக் கைது செய்து மாதவரம் போலீஸ் நிலையத்தில் ஒப்படைத்தனர். பறிமுதல் செய்யப்பட்ட போதைப்பொருளின் சந்தை மதிப்பு ரூ. 1 கோடி.\n📍 இடம்: செங்குன்றம் நாரவாரிகுப்பம், சென்னை\n👮 நடவடிக்கை: கவுசியா கைது; போதைப்பொருள் பறிமுதல்\nℹ️ போதைப்பொருள் எங்கிருந்து கிடைத்தது, யார் யாருக்குத் தொடர்பு என போலீசார் விசாரணை நடத்தி வருகின்றனர்.\n\nChennai drugs worth Rs 1 crore seized, woman arrested | Chennai news\n📍 செங்குன்றம், சென்னை மாவட்டம் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Sengundram #போதைப்பொருள் #ChennaiNews",
-   "prompts": "In a modest house courtyard in Naravarikuppam, Sengundram, on the outskirts of Chennai, a team of Tamil Nadu anti-narcotics intelligence police in khaki stands around a plastic table where packets of seized methamphetamine drug, about 1.14 kg, are neatly laid out for evidence. Seen from behind at a distance, two female police constables and a male officer in uniform are photographing and sorting the packets while a plain-clothes officer writes on a register. The house has a sloping tiled roof, a low brick compound wall, a steel gate and a concrete floor, typical of a semi-urban Chennai street. A two-wheeler is parked near the gate and a few neighbours in the lane watch from behind the wall. It is early evening, with warm yellow light from a single bulb and fading daylight. The camera is at eye level, 35 mm lens, wide enough to show the house and the police team. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a plastic table in a house in Sengundram, Chennai, where a heap of sealed, transparent packets filled with white crystalline methamphetamine drug, about 1.14 kg in total, is spread out as police evidence. A gloved hand in khaki uniform sleeve places a small digital weighing scale beside the packets, and a few loose packets lie on a steel plate. Behind them, slightly out of focus, a khaki-clad police officer stands with his back to the camera. The surface is a cheap green tabletop with a steel tiffin box and a plastic bag nearby. The evening light is dim and warm from a tube light. The camera is slightly high, 35 mm lens, close enough that the drugs and scale are the clear focus. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/chennai-drug-bust-worth-1-crore",
-   "published": "2026-12-08T06:30:17Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "reel_script": "சேலையூர் கர்ணன் தெருவில் பாழடைந்த கிணற்றில் புள்ளிமான் குட்டி ஒன்று தவறி விழுந்தது. இன்று 8 டிசம்பர் அதிகாலை இந்தச் சம்பவம் நடந்தது. அந்தக் கிணறு தனியாருக்குச் சொந்தமான இடத்தில் மூடப்படாமல் இருந்தது. இதையடுத்து, தகவல் அறிந்த மேடவாக்கம் தீயணைப்பு வீரர்கள் விரைந்து வந்தனர். அரை மணி நேர போராட்டத்துக்குப் பின் மான் குட்டியை உயிருடன் மீட்டனர். பின்னர் அதை வன அலுவலரிடம் ஒப்படைத்தனர். சொத்துப் பிரச்னை காரணமாகக் கிணறு பயன்படுத்தப்படாமல் உள்ளது. இதனால், விலங்குகளும் மனிதர்களும் விழுவது வழக்கமாக உள்ளது. விபரீதம் நிகழும் முன் கிணற்றை முறைப்படி மூட வேண்டும் என விலங்கு நல ஆர்வலர்கள் கோரியுள்ளனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🦌 சேலையூரில் கிணற்றில் விழுந்த புள்ளிமான் குட்டி உயிருடன் மீட்பு\n\n📰 முழு விவரம்:\nசேலையூர், கர்ணன் தெருவில் தனியாருக்குச் சொந்தமான இடத்தில் உள்ள பாழடைந்த கிணறு மூடப்படாமல் இருந்தது. இன்று (8 டிசம்பர்) அதிகாலை அதில் புள்ளிமான் குட்டி ஒன்று தவறி விழுந்தது.\nதகவல் அறிந்த மேடவாக்கம் தீயணைப்பு வீரர்கள் அரை மணி நேர போராட்டத்துக்குப் பின் மான் குட்டியை உயிருடன் மீட்டனர். பின்னர் அதை வன அலுவலரிடம் ஒப்படைத்தனர்.\nசொத்துப் பிரச்னை காரணமாக அந்தக் கிணறு பயன்படுத்தப்படாமல் உள்ளது. அதில் விலங்குகளும் மனிதர்களும் விழுவது வழக்கமாக உள்ளது.\nவிபரீதம் நிகழும் முன் கிணற்றை முறைப்படி மூட வேண்டும் என பிராணிகள் நல ஆர்வலர்கள் கோரியுள்ளனர்.\n📍 இடம்: சேலையூர், கர்ணன் தெரு, சென்னை\n🗓️ நாள்: 8 டிசம்பர் 2026\n🕘 நேரம்: அதிகாலை\n🚒 நடவடிக்கை: மேடவாக்கம் தீயணைப்புத் துறையினர் மீட்பு; வனத்துறையிடம் ஒப்படைப்பு\n\nSpotted deer fawn rescued from well in Selaiyur, Chennai | Chennai news\n📍 சேலையூர், சென்னை மாவட்டம் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Selaiyur #வன_உயிரினம் #ChennaiNews",
+   "prompts": "A fire and rescue team in khaki uniform kneels at the rim of an abandoned, unfenced brick well on a quiet residential street in Selaiyur, Chennai, while a small spotted deer fawn is lifted out of the well on a rope in the early morning light. Seen from a distance at eye level, the scene shows the sagging concrete rim of the old well with weeds and cracked bricks around it, a few plain houses and a compound wall behind, and a red fire service vehicle parked at the edge of the lane. Two firefighters in khaki and one forest department official in uniform stand near the well, seen from behind or in soft focus, and a few onlookers stand back at a distance. The fawn's pale spotted coat is the clear focal point, held in a rope sling above the open shaft. The light is soft morning daylight with a low sun, the street is dusty and empty of traffic, and the shot is taken with a 35 mm lens, wide enough to show the well, the street and the rescue team together. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the dilapidated, uncovered open well on a Chennai street in Selaiyur, showing its broken brick rim, crumbling plaster and dark water visible deep inside the shaft, with a loose rope hanging over the edge and a few dry leaves and litter scattered on the ground. Beside it lies a bundle of rope and a rescue hook left by the firefighters, and in the far background a small spotted deer fawn is seen being carried away wrapped in a cloth by a uniformed forest official, slightly out of focus. Concrete compound wall and a plain residential house wall form the backdrop, with no people in sharp focus. The light is clear early morning daylight, the mood calm and tense. The camera is at slightly high eye level with a 35 mm lens, focused on the dangerous open well rim so the viewer understands the hazard that caused the rescue. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/deer-rescued-after-falling-into-dilapidated-well/4397681",
+   "published": "2026-12-08T15:46:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4397122 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 07 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 21 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/d16f85b76807ff23.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/34b2ff358065e545.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/b4e26071af499817.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/8d0fc381beefd7c0.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "சென்னை பெருநகரம்: பணியின் போது உயிரிழந்த காவலர் குடும்பத்திற்கு 1997 பேட்ச் காவலர்கள் ரூ.13.57 லட்சம் நிதியுதவி",
+   "english_headline": "Chennai city: 1997 batch policemen give Rs 13.57 lakh to the family of late Sub-Inspector Ramakrishnan",
+   "category": "Government & Services",
+   "location": "Chennai city, Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "காவலர் நலன்",
+    "loc": "சென்னை பெருநகரம்",
+    "hl1": "சென்னை பெருநகரம்: காவலர்",
+    "hl2": "1997 பேட்ச் காவலர்கள்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "சென்னை பெருநகர ஆயுதப்படை-II சிறப்பு உதவி ஆய்வாளர்",
+       "அவர் கடந்த <b>3ஆம் தேதி</b> உடல்நலக் குறைவால் உயிரிழந்தார்",
+       "1997 பேட்ச் காவலர்கள் நிதி வசூலித்து உதவினர்"
+      ]
+     },
+     {
+      "title": "யார் உதவினர்?",
+      "lines": [
+       "1997 பேட்ச் காவலர்கள் <b>2,586 பேர்</b> தொகை அளித்தனர்",
+       "குழு பெயர்: காக்கும் காவல் நண்பர்கள்",
+       "மொத்த தொகை <b>ரூ.13,57,000</b>"
+      ]
+     },
+     {
+      "title": "தொகை எப்படி?",
+      "lines": [
+       "இரு மகன்கள் பெயரில் தலா <b>ரூ.5 லட்சம்</b> வைப்பு நிதி",
+       "வங்கி, அஞ்சலகத்தில் வைப்பு நிதி",
+       "மீதி <b>ரூ.3,57,000</b> மனைவி வங்கிக் கணக்கில்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சென்னை பெருநகரில் காவலர் குடும்பத்துக்கு ரூ.13.57 லட்சம் நிதியுதவி வழங்கப்பட்டது. சென்னை பெருநகர ஆயுதப்படை-ஐ ஐ இல் பணிபுரிந்த சிறப்பு உதவி ஆய்வாளர் ராமகிருஷ்ணன் கடந்த 3ஆம் தேதி உடல்நலக் குறைவால் உயிரிழந்தார். அவர் 1997ஆம் ஆண்டு 31.10.1997 அன்று இரண்டாம் நிலைக் காவலராகப் பணியில் சேர்ந்தவர். அதே 1997 பேட்ச் காவலர்கள் 2,586 பேர் ஒன்றிணைந்து, காக்கும் காவல் நண்பர்கள் என்ற குழு மூலம் தொகையைத் திரட்டினர். மொத்தம் ரூபாய் 13,57,000 திரட்டப்பட்டது. டிசம்பர் 6ஆம் தேதி ராமகிருஷ்ணனின் இல்லத்தில், அவரது மனைவி மோகனப்பிரியாவிடம் அந்தத் தொகை வழங்கப்பட்டது. இதில் தலா 5 லட்சம் ரூபாய் அவரது இரு மகன்கள் பெயரில் வங்கி, அஞ்சலகத்தில் வைப்பு நிதியாகச் செலுத்தப்பட்டது. மீதமுள்ள 3,57,000 ரூபாய் மனைவியின் வங்கிக் கணக்கில் செலுத்தப்பட்டது. பணிச்சுமை, குடும்பச் சூழலுக்கு இடையிலும் காவல்துறையினர் ஒன்றிணைந்து உதவுவது பாராட்டப்படுகிறது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "👮 சென்னை பெருநகரில் காவலர் குடும்பத்துக்கு ரூ.13.57 லட்சம் நிதியுதவி\n\n📰 முழு விவரம்:\nசென்னை பெருநகர ஆயுதப்படை-II இல் பணிபுரிந்த சிறப்பு உதவி ஆய்வாளர் ராமகிருஷ்ணன் கடந்த 3ஆம் தேதி உடல்நலக் குறைவால் உயிரிழந்தார். அவர் 31.10.1997 அன்று இரண்டாம் நிலைக் காவலராகப் பணியில் சேர்ந்தவர். அவரது 1997 பேட்ச் காவலர்கள் 'காக்கும் காவல் நண்பர்கள்' என்ற வாட்ஸ்அப் குழு மூலம் நிதி திரட்டினர். தமிழ்நாடு முழுவதும் மாநகரங்கள், மாவட்டங்கள், காவல் பயிற்சிப் பள்ளிகளில் பணிபுரியும் 1997 பேட்ச் காவலர்கள் இதில் ஒருங்கிணைந்துள்ளனர். டிசம்பர் 6ஆம் தேதி 2,586 பேர் அளித்த ரூ.13,57,000 தொகை, மறைந்த ராமகிருஷ்ணனின் இல்லத்தில் மனைவி மோகனப்பிரியாவிடம் வழங்கப்பட்டது.\n💰 தலா ரூ.5 லட்சம் இரு மகன்கள் பெயரில் வங்கி, அஞ்சலகத்தில் வைப்பு நிதி\n💰 மீதம் ரூ.3,57,000 மனைவியின் வங்கிக் கணக்கில்\n\nChennai police colleagues help family with Rs 13.57 lakh | Chennai news\n📍 சென்னை பெருநகரம், சென்னை மாவட்டம் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #சென்னை #காவல்துறை",
+   "prompts": "Inside a modest Chennai house in the evening light, a row of uniformed Tamil Nadu policemen in khaki shirts and trousers stands in a small living room, seen from behind and at a distance. At the centre, a few senior officers in khaki hand a stack of cash bundles and bank passbooks to a woman in a plain cotton saree, her back partly turned to the camera, with two young men in shirts standing beside her. A framed photograph of the late officer, garlanded, rests on a side table near a steel tumbler and a plastic chair. Tiled floor, a ceiling fan overhead, a window with a grill letting in soft daylight. Mood is solemn and supportive. Shot at eye level, 35 mm, wide enough to show the room and the group, faces kept blurred or turned away. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a neat stack of Indian rupee bundles and a few bank and post office passbooks laid on a plain wooden table, with a pair of hands in khaki sleeves resting on the edge of the pile and a woman's hand in a saree touching the documents. Shallow depth of field, soft blur of a khaki uniform and a garlanded photo frame in the background. Warm indoor light from a tube light mixed with daylight through a window. Money and papers are the clear focus; no readable text, no faces. Shot at slightly high angle, 35 mm close framing. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/tamilnadu/death-on-duty-police-provide-financial-assistance-to-constables-family",
+   "published": "2026-12-08T10:43:20Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 06 ('அவ்வகையில் சென்னை பெருநகர (மவுண்ட்) ஆயுதப்படை-II இல் பணிபுரி'); 12 ('அவ்வகையில் சென்னை பெருநகர (மவுண்ட்) ஆயுதப்படை-II இல் பணிபுரி')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/fa5e0530f5108c32.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261208/f6496a35746086c9.jpg"
    ]
   }
  ]
