@@ -1,7 +1,7 @@
-05:07:06 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-05:07:07 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:07:11 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:07:11 1 held news to fix: ['RN-584']
+09:05:51 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+09:05:52 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:05:55 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:05:56 1 held news to fix: ['RN-586']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -19,31 +19,32 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (6s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script copies the article word for word (15 words in a row, 46% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('இதற்காக கோலடி மைதானம் அருகே கழிவுநீர் சுத்திகரிப்பு நிலையமும')
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has English words (cmwssb, gov, in, tn) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 351892 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 31 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 1 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 300 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 08, ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 08 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai')
+  known issue english_in_voice: voice script has English words the voice skips (cmwssb, gov, in, tn) - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption copies the article word for word (15 words in a row, 28% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (15 words in a row, 20% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 351892 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 31 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 1 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 300 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 08, ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 08 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai')
+  known issue repeated_words: word said twice in a row ('4567') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('இதற்காக கோலடி மைதானம் அருகே கழிவுநீர் சுத்திகரிப்பு நிலையமும')
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has English words (cmwssb, gov, in, tn) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 351892 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 31 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 1 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 300 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 08, ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai'); 08 ('{'title': 'இதையும் பாருங்க', 'maincat': 'தினமலர் டிவி', 'mai')
+  known issue english_in_voice: voice script has English words the voice skips (cmwssb, gov, in, tn) - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (4s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-05:07:52 RN-584 FIXED - posts with the corrected text: திருவேற்காடு பூங்காவில் கழிவுநீர் நிலையம் அமைக்க எதிர்ப்பு: 11 பேர் கைது
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+09:06:43 RN-586 NOT fixed (try 1 of 2 ): still held: known issue english_in_voice: voice script has English words the voice skips (cmwssb, gov, in, tn)
