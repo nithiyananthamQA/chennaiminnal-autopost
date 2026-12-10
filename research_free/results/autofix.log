@@ -1,4 +1,78 @@
-01:07:44 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-01:07:44 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-01:07:48 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-01:07:48 0 held news to fix: []
+05:06:42 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+05:06:43 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+05:06:47 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+05:06:48 1 held news to fix: ['RN-618']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  reel_script must end with exactly: மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Missing key fact: The article states the accused had previously entered a minor's house to attempt sexual harassment (POCSO case), but the draft only mentions he was wanted in a POCSO case without specifying the nature of the prior offense (entering the house/attempted harassment), which is a significant detail of the article's context.
+  Ungrammatical/Confusing phrasing in slides_spec: The line 'பெண் பின்தொடர்ந்தவர்' in hl2 is grammatically incorrect and ambiguous (could be read as 'the person who followed the woman' or 'the woman who followed'), whereas the article clearly states a man followed the woman.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Missing key fact: The article states the accused had previously entered a minor's house to attempt sexual harassment (POCSO case), but the draft only mentions he was wanted in a POCSO case without specifying the nature of the prior offense (entering the house/attempted harassment), which is a significant detail of the article's context.
+  fact-check: Ungrammatical/Confusing phrasing in slides_spec: The line 'பெண் பின்தொடர்ந்தவர்' in hl2 is grammatically incorrect and ambiguous (could be read as 'the person who followed the woman' or 'the woman who followed'), whereas the article clearly states a man followed the woman.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The draft names the girl's neighbourhood/details only as a 'சிறுமி' but the caption and reel mention 'கொளத்தூர் பகுதியில் ஒரு சிறுமியின் வீட்டுக்குள்' — this is consistent with the article, so not a problem; however the reel_script says 'ஒரு சிறுமியின் வீட்டுக்குள்' while the article says the minor's home was entered, which is fine. (Retracted.)
+  slides_spec line 'பொதுமக்களுடன் சேர்ந்து அவரைப் பிடித்துக் கொளத்தூர் காவல்' and 'அதிர்ச்சியடைந்தார்' are cut off mid-sentence and have no clear meaning in Tamil (e.g. 'தொடர்ந்தார்' and 'நிலையத்தில் ஒப்படைத்தார்' are missing), so the slide text is ungrammatical/incomplete.
+  slides_spec line 'அருகில் வசித்த ஒரு பெண் இதைப் பார்த்துத் அதிர்ச்சியடைந்தார்' is ungrammatical (stray 'த்' and wrong word order).
+  slides_spec line 'கொளத்தூர் பகுதியில் ஒரு சிறுமிக்கு பாலியல் தொல்லை கொடுக்க' is an unfinished sentence with no clear meaning (missing 'முயன்ற' and the POCSO context), and it is split across slides incorrectly.
+  slides_spec line 'சிறுமியின் வீட்டுக்குள் அத்துமீறி நுழைந்ததாகப் போக்சோ' is an unfinished sentence with no clear meaning.
+  The reel_script states the officer is 'தேடப்பட்டு வந்தவர்' (wanted) in a POCSO case, but the article says he was wanted in that POCSO case; this is accurate. However the reel_script omits the fact that the woman who noticed and the public handed him over, which is present; no issue here.
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The draft names the girl's neighbourhood/details only as a 'சிறுமி' but the caption and reel mention 'கொளத்தூர் பகுதியில் ஒரு சிறுமியின் வீட்டுக்குள்' — this is consistent with the article, so not a problem; however the reel_script says 'ஒரு சிறுமியின் வீட்டுக்குள்' while the article says the minor's home was entered, which is fine. (Retracted.)
+  fact-check: slides_spec line 'பொதுமக்களுடன் சேர்ந்து அவரைப் பிடித்துக் கொளத்தூர் காவல்' and 'அதிர்ச்சியடைந்தார்' are cut off mid-sentence and have no clear meaning in Tamil (e.g. 'தொடர்ந்தார்' and 'நிலையத்தில் ஒப்படைத்தார்' are missing), so the slide text is ungrammatical/incomplete.
+  fact-check: slides_spec line 'அருகில் வசித்த ஒரு பெண் இதைப் பார்த்துத் அதிர்ச்சியடைந்தார்' is ungrammatical (stray 'த்' and wrong word order).
+  fact-check: slides_spec line 'கொளத்தூர் பகுதியில் ஒரு சிறுமிக்கு பாலியல் தொல்லை கொடுக்க' is an unfinished sentence with no clear meaning (missing 'முயன்ற' and the POCSO context), and it is split across slides incorrectly.
+  fact-check: slides_spec line 'சிறுமியின் வீட்டுக்குள் அத்துமீறி நுழைந்ததாகப் போக்சோ' is an unfinished sentence with no clear meaning.
+  fact-check: The reel_script states the officer is 'தேடப்பட்டு வந்தவர்' (wanted) in a POCSO case, but the article says he was wanted in that POCSO case; this is accurate. However the reel_script omits the fact that the woman who noticed and the public handed him over, which is present; no issue here.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (3s)
+proofread rejected (2 problems)
+  slide 3 line 1 longer than 60 characters
+  slide 3 line 2 longer than 60 characters
+05:08:38 RN-618 FIXED - posts with the corrected text: பெண்ணைப் பின்தொடர்ந்து அத்துமீறிய தலைமைக் காவலர் கைது
