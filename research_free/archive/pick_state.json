@@ -1443,7 +1443,8 @@
    "score": 11.24,
    "power_cut": false,
    "listed_at": "2026-12-12T21:01:21.730490+05:30",
-   "picked_at": "2026-12-12T21:03:39.431093+05:30"
+   "picked_at": "2026-12-12T21:03:39.431093+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "C55e1508": {
    "id": "C55e1508",
@@ -1456,7 +1457,8 @@
    "score": 11.24,
    "power_cut": false,
    "listed_at": "2026-12-12T21:01:21.730490+05:30",
-   "picked_at": "2026-12-12T21:03:39.431089+05:30"
+   "picked_at": "2026-12-12T21:03:39.431089+05:30",
+   "posted": true
   },
   "Cfe45dac": {
    "id": "Cfe45dac",
@@ -4806,7 +4808,10 @@
    "written": [
     "C55e1508",
     "Ce3e7d63"
-   ]
+   ],
+   "refused": {
+    "Ce3e7d63": "not filed: duplicate after write"
+   }
   }
  },
  "retry": {}
