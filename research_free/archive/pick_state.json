@@ -1841,7 +1841,8 @@
    "score": 11.23,
    "power_cut": false,
    "listed_at": "2026-12-12T09:01:36.576916+05:30",
-   "picked_at": "2026-12-12T09:04:57.058742+05:30"
+   "picked_at": "2026-12-12T09:04:57.058742+05:30",
+   "refused": "not filed: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)"
   },
   "C2340909": {
    "id": "C2340909",
@@ -1854,7 +1855,8 @@
    "score": 11.23,
    "power_cut": false,
    "listed_at": "2026-12-12T09:01:36.576916+05:30",
-   "picked_at": "2026-12-12T09:04:57.058746+05:30"
+   "picked_at": "2026-12-12T09:04:57.058746+05:30",
+   "posted": true
   },
   "C8614b1f": {
    "id": "C8614b1f",
@@ -1867,7 +1869,8 @@
    "score": 11.23,
    "power_cut": false,
    "listed_at": "2026-12-12T09:01:36.576916+05:30",
-   "picked_at": "2026-12-12T09:04:57.058745+05:30"
+   "picked_at": "2026-12-12T09:04:57.058745+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "C667ee27": {
    "id": "C667ee27",
@@ -5045,7 +5048,11 @@
     "C2340909",
     "C2412f9d",
     "C8614b1f"
-   ]
+   ],
+   "refused": {
+    "C8614b1f": "not filed: duplicate after write",
+    "C2412f9d": "not filed: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)"
+   }
   }
  },
  "retry": {}
