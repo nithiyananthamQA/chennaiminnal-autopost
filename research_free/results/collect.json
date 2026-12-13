@@ -3,168 +3,251 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/auto-bike-thefts-padi-korattur",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/singhal-was-wanted-in-a-sex-case-arrested/4402609",
-  "candidate filter: collected=2",
-  "to write: 2 Chennai district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Chennai; time left 79 min",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/rs-20000-stolen-by-breaking-the-lock/4402851",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/fraudulent-young-man-arrested-to-the-policeman-rs-485-lakh-net-to-associates/4402823",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/check-scam-hyderabad-woman-gets-18-months-in-jail/4402545",
+  "candidate filter: collected=3",
+  "to write: 3 Chennai district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Chennai; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
-  "try (N) manual=True: https://www.dinakaran.com/news/auto-bike-thefts-padi-korattu",
-  "auto image failed for 'Man wanted for 9 years in Adambakkam sex': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {\"type\":\"about:blank\",\"title\":\"Gone\" -> posting job retries",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
+  "auto image failed for 'Youth arrested for Rs 4.85 lakh car sale': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {\"type\":\"about:blank\",\"title\":\"Gone\" -> posting job retries",
   "auto images: 0 of 1 stories ({})",
   "posting job started at once",
   "auto images: 0 of 1 stories ({})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
-  "filed: 2 Chennai district stories (target 2), reels only",
+  "auto images: 0 of 1 stories ({})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Chennai district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "ஆதம்பாக்கத்தில் 9 ஆண்டுகளாக தேடப்பட்டவர் கைது",
-   "english_headline": "Man wanted for 9 years in Adambakkam sexual assault case arrested",
+   "tamil_headline": "போலீஸ்காரரிடம் ரூ.4.85 லட்சம் மோசடி: வாலிபர் கைது",
+   "english_headline": "Youth arrested for Rs 4.85 lakh car sale fraud on a police constable; accomplices sought",
    "category": "Crime & Safety",
-   "location": "Adambakkam, Chennai district",
+   "location": "Madhavaram, Chennai district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "குற்றம்",
-    "loc": "ஆதம்பாக்கம், சென்னை",
-    "hl1": "ஆதம்பாக்கத்தில் 9 ஆண்டுகளாக",
-    "hl2": "பாலியல் வன்கொடுமை வழக்கு",
+    "cat": "மோசடி கைது",
+    "loc": "மாதவரம், சென்னை",
+    "hl1": "மாதவரத்தில் போலீஸ்காரரிடம் ரூ.4.85",
+    "hl2": "வாலிபர் கைது",
     "slides": [
-     {
-      "title": "யார் கைது?",
-      "lines": [
-       "சாலிகிராமத்தைச் சேர்ந்த மன்சூர் அலி, <b>38</b> வயது",
-       "பாலியல் வன்கொடுமை வழக்கில் தேடப்பட்டு வந்தவர்",
-       "கைது நேற்று நடந்தது"
-      ]
-     },
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "<b>2017</b> ஆம் ஆண்டு ஆதம்பாக்கத்தைச் சேர்ந்த பெண்ணை",
-       "அந்தப் பெண்ணைச் சரமாரியாக வெட்டி கொலை செய்ய முயன்றார்",
-       "ஆதம்பாக்கம் போலீசார் கைது செய்து சிறையில் அடைத்தனர்"
+       "போலீஸ் ஏட்டு சக்திவேலிடம் <b>4.85 லட்சம் ரூபாய்</b> மோசடி",
+       "பேஸ்புக்கில் வந்த கார் விளம்பரம் மூலம் ஏமாற்றம்",
+       "மாதவரம் ஜெய்சந்த் ராம்குமார், <b>20</b> கைது"
       ]
      },
      {
-      "title": "இப்போது என்ன?",
+      "title": "எப்படி",
       "lines": [
-       "ஜாமினில் வெளிவந்த பின் <b>9 ஆண்டுகளாக</b> வெளி மாநிலங்களில்",
-       "உறவினர் வீட்டுக்கு வந்தபோது போலீசார் கைது செய்தனர்",
-       "நீதிமன்றத்தில் ஆஜர்படுத்தி சிறையில் அடைத்தனர்"
+       "கார் ஓட்டுநர் காளிமுத்து பணத்தைக் கொடுத்து காரை வாங்கினார்",
+       "திண்டுக்கல் செல்லும் வழியில் கிளாம்பாக்கம் அருகே காரை",
+       "ஏமாற்றப்பட்டதை அறிந்த சக்திவேல் புகார் அளித்தார்"
+      ]
+     },
+     {
+      "title": "அடுத்து என்ன?",
+      "lines": [
+       "ஜெய்சந்த் ராம்குமார் நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டு",
+       "காரின் உரிமையாளர் சகன் மற்றும் கூட்டாளிகளைத் தேடி",
+       "இந்த வழக்கில் மேலும் கைதுகள் இருக்கலாம்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஆதம்பாக்கத்தில் 9 ஆண்டுகளாக போலீசாரிடம் சிக்காமல் தலைமறைவாக இருந்தவர் கைது செய்யப்பட்டார். சாலிகிராமத்தைச் சேர்ந்த மன்சூர் அலி, 38 வயது நபர் இந்தக் கைதுக்கு உள்ளானவர். 2017ஆம் ஆண்டு ஆதம்பாக்கத்தைச் சேர்ந்த ஒரு பெண்ணை பாலியல் வன்கொடுமை செய்தார். மேலும் அந்தப் பெண்ணைச் சரமாரியாக வெட்டி கொலை செய்ய முயன்றார். ஆதம்பாக்கம் போலீசார் அவரைக் கைது செய்து சிறையில் அடைத்தனர். பின்னர் ஜாமினில் வெளிவந்த அவர், கடந்த 9 ஆண்டுகளாக வெளி மாநிலங்களில் தலைமறைவாக இருந்தார். நேற்று உறவினர் வீட்டுக்கு வந்த மன்சூர் அலியை போலீசார் கைது செய்தனர். பின்னர் அவர் நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டு சிறையில் அடைக்கப்பட்டார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஆதம்பாக்கத்தில் 9 ஆண்டுகளாக தேடப்பட்டவர் கைது: பாலியல் வன்கொடுமை வழக்கு\n\n📰 முழு விவரம்:\nசாலிகிராமத்தைச் சேர்ந்த மன்சூர் அலி, 38 வயது, 2017ஆம் ஆண்டு ஆதம்பாக்கத்தைச் சேர்ந்த ஒரு பெண்ணை பாலியல் வன்கொடுமை செய்தார். அந்தப் பெண்ணைச் சரமாரியாக வெட்டி கொலை செய்ய முயன்றார்.\nஆதம்பாக்கம் போலீசார் மன்சூர் அலியை கைது செய்து சிறையில் அடைத்தனர். பின்னர் ஜாமினில் வெளிவந்த அவர், கடந்த 9 ஆண்டுகளாக வெளி மாநிலங்களில் தலைமறைவாக இருந்தார்.\nநேற்று உறவினர் வீட்டுக்கு வந்த மன்சூர் அலியை போலீசார் கைது செய்து, நீதிமன்றத்தில் ஆஜர்படுத்தி சிறையில் அடைத்தனர்.\n📍 இடம்: ஆதம்பாக்கம், சென்னை மாவட்டம்\n👮 நடவடிக்கை: ஆதம்பாக்கம் போலீசார் கைது செய்தனர்; நீதிமன்றத்தில் ஆஜர்படுத்தி சிறையில் அடைக்கப்பட்டார்.\n\nAdambakkam man wanted 9 years arrested | Chennai news\n📍 ஆதம்பாக்கம், சென்னை மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Adambakkam #ChennaiNews #சென்னை",
-   "prompts": "Adambakkam police in khaki uniform escort a man in his late thirties, seen from behind, out of a residential house entrance in Adambakkam, Chennai, after arresting him for a nine-year-old case. The street is a typical narrow Chennai residential lane with concrete compound walls, a tiled-roof house with an iron gate, and a parked two-wheeler by the wall. Two or three police constables in khaki shirts and trousers hold the accused's arms gently while a female relative stands at the doorway in a cotton saree, her face turned away from the camera. A white Tamil Nadu police jeep with its engine running waits at the kerb. Daylight, mid-morning, soft overcast light. Camera at eye level, 35 mm, wide enough to show the house, the gate and the police vehicle, with all faces turned away or blurred. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a pair of police handcuffs held loosely in a constable's khaki-sleeved hand, resting against the grey iron gate of a residential house in Adambakkam, Chennai. Behind the gate, the edge of a tiled-roof veranda and a concrete step are visible, with a plastic chappal left on the step. The focus is on the metal cuffs and the rusted gate bars, with a khaki sleeve and trouser knee blurred in the foreground. Daylight, soft diffused light. Camera at low angle, 50 mm, shallow depth of field, no faces visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/singhal-was-wanted-in-a-sex-case-arrested/4402609",
-   "published": "2026-12-13T19:23:16+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4401143 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 11 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 08 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "மாதவரத்தில் போலீஸ்காரரிடம் 4.85 லட்சம் ரூபாய் மோசடி செய்த 20 வயது வாலிபர் ஜெய்சந்த் ராம்குமார் கைது செய்யப்பட்டார். திண்டுக்கல், ஒட்டன்சத்திரத்தைச் சேர்ந்த 39 வயது போலீஸ் ஏட்டு சக்திவேல், பேஸ்புக்கில் வந்த மஹிந்திரா தார் கார் விளம்பரத்தைப் பார்த்து, அதில் இருந்த மொபைல் எண்ணில் தொடர்பு கொண்டார். காரின் விலை 4.85 லட்சம் ரூபாய் என எதிர்முனையில் பேசியவர் கூறினார். சென்னைக்கு வந்து பணத்தைக் கொடுத்து காரைப் பெறுமாறு தெரிவித்தார். சக்திவேல், தனக்குத் தெரிந்த கார் ஓட்டுநர் காளிமுத்துவை சென்னைக்கு அனுப்பினார். மாதவரத்தில் காளிமுத்து, ஜெய்சந்த் ராம்குமாரிடம் பணம் கொடுத்து கடந்த நவம்பர் மாதம் காரை வாங்கினார். காரைத் திண்டுக்கல் நோக்கி ஓட்டிச் சென்றபோது, கிளாம்பாக்கம் அருகே கார் திடீரென நின்றது. அங்கு வந்த இருவர், தங்களுடையது என்று கூறி காரைப் பறித்துக்கொண்டு தப்பினர். ஏமாற்றப்பட்டதை உணர்ந்த சக்திவேல், மாதவரம் காவல் நிலையத்தில் புகார் அளித்தார். தலைமறைவாக இருந்த ஜெய்சந்த் ராம்குமாரை போலீசார் நேற்று கைது செய்தனர். விசாரணையில், காரின் உரிமையாளர் சகன், தரகர் ஜெய்சந்த் ராம்குமார் மற்றும் கூட்டாளிகள் இணைந்து திட்டமிட்டு மோசடி செய்தது தெரியவந்தது. ஜெய்சந்த் ராம்குமார் நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டு நேற்று சிறையில் அடைக்கப்பட்டார். தலைமறைவாக உள்ள சகன் மற்றும் கூட்டாளிகளை போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 மாதவரத்தில் போலீஸ்காரரிடம் ரூ.4.85 லட்சம் மோசடி: வாலிபர் கைது\n\n📰 முழு விவரம்:\nமாதவரத்தைச் சேர்ந்த 20 வயது ஜெய்சந்த் ராம்குமார் என்பவர் போலீசாரால் கைது செய்யப்பட்டார். திண்டுக்கல், ஒட்டன்சத்திரத்தைச் சேர்ந்த 39 வயது போலீஸ் ஏட்டு சக்திவேல், பேஸ்புக்கில் வந்த மஹிந்திரா தார் கார் விளம்பரத்தைப் பார்த்து தொடர்பு கொண்டார். கார் விலை 4.85 லட்சம் ரூபாய் என்று கூறப்பட்டு, சென்னைக்கு வந்து பணம் கொடுத்து காரைப் பெறுமாறு தெரிவிக்கப்பட்டது. சக்திவேல் தனக்குத் தெரிந்த கார் ஓட்டுநர் காளிமுத்துவை சென்னைக்கு அனுப்பினார். மாதவரத்தில் கடந்த நவம்பர் மாதம் காளிமுத்து பணம் கொடுத்து காரை வாங்கினார். திண்டுக்கல் நோக்கிச் சென்றபோது கிளாம்பாக்கம் அருகே கார் நின்றது; அங்கு வந்த இருவர் காரைப் பறித்துக்கொண்டு தப்பினர். ஜெய்சந்த் ராம்குமாரின் மொபைல் போன் சுவிட்ச் ஆப் செய்யப்பட்டிருந்தது. ஏமாற்றப்பட்டதை அறிந்த சக்திவேல் மாதவரம் காவல் நிலையத்தில் புகார் அளித்தார். தலைமறைவாக இருந்த ஜெய்சந்த் ராம்குமார் நேற்று கைது செய்யப்பட்டார். விசாரணையில் காரின் உரிமையாளர் சகன், தரகர் ஜெய்சந்த் ராம்குமார் மற்றும் கூட்டாளிகள் திட்டமிட்டு மோசடி செய்தது தெரியவந்தது. ஜெய்சந்த் ராம்குமார் நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டு நேற்று சிறையில் அடைக்கப்பட்டார். தலைமறைவாக உள்ள சகன் மற்றும் கூட்டாளிகளை போலீசார் தேடி வருகின்றனர்.\n\nChennai policeman car sale fraud Rs 4.85 lakh | Chennai news\n📍 மாதவரம், சென்னை மாவட்டம் | 14 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Madhavaram #குற்றம் #ChennaiNews",
+   "prompts": "A Tamil Nadu police sub-inspector in khaki stands beside a young man seated on a wooden bench inside the Madhavaram police station, while a constable writes in a register on a desk. The station is a plain government office in north Chennai with a tiled floor, a ceiling fan turning, a steel almirah and a notice board on the wall with no readable text. Two officers in khaki and a few onlookers are seen from behind, while the arrested youth, about 20, wears a plain shirt and sits with his head lowered, face turned away. On a table lies a seized black Mahindra Thar-style SUV parked just outside the gate under a hazy daylight sky. The camera is at eye level, 35 mm, wide enough to show the station interior and the parked vehicle outside the open gate. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a mobile phone lying on a police station table next to a stack of papers and a cheap steel tumbler, its screen glowing with a blurred social media advertisement for a car sale, the words unreadable. Beside it a pair of police-issue wooden desk hands rest over a register, and a fan’s shadow falls across the table. The scene is lit by soft daylight from a window, with a dusty tiled floor and a corner of a khaki uniform sleeve visible at the frame's edge. No faces are shown. The camera is slightly high, 35 mm, focusing sharply on the phone screen and the case papers, with the background gently blurred to suggest the station room. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/fraudulent-young-man-arrested-to-the-policeman-rs-485-lakh-net-to-associates/4402823",
+   "published": "2026-12-13T21:52:48+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 9 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4401143 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 11 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "auto_images": true
   },
   {
-   "tamil_headline": "பாடி, கொரட்டூரில் ஆட்டோ, பைக் திருட்டு: சிசிடிவி காட்சி வெளியானதால் பரபரப்பு",
-   "english_headline": "Auto and bike stolen in Body and Korattur; CCTV footage released causing stir",
+   "tamil_headline": "பேசின்பாலத்தில் வீட்டின் பூட்டை உடைத்து ரூ.20,000 திருட்டு",
+   "english_headline": "Rs 20,000 stolen after house lock broken in Basin Bridge",
    "category": "Crime & Safety",
-   "location": "Body, Korattur - Ambattur, Chennai district",
+   "location": "Basin Bridge, Chennai district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
     "cat": "திருட்டு",
-    "loc": "பாடி, கொரட்டூர்",
-    "hl1": "பாடி, கொரட்டூரில் ஆட்டோ, பைக் திருட்டு",
-    "hl2": "சிசிடிவி காட்சி வெளியானது",
+    "loc": "பேசின்பாலம், சென்னை",
+    "hl1": "பேசின்பாலத்தில் வீட்டில் ரூ.20,000",
+    "hl2": "பூட்டு உடைக்கப்பட்டது",
     "slides": [
      {
-      "title": "ஆட்டோ திருட்டு",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "பாடி வன்னியர் தெருவை சேர்ந்த சீனிவாசன் (52 வயது) ஆட்டோ டிரைவர்",
-       "<b>9ம் தேதி</b> இரவு சாலையோரம் ஆட்டோவை நிறுத்திவிட்டு",
-       "மறுநாள் காலை ஆட்டோ மாயமானது"
+       "புளியந்தோப்பு, சிவராஜபுரம் ஐந்தாவது தெருவில் திருட்டு",
+       "வீட்டின் பூட்டு உடைக்கப்பட்டு பீரோவில் இருந்த",
+       "நேற்று (டிச. 12) மாலை வீடு திரும்பியபோது தெரிந்தது"
       ]
      },
      {
-      "title": "பைக் திருட்டு",
+      "title": "யார்? எப்படி?",
       "lines": [
-       "கொரட்டூரை சேர்ந்த அமர்நாத் (36 வயது) கடந்த மாதம் பைக்கை",
-       "அம்பத்தூர் காவல் உதவி ஆணையர் அலுவலகம் அருகே",
-       "போலி சாவி மூலம் சில நிமிடங்களில் பைக் திருடப்பட்டது"
+       "பாதிக்கப்பட்டவர் விஜயகுமார், <b>28</b> வயது",
+       "வண்ணாரபேட்டையில் உள்ள துணிக்கடையில் விற்பனையாளர்",
+       "வீட்டைப் பூட்டிவிட்டு பணிக்குச் சென்றிருந்தார்"
       ]
      },
      {
-      "title": "சிசிடிவி காட்சி",
+      "title": "போலீஸ் நடவடிக்கை",
       "lines": [
-       "ஆட்டோவை மர்ம நபர் எடுத்துச் செல்லும் காட்சி பதிவானது",
-       "ஆட்டோ திருடப்பட்ட நேரத்தில் ஒருவர் நடந்து செல்லும்",
-       "இருவருக்கும் தொடர்பு இருக்குமா என போலீசார் விசாரணை"
+       "பேசின்பாலம் காவல் நிலையத்தில் புகார் அளிக்கப்பட்டது",
+       "போலீசார் வழக்குப் பதிவு செய்து விசாரிக்கின்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சென்னை பாடி, கொரட்டூர் பகுதிகளில் ஆட்டோவும் பைக்கும் திருடப்பட்டன. பாடி வன்னியர் தெருவை சேர்ந்த சீனிவாசன் (52 வயது) ஆட்டோ டிரைவர். கடந்த 9ஆம் தேதி இரவு அவர் சாலையோரம் ஆட்டோவை நிறுத்திவிட்டு வீட்டுக்குச் சென்றார். மறுநாள் காலை வந்து பார்த்தபோது ஆட்டோ மாயமானது. கொரட்டூர் போலீசில் அவர் புகார் அளித்தார். ஆட்டோவை மர்ம நபர் எடுத்துச் செல்லும் காட்சி கண்காணிப்பு கேமராவில் பதிவானது. ஆட்டோ திருடப்பட்ட நேரத்தில் ஒருவர் நடந்து செல்லும் காட்சியும் பதிவானது. அவருக்கும் திருட்டுக்கும் தொடர்பு இருக்குமா என போலீசார் விசாரிக்கின்றனர். கொரட்டூரை சேர்ந்த அமர்நாத் (36 வயது) கடந்த மாதம் தனது பைக்கை அம்பத்தூர் காவல் உதவி ஆணையர் அலுவலகம் அருகே நிறுத்தினார். அங்குள்ள திருமண மண்டபத்தில் நடந்த பிறந்தநாள் விழாவுக்குச் சென்றார். திரும்பி வந்தபோது பைக் திருடுபோனது தெரிந்தது. பைக்கை நிறுத்திய சில நிமிடங்களிலேயே போலி சாவி மூலம் திருடும் காட்சி சிசிடிவியில் வெளியானது. இதுகுறித்து அம்பத்தூர் தொழிற்பேட்டை போலீசார் வழக்குப்பதிவு செய்து விசாரிக்கின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 பாடி, கொரட்டூரில் ஆட்டோ, பைக் திருட்டு: சிசிடிவி காட்சி வெளியானதால் பரபரப்பு\n\n📰 முழு விவரம்:\nபாடி வன்னியர் தெருவை சேர்ந்த ஆட்டோ டிரைவர் சீனிவாசன் (52 வயது), கடந்த 9ஆம் தேதி இரவு சாலையோரம் ஆட்டோவை நிறுத்திவிட்டு வீட்டுக்குச் சென்றார். மறுநாள் காலை ஆட்டோ மாயமானது. கொரட்டூர் போலீசில் புகார் அளித்தார்.\nஆட்டோவை மர்ம நபர் எடுத்துச் செல்லும் காட்சியும், ஆட்டோ திருடப்பட்ட நேரத்தில் ஒருவர் நடந்து செல்லும் காட்சியும் கண்காணிப்பு கேமராவில் பதிவாகியுள்ளன. ஆட்டோவை திருடிச்செல்லும் காட்சி மற்றும் சந்தேகத்துக்குரிய நபர் நடந்து செல்லும் காட்சி என 2 வீடியோக்களும் வெளியாகி பரபரப்பை ஏற்படுத்தின. அந்த நபருக்கும் ஆட்டோ திருட்டுக்கும் தொடர்பு இருக்குமா என போலீசார் விசாரிக்கின்றனர்.\nகொரட்டூரை சேர்ந்த அமர்நாத் (36 வயது) கடந்த மாதம் தனது பைக்கை அம்பத்தூர் காவல் உதவி ஆணையர் அலுவலகம் அருகே நிறுத்திவிட்டு, அங்குள்ள திருமண மண்டபத்தில் நடந்த பிறந்தநாள் விழாவுக்குச் சென்றார். திரும்பி வந்தபோது பைக் திருடுபோனது தெரிந்தது. பைக்கை நிறுத்திய சில நிமிடங்களிலேயே போலி சாவி மூலம் திருடிச் செல்லும் சிசிடிவி காட்சி வெளியானது.\nஇதுகுறித்து அம்பத்தூர் தொழிற்பேட்டை போலீசார் வழக்குப்பதிவு செய்து விசாரிக்கின்றனர்.\n\nAuto and bike stolen in Body, Korattur | Chennai news\n📍 பாடி, கொரட்டூர் - அம்பத்தூர், சென்னை மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Ambattur #திருட்டு #ChennaiNews",
-   "prompts": "A row of parked two-wheelers and an auto-rickshaw stands along the edge of a quiet residential street in Body, Korattur, Ambattur, Chennai, in the early morning light after a night of theft. A tall grey CCTV camera mounted on a concrete pole watches over the roadside, and a faint shadowy figure of a man walks away from it, far in the background and too distant to identify. Concrete houses with tiled and terrace roofs line both sides of the street, a few parked bikes stand on the kerb, and the empty space where the auto once stood is clearly visible. Two men in shirts and trousers stand far off talking, seen from behind. The scene is captured at eye level with a 35 mm lens showing the whole street, soft morning daylight, no visible text or signboards. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a CCTV camera bolted to a concrete utility pole on a Chennai roadside, its black lens angled down toward the street, with a faint blurred glimpse of a parked auto-rickshaw in the background. The camera housing is slightly dusty and wired to a cable running down the pole, and a small mobile phone screen held in a hand at the bottom edge of the frame glows softly with grainy night footage. Beyond, the blurred tarmac and kerb of a residential lane are lit by early daylight. Shot at a slightly high angle with a 35 mm lens, shallow depth of field, no readable text, no faces, no logos. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/auto-bike-thefts-padi-korattur",
-   "published": "2026-12-13T19:43:28+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slide 1 line 1 longer than 60 characters",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "பேசின்பாலத்தில் ஒரு வீட்டில் பூட்டை உடைத்து ரூ.20,000 திருடப்பட்டுள்ளது. நேற்று (டிசம்பர் 12) வீட்டை பூட்டிவிட்டு பணிக்குச் சென்ற விஜயகுமார் மாலை வீடு திரும்பினார். அப்போது வீட்டின் பூட்டு உடைக்கப்பட்டிருந்தது. பீரோவில் இருந்த ரூ.20,000 கொள்ளையடிக்கப்பட்டது தெரியவந்தது. புளியந்தோப்பு, சிவராஜபுரம் ஐந்தாவது தெருவைச் சேர்ந்த 28 வயது விஜயகுமார், வண்ணாரபேட்டையில் உள்ள துணிக்கடையில் விற்பனையாளராக பணியாற்றி வருகிறார். இது குறித்து அவர் பேசின்பாலம் காவல் நிலையத்தில் புகார் அளித்துள்ளார். போலீசார் வழக்குப் பதிவு செய்து விசாரிக்கின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 பேசின்பாலத்தில் வீட்டின் பூட்டை உடைத்து ரூ.20,000 திருட்டு\n\n📰 முழு விவரம்:\nபுளியந்தோப்பு, சிவராஜபுரம் ஐந்தாவது தெருவைச் சேர்ந்தவர் விஜயகுமார், 28. வண்ணாரபேட்டையில் உள்ள துணிக்கடையில் விற்பனையாளராக பணியாற்றி வருகிறார். நேற்று (டிச. 12) வீட்டை பூட்டிவிட்டு பணிக்குச் சென்றார். மாலை வீடு திரும்பியபோது வீட்டின் பூட்டு உடைக்கப்பட்டு, பீரோவில் இருந்த ரூ.20,000 கொள்ளையடிக்கப்பட்டிருந்தது தெரியவந்தது. இது குறித்து விஜயகுமார் பேசின்பாலம் காவல் நிலையத்தில் புகார் அளித்துள்ளார். போலீசார் வழக்குப் பதிவு செய்து விசாரிக்கின்றனர்.\n📍 இடம்: பேசின்பாலம், புளியந்தோப்பு, சிவராஜபுரம் ஐந்தாவது தெரு\n🗓️ நாள்: டிசம்பர் 12, 2026\n👮 நடவடிக்கை: பேசின்பாலம் காவல் நிலையத்தில் புகார்; போலீசார் வழக்குப் பதிவு செய்து விசாரணை\n\nBasin Bridge house theft Rs 20,000 | Chennai news\n📍 பேசின்பாலம், சென்னை மாவட்டம் | 13 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #BasinBridge #க்ரைம் #ChennaiNews",
+   "prompts": "A broken, hanging padlock dangles from the latch of a faded green-painted door of a small single-storey house on a narrow residential lane in Basin Bridge, Chennai, where the lock was forced open. The lane is lined with similar low concrete houses, a few two-wheelers parked against the walls, and overhead electric wires strung between poles. A police constable in khaki uniform stands at the doorway, seen from behind and slightly distant, while a neighbour in a plain shirt and veshti watches from the side. It is early evening, with the last daylight fading and a warm yellow light from a tube light in a nearby shop. Shot at eye level with a 35 mm lens, wide enough to show the lane and the house together. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of an open wooden almirah (steel-and-wood bureau) inside a modest Chennai house, its cupboard doors pushed wide and the shelves half-emptied, with folded cotton sarees and a few loose papers scattered on the floor beside it. The lock hasp is visibly pried open at the edge of the door frame. A pair of rubber slippers lies near the threshold, and a corner of a khaki police cap is visible at the edge of the frame, seen from behind. Soft evening light falls through a small barred window, creating a muted, uneasy mood. Shot at a slightly high angle with a 50 mm lens to focus on the disturbed cupboard and the forced lock. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/rs-20000-stolen-by-breaking-the-lock/4402851",
+   "published": "2026-12-13T22:39:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 2 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4401141 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 11 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 54 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "auto_images": true
+  },
+  {
+   "tamil_headline": "எழும்பூர் நீதிமன்றம்: காசோலை மோசடியில் ஐதராபாத் பெண்ணுக்கு 18 மாதம் சிறை",
+   "english_headline": "Egmore court sentences Hyderabad woman to 18 months jail in cheque fraud case",
+   "category": "Crime & Safety",
+   "location": "Egmore, Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "காசோலை மோசடி",
+    "loc": "எழும்பூர், சென்னை",
+    "hl1": "எழும்பூர்: காசோலை மோசடியில் பெண்ணுக்கு",
+    "hl2": "18 மாதம் சிறை, ரூ.40 லட்சம்",
+    "slides": [
+     {
+      "title": "தண்டனை",
+      "lines": [
+       "ஐதராபாத் பெண்ணுக்கு <b>18 மாதம்</b> சிறை",
+       "எழும்பூர் நீதிமன்றம் உத்தரவு",
+       "தண்டனை விதிக்கப்பட்ட பெண் சைலஜா"
+      ]
+     },
+     {
+      "title": "கடன் பின்னணி",
+      "lines": [
+       "கீழ்ப்பாக்கம் ‘குளோபல் என்டர்பிரைஸ்’ நிறுவனத்திடம் கடன்",
+       "2023ல் <b>ரூ.2.10 கோடி</b> கடன் பெற்றார்",
+       "<b>ரூ.99.50 லட்சம்</b> திருப்பிச் செலுத்தினார்"
+      ]
+     },
+     {
+      "title": "மோசடி",
+      "lines": [
+       "மீதித் தொகைக்கு <b>ரூ.52.50 லட்சம்</b>, <b>ரூ.44 லட்சம்</b> காசோலைகள்",
+       "வங்கியில் போதிய பணம் இல்லாமல் திரும்பின",
+       "வழக்கு தொடரப்பட்டு குற்றம் நிரூபிக்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "அபராதம்",
+      "lines": [
+       "<b>ரூ.40 லட்சம்</b> அபராதமும் விதிக்கப்பட்டது",
+       "எழும்பூர் 25வது குற்றவியல் நடுவர் நீதிமன்ற நீதிபதி தீர்ப்பு",
+       "நீதிபதி காளிமுத்துவேல் உத்தரவிட்டார்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "எழும்பூர் நீதிமன்றம் ஐதராபாத் பெண்ணுக்கு 18 மாத சிறைத் தண்டனை விதித்துள்ளது. காசோலை மோசடி வழக்கில் இந்தத் தீர்ப்பு வழங்கப்பட்டுள்ளது. ஐதராபாத் ‘சூர்யோதயா இன்ப்ரா ப்ராஜெக்ட்ஸ்’ நிறுவன இயக்குநர் சைலஜா, 2023ஆம் ஆண்டு ரூ.2.10 கோடி கடன் பெற்றிருந்தார். சென்னை கீழ்ப்பாக்கத்தைச் சேர்ந்த ‘குளோபல் என்டர்பிரைஸ்’ நிறுவனப் பங்குதாரர்களான அமித்குமார் ஜெயின், ஸ்மிதா ஜெயின் ஆகியோரிடம் அவர் கடன் பெற்றார். அதில் ரூ.99.50 லட்சத்தைத் திருப்பிச் செலுத்தினார். மீதித் தொகைக்காக ரூ.52.50 லட்சம், ரூ.44 லட்சம் மதிப்புள்ள இரண்டு காசோலைகளை வழங்கினார். அவை வங்கியில் செலுத்தப்பட்டபோது போதிய பணம் இல்லாமல் திருப்பி அனுப்பப்பட்டன. இதையடுத்து நிறுவனம் சார்பில் வழக்குத் தொடரப்பட்டது. விசாரணையில் குற்றச்சாட்டுகள் நிரூபிக்கப்பட்டதால், எழும்பூர் 25வது குற்றவியல் நடுவர் நீதிமன்ற நீதிபதி காளிமுத்துவேல் 18 மாத சிறைத் தண்டனையும் ரூ.40 லட்சம் அபராதமும் விதித்து உத்தரவிட்டார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 எழும்பூர்: காசோலை மோசடி வழக்கில் ஐதராபாத் பெண்ணுக்கு 18 மாத சிறை\n\n📰 முழு விவரம்:\nகாசோலை மோசடி வழக்கில் ஐதராபாத்தைச் சேர்ந்த பெண் சைலஜாவுக்கு 18 மாத சிறைத் தண்டனை விதித்து எழும்பூர் நீதிமன்றம் உத்தரவிட்டுள்ளது.\nஐதராபாத் ‘சூர்யோதயா இன்ப்ரா ப்ராஜெக்ட்ஸ்’ நிறுவன இயக்குநரான அவர், 2023ஆம் ஆண்டு சென்னை கீழ்ப்பாக்கம் ‘குளோபல் என்டர்பிரைஸ்’ நிறுவனப் பங்குதாரர்களிடம் ரூ.2.10 கோடி கடன் பெற்றார்.\nஅதில் ரூ.99.50 லட்சத்தைத் திருப்பிச் செலுத்தினார். மீதிக்கு ரூ.52.50 லட்சம், ரூ.44 லட்சம் காசோலைகளை வழங்கினார்.\nவங்கியில் போதிய பணம் இல்லாததால் அவை திருப்பி அனுப்பப்பட்டன. நிறுவனம் வழக்குத் தொடர்ந்தது.\nவிசாரணையில் குற்றச்சாட்டுகள் நிரூபிக்கப்பட்டதால், 18 மாத சிறையுடன் ரூ.40 லட்சம் அபராதமும் விதிக்கப்பட்டது.\n\n📍 இடம்: எழும்பூர், சென்னை மாவட்டம்\n🗓️ நாள்: டிசம்பர் 13, 2026\n👮 நடவடிக்கை: எழும்பூர் 25வது குற்றவியல் நடுவர் நீதிமன்ற நீதிபதி காளிமுத்துவேல் தீர்ப்பு\n\nChennai cheque fraud 18 months jail | Egmore court news\n📍 எழும்பூர், சென்னை | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Egmore #ChennaiNews #சென்னை",
+   "prompts": "A Chennai court hall at Egmore is seen from behind a row of wooden benches as a magistrate sits at a raised wooden bench with case files spread before him, while lawyers in black coats and court clerks in shirts stand near a wall of Tamil Nadu court records shelves. In the foreground, a woman in a saree sits far off on the bench with her back to the camera, awaiting the verdict. The room is a plain government courtroom with tube lights, fans overhead and a tiled floor, the mood quiet and formal. Daylight enters through tall windows on one side. Shot at eye level, 35 mm, wide enough to show the full hall, with all faces turned away or too far to be recognised. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of bank cheque leaves and a thick court case file tied with red string, placed on a wooden table in a Chennai courtroom. The loose cheque slips are visible as blank, unreadable paper with no writing legible, next to a wooden gavel-free desk and a pen resting on the file. Behind it, out of focus, a blurred court clerk in a white shirt sits with his back to the camera. Natural window light falls across the papers, giving a sober, official feel. Shot from slightly above, 35 mm, shallow depth of field so the cheque leaves and file are sharp and the background is soft. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/check-scam-hyderabad-woman-gets-18-months-in-jail/4402545",
+   "published": "2026-12-13T18:51:25+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 315, ('{'title': 'இதையும் படிங்க', 'maincat': 'செங்கல்பட்டு', 'main'); 240 ('{'title': 'இதையும் படிங்க', 'maincat': 'செங்கல்பட்டு', 'main'); 4401746 ('{'title': 'இதையும் படிங்க', 'maincat': 'செங்கல்பட்டு', 'main'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'செங்கல்பட்டு', 'main'); 21 ('{'title': 'இதையும் படிங்க', 'maincat': 'செங்கல்பட்டு', 'main'); 04 ('{'title': 'இதையும் படிங்க', 'maincat': 'செங்கல்பட்டு', 'main')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
