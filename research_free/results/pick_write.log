@@ -1,6 +1,14 @@
-writing [N]: ரெயிலில் சென்னை பயணி தவற விட்ட 18 பவுன் தங்க நகை- போலீசார் ம
+writing [N]: தமிழகத்தில் அடுத்த 4 நாள்களுக்கு வறண்ட வானிலை
+writing [N]: தமிழகத்தில் வறண்ட வானிலையே நிலவும் வானிலை ஆய்வு மையம் தகவல் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,182 +19,82 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: சென்னையில் குடிநீர் தட்டுப்பாடு அபாயம்: கழிவுநீரை மறுசுழற்சி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: குளிர் காலத்திலேயே குடிநீர் தட்டுப்பாடு கோடையில் மக்கள் நிலை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+writing [N]: புலி தப்பியதால் 8 நாள் விடுமுறை எதிரொலி வண்டலூர் உயிரியல் பூ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2BJW4QtK82x5pwTF1bA"}
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2BK17A294gAAJPfJNG3"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (1s)
-proofread rejected (4 problems)
-  slides must have 3 or 4 items
-  reel_script has 46 words; need 77-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption must contain the exact follow line
-  caption has no "📰 முழு விவரம்:" block - put the whole story (every fact) in the caption
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-ok gemini/gemini-3-flash-preview (45s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  reel_script writes ages as newspaper shorthand (நகைகள், 30,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('அதனை ரெயில் நிலையம் கொண்டு வந்து சோதனை செய்தபோது அதில் 18 பவ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (5s)
-attempt 2 groq/qwen/qwen3.8-27b: 2 problems
-  reel_script writes ages as newspaper shorthand (நகைகள், 30,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 500 ('அதனை ரெயில் நிலையம் கொண்டு வந்து சோதனை செய்தபோது அதில் 18 பவ'); 30 ('அதனை ரெயில் நிலையம் கொண்டு வந்து சோதனை செய்தபோது அதில் 18 பவ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2BPAULVAkMkE97ztAj2"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image brief failed, using the writer's image prompt: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-real photo step skipped for 'Police recover 18 tola gold jewellery le': real photos switched off
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for 'Police recover 18 tola gold jewellery le': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-0105","first":"RN-675"}
-posting job started at once
-earlier stories still waiting for images: []
-instagram check: 50 recent posts read from the page
-pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/shortage-of-drinking-water-in-winter-itself-puts-people-s-condition-in-question-in-summer-mayor-priya-panic/4403725
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/risk-of-water-shortage-in-chennai-urges-recycling-of-wastewater/4403722
-manual link added: https://www.maalaimalar.com/news/tamilnadu/18-sovereigns-of-gold-jewelry-left-behind-by-a-passenger-traveling-to-chennai-on-the-muthunagar-express-were-recovered-and-returned-by-the-police
-candidate filter: collected=3
-to write: 3 Chennai district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Chennai; time left 79 min
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/18-sovereigns-of-
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-NOT filed (N) குளிர் காலத்திலேயே குடிநீர் தட்டுப்பாடு கோடையில் ம: all free models failed: no usable answer from the models
-NOT filed (N) சென்னையில் குடிநீர் தட்டுப்பாடு அபாயம்: கழிவுநீரை : bad draft: 'scenes'
-auto image failed for 'Police recover 18 tola gold jewellery le': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
-posting job started at once
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min
-filed: 1 Chennai district stories (target 3), reels only
-queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 1
-writing [N]: சென்னையில் குடிநீர் தட்டுப்பாடு அபாயம்: கழிவுநீரை மறுசுழற்சி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-writing [N]: குளிர் காலத்திலேயே குடிநீர் தட்டுப்பாடு கோடையில் மக்கள் நிலை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2CEwaq831XbxJb2mgnX"}
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 1000, 18424
-  caption copies the article word for word (15 words in a row, 15% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('சென்னையில் 18 ஆயிரத்து 424 அடுக்குமாடி குடியிருப்புகள், 1,00'); 424 ('சென்னையில் 18 ஆயிரத்து 424 அடுக்குமாடி குடியிருப்புகள், 1,00')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2CFeHJ3h8ZVUVLSE1Vr"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (4s)
-proofread by groq/qwen/qwen3.8-27b: 4 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
-real photo step skipped for 'Chennai faces water scarcity risk: Metro': real photos switched off
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image NOT made for 'Chennai faces water scarcity risk: Metro': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-0117","first":"RN-676"}
-posting job started at once
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2VbHnnawg41FmNRJwoP"}
+writing [N]: உதயநிதி ஸ்டாலினை அவமதித்த விவகாரம்; 3 பிரிவுகளில் போலீஸ் வழக
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2VbJjMHGjSWPkYhpwwo"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+writing [N]: ரீல்ஸை பாா்த்ததை கண்டித்த தொழிலாளி கொலை: நண்பா் கைது
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2VbKJLCnHTTFNauGZRU"}
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2VbKPHonTF7jP18GUpk"}
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2VbLE9HjzC3rRhDBp1A"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/shortage-of-drinking-water-in-winter-itself-puts-people-s-condition-in-question-in-summer-mayor-priya-panic/4403725
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/risk-of-water-shortage-in-chennai-urges-recycling-of-wastewater/4403722
-manual link added: https://www.maalaimalar.com/news/tamilnadu/18-sovereigns-of-gold-jewelry-left-behind-by-a-passenger-traveling-to-chennai-on-the-muthunagar-express-were-recovered-and-returned-by-the-police
-candidate filter: collected=3
-to write: 3 Chennai district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Chennai; time left 79 min
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/18-sovereigns-of-
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-skip (N) already filed: ரெயிலில் சென்னை பயணி தவற விட்ட 18 பவுன் தங்க நகை- 
-NOT filed (N) குளிர் காலத்திலேயே குடிநீர் தட்டுப்பாடு கோடையில் ம: all free models failed: no usable answer from the models
-auto image failed for 'Chennai faces water scarcity risk: Metro': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> posting job retries
-auto images: 0 of 1 stories ({})
-posting job started at once
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min
-filed: 1 Chennai district stories (target 3), reels only
+manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/14/worker-murdered-for-objecting-to-the-viewing-of-reels-friend-arrested
+manual link added: https://www.dinakaran.com/news/police-udhayanidhi-disrespectful
+manual link added: https://www.dinakaran.com/news/dry-weather-tamilnadu-meteorological
+manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/14/dry-weather-in-tamil-nadu-for-the-next-4-days
+manual link added: https://www.dinakaran.com/news/low-visitors-vandalur-park
+candidate filter: collected=5
+to write: 5 Chennai district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Chennai; time left 79 min
+try (N) manual=True: https://www.dinakaran.com/news/low-visitors-vandalur-park
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
+try (N) manual=True: https://www.dinakaran.com/news/dry-weather-tamilnadu-meteoro
+NOT filed (N) தமிழகத்தில் வறண்ட வானிலையே நிலவும் வானிலை ஆய்வு மை: all free models failed: no usable answer from the models
+try (N) manual=True: https://www.dinakaran.com/news/police-udhayanidhi-disrespect
+NOT filed (N) தமிழகத்தில் அடுத்த 4 நாள்களுக்கு வறண்ட வானிலை: all free models failed: no usable answer from the models
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
+NOT filed (N) உதயநிதி ஸ்டாலினை அவமதித்த விவகாரம்; 3 பிரிவுகளில் : all free models failed: no usable answer from the models
+NOT filed (N) புலி தப்பியதால் 8 நாள் விடுமுறை எதிரொலி வண்டலூர் உ: all free models failed: no usable answer from the models
+NOT filed (N) ரீல்ஸை பாா்த்ததை கண்டித்த தொழிலாளி கொலை: நண்பா் கை: all free models failed: no usable answer from the models
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 0}, time left 79 min
+filed: 0 Chennai district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":2} 
-stories: 1
+All News sheet: {"ok":true,"added":5,"updated":0} 
+stories: 0
