@@ -3,22 +3,21 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.polimernews.com/bigstoriesnews/police-search-for-gym-trainer-accused-of-impregnating-young-woman-who-joined-gym-for-fitness-12910173",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/you-can-apply-to-obtain-a-10-kg-gas-cylinder-without-a-subsidy",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/mosquito-eradication-drive-in-thyagarayar-nagar-minister-bussy-anand-kicks-off-the-initiative-by-spraying-insecticide",
+  "manual link added: https://www.dinakaran.com/news/demolition_houses_bharat_rajivnagar_kolathur",
+  "manual link added: https://www.hindutamil.in/news/tamilnadu/rent-arrears-commercial-buildings-worth-rs-8-crore-belonging-to-nungambakkam-temple-recovered",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/venkatakrishnan-performs-moustacheless-grace-in-thiruvallikeni/4404063",
   "candidate filter: collected=3",
   "to write: 3 Chennai district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Chennai; time left 79 min",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/mosquito-eradica",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/you-can-apply-to",
-  "try (N) manual=True: https://www.polimernews.com/bigstoriesnews/police-search-for",
-  "auto image failed for 'Non-subsidised 10 kg gas cylinder connec': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {\"type\":\"about:blank\",\"title\":\"Gone\" -> posting job retries",
-  "auto images: 0 of 1 stories ({})",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
+  "try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/rent-arrears-commer",
+  "try (N) manual=True: https://www.dinakaran.com/news/demolition_houses_bharat_raji",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 0 of 1 stories ({})",
-  "auto images: 0 of 1 stories ({})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
   "filed: 3 Chennai district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -26,250 +25,243 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "மானியம் இல்லாத 10 கிலோ கியாஸ் சிலிண்டர் இணைப்புக்கு விண்ணப்பிக்கலாம்",
-   "english_headline": "Non-subsidised 10 kg gas cylinder connection now open for application in Chennai",
-   "category": "Business & Prices",
-   "location": "Chennai, Chennai district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "கியாஸ் சிலிண்டர்",
-    "loc": "சென்னை",
-    "hl1": "சென்னையில் மானியம் இல்லாத 10 கிலோ",
-    "hl2": "சிலிண்டர் விலை ரூ.1,096.50",
-    "slides": [
-     {
-      "title": "புதிய வாய்ப்பு",
-      "lines": [
-       "மானியம் இல்லாத <b>10 கிலோ</b> கியாஸ் சிலிண்டர் இணைப்புக்கு",
-       "எண்ணெய் நிறுவனங்கள் தகவல் தெரிவித்துள்ளன",
-       "இதுவரை 14.2 கிலோ சிலிண்டரே முக்கிய தேர்வாக இருந்தது"
-      ]
-     },
-     {
-      "title": "விலை விவரம்",
-      "lines": [
-       "10 கிலோ 'காம்போசிட்' சிலிண்டர் விலை <b>ரூ.1,096.50</b>",
-       "புதிய இணைப்பு பெறும்போது <b>ரூ.3,000</b> பாதுகாப்பு வைப்புத்தொகை",
-       "சிலிண்டர் மீது <b>5%</b> ஜி.எஸ்.டி. விதிக்கப்படும்"
-      ]
-     },
-     {
-      "title": "மானியம் உண்டா?",
-      "lines": [
-       "இந்த சிலிண்டருக்கு மத்திய அரசின் கியாஸ் மானியம் கிடையாது",
-       "விலை சந்தை நிலவரத்துக்கு ஏற்ப மாறலாம்",
-       "மானிய சிலிண்டருடன் ஒப்பிட்டு முடிவு செய்யுங்கள்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "மானியம் இல்லாத 10 கிலோ கியாஸ் சிலிண்டர் இணைப்புக்கு இப்போது விண்ணப்பிக்கலாம். இந்தத் தகவலை எண்ணெய் நிறுவனங்கள் தெரிவித்துள்ளன. மத்திய கிழக்கு நாடுகளில் கடந்த மார்ச் மாதம் தொடங்கிய போரால் கியாஸ் தட்டுப்பாடு ஏற்பட்டது. இதன் காரணமாக இந்தியாவில் கியாஸ் விநியோகத்தில் நெருக்கடி உருவானது. 14.2 கிலோ வீட்டு உபயோக சமையல் கியாஸ் சிலிண்டருக்கான புதிய இணைப்பு தற்காலிகமாக நிறுத்தி வைக்கப்பட்டுள்ளது. ஏற்கனவே உள்ள இணைப்புதாரர்களுக்கு விநியோகத்தைப் பகிர்ந்தளிக்கவே இந்த நடவடிக்கை எடுக்கப்பட்டது. இப்போது 10 கிலோ 'காம்போசிட்' சிலிண்டருடன் புதிய வீட்டு இணைப்பு வழங்கப்படவுள்ளது. இதற்கு மத்திய பெட்ரோலிய அமைச்சகம் அனுமதி வழங்கியுள்ளது. 10 கிலோ சிலிண்டரின் விலை ரூ.1,096.50 ஆக நிர்ணயிக்கப்பட்டுள்ளது. புதிய இணைப்பு பெறும்போது சிலிண்டர் விலையுடன் கூடுதலாக ரூ.3 ஆயிரம் பாதுகாப்பு வைப்புத்தொகையும் செலுத்த வேண்டும். இந்த சிலிண்டருக்கு மத்திய அரசின் கியாஸ் மானியம் கிடையாது. விலை சந்தை நிலவரத்துக்கு ஏற்ப அவ்வப்போது மாறலாம். 10 கிலோ 'காம்போசிட்' சிலிண்டரின் பேக்கேஜிங் மீது 5 சதவீதம் ஜி எஸ் டி விதிக்கப்படும். எனவே விலை, வைப்புத்தொகை, இதர செலவுகளைக் கணக்கிட்டு முடிவு செய்யுங்கள். மானியம்தான் 14.2 கிலோ சிலிண்டருக்கும் 10 கிலோ சிலிண்டருக்கும் இடையே உள்ள முக்கிய வேறுபாடு. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🔥 சென்னையில் மானியம் இல்லாத 10 கிலோ கியாஸ் சிலிண்டர் இணைப்புக்கு விண்ணப்பிக்கலாம்\n\n📰 முழு விவரம்:\nமத்திய கிழக்கு நாடுகளில் கடந்த மார்ச் மாதம் தொடங்கிய போரால் கியாஸ் தட்டுப்பாடு ஏற்பட்டது. இதனால் இந்தியாவில் கியாஸ் விநியோகத்தில் நெருக்கடி உருவானது.\n14.2 கிலோ வீட்டு உபயோக சமையல் கியாஸ் சிலிண்டருக்கான புதிய இணைப்பு தற்காலிகமாக நிறுத்தி வைக்கப்பட்டுள்ளது. ஏற்கனவே உள்ள இணைப்புதாரர்களுக்கு விநியோகத்தைப் பகிர்ந்தளிக்கவே இந்த நடவடிக்கை.\nஆகஸ்டு, செப்டம்பர் மாதங்களில் 10 கிலோ கியாஸ் சிலிண்டர்கள் சந்தையில் அறிமுகமாயின. இப்போது அதே 'காம்போசிட்' சிலிண்டருடன் புதிய வீட்டு இணைப்பு வழங்கப்படவுள்ளது. மத்திய பெட்ரோலிய அமைச்சகம் அனுமதி வழங்கியுள்ளது.\n💰 10 கிலோ சிலிண்டர் விலை: ரூ.1,096.50\n🔐 புதிய இணைப்பு பெறும்போது ரூ.3,000 பாதுகாப்பு வைப்புத்தொகை கூடுதலாகச் செலுத்த வேண்டும்.\n🚫 இந்த சிலிண்டருக்கு மத்திய அரசின் கியாஸ் மானியம் கிடையாது. விலை சந்தை நிலவரத்துக்கு ஏற்ப மாறலாம்.\n🧾 10 கிலோ 'காம்போசிட்' சிலிண்டரின் பேக்கேஜிங் மீது 5% ஜி.எஸ்.டி. விதிக்கப்படும்.\nஇந்தியன் ஆயில், பாரத் பெட்ரோலியம், இந்துஸ்தான் பெட்ரோலியம் நிறுவனங்களின் திட்டங்களுக்கு அனுமதி கிடைத்துள்ளது.\n\nNon-subsidised 10 kg gas cylinder connection | Chennai news\n📍 சென்னை, சென்னை மாவட்டம் | 15 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #கியாஸ் #சென்னை",
-   "prompts": "A gas agency counter in Chennai city where a customer hands over application papers and cash for a new connection, while a gas agency clerk in a shirt sits behind the counter and stacks a 10 kg composite LPG cylinder with a translucent body beside him. The office is a simple ground-floor shop front on a busy street with two-wheelers and an autorickshaw parked outside, a few customers in shirts and sarees waiting in a line seen from behind, and a wall calendar and filing shelves in the background. The scene is in daylight through the open shutter, with fluorescent ceiling lights inside. Shot at eye level, 35 mm, wide enough to show the counter, the queue and the street outside. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a 10 kg composite LPG cylinder standing on a concrete floor of a Chennai gas agency, its lightweight translucent body and black valve and regulator clearly visible, with a stack of new connection application forms and a few currency notes resting on a wooden counter beside it. Behind it, out of focus, a clerk's hand rests on a file and a customer's arm in a shirt sleeve reaches toward the counter. The light is soft daylight from the shop entrance with fluorescent tube light overhead. Shot at slightly high angle, 35 mm, shallow depth of field to focus on the cylinder and the papers. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/you-can-apply-to-obtain-a-10-kg-gas-cylinder-without-a-subsidy",
-   "published": "2026-12-15T04:35:27Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area; caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('புதிய இணைப்பு பெறும்போது சிலிண்டருக்கான விலையுடன் கூடுதலாக ர')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "auto_images": true
-  },
-  {
-   "tamil_headline": "சைதாப்பேட்டை ஜிம் மாஸ்டர் மீது 25 வயது பெண் புகார்: போலீஸ் தேடுதல்",
-   "english_headline": "Saidapet gym master accused by 25-year-old woman; police searching for him",
+   "tamil_headline": "கொளத்தூரில் 250 வீடுகள் இடிப்பு: அதிர்ச்சியில் வாலிபர் பலி",
+   "english_headline": "250 houses demolished in Kolathur Bharat Rajiv Nagar claimed private land; youth dies amid shock, residents protest",
    "category": "Crime & Safety",
-   "location": "Saidapet, Chennai district",
-   "importance": "High",
-   "scope": "",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குற்றம் & பாதுகாப்பு",
-    "loc": "சைதாப்பேட்டை, சென்னை",
-    "hl1": "சைதாப்பேட்டை ஜிம் மாஸ்டர் மீது பாலியல்",
-    "hl2": "போலீஸ் தேடுதல் தீவிரம்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "சைதாப்பேட்டை ஜிம்மில் பயிற்சியாளர் விஸ்வா மீது புகார்",
-       "25 வயது பெண் பிபிஓ நிறுவனத்தில் பணிபுரிபவர்",
-       "திருமணம் செய்வதாக கூறி பழகியதாக புகார்"
-      ]
-     },
-     {
-      "title": "புகாரின் விவரம்",
-      "lines": [
-       "கருக்கலைப்புக்கு கட்டாயப்படுத்தியதாக புகார்",
-       "இரண்டு மாதங்களுக்குப் பின் மீண்டும் கர்ப்பம்",
-       "கீழ்ப்பாக்கம் அரசு மருத்துவமனையில் சிகிச்சை"
-      ]
-     },
-     {
-      "title": "வழக்கு நிலை",
-      "lines": [
-       "பாலியல் வன்கொடுமை, கருக்கலைப்பு உள்பட 5 பிரிவுகளில் வழக்கு",
-       "கீழ்ப்பாக்கம் மகளிர் காவல் நிலையத்தில் ஜீரோ எஃப்ஐஆர்",
-       "தரமணி காவல் நிலையத்துக்கு புகார் அனுப்பப்பட்டது"
-      ]
-     },
-     {
-      "title": "தற்போதைய நிலை",
-      "lines": [
-       "குற்றம்சாட்டப்பட்ட விஸ்வாவை போலீசார் தேடி வருகின்றனர்",
-       "பாதிக்கப்பட்ட பெண்ணுக்கு உரிய உதவி வழங்கப்பட வேண்டும்",
-       "இதுபோன்ற சம்பவங்களில் காவல் உதவியை நாடுங்கள்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "சைதாப்பேட்டையில் ஜிம் மாஸ்டர் மீது 25 வயது இளம் பெண் பாலியல் புகார் அளித்துள்ளார். துரைப்பாக்கத்தைச் சேர்ந்த அந்த பெண் பிபிஓ நிறுவனத்தில் பணிபுரிந்து வருகிறார். தியாகராய நகரில் வசிக்கும் அவர் உடற்பிட்னஸுக்காக சைதாப்பேட்டை ஜிம்மிற்குச் சென்றுள்ளார். அங்கு ஜிம் மாஸ்டராக இருந்த விஸ்வா உடற்பயிற்சி கற்றுத் தருவதாகக் கூறி பழகியுள்ளார். பின்னர் திருமணம் செய்வதாகக் கூறி அந்தப் பெண்ணை காதல் வலையில் வீழ்த்தியதாகப் புகாரில் கூறப்பட்டுள்ளது. சில நாட்களில் அவர் கர்ப்பமானதாகவும், திருமணம் ஆகாமலேயே கருவைச் சுமந்ததாகவும் அந்தப் பெண் தெரிவித்துள்ளார். தனது சகோதரிக்குத் திருமணம் முடிந்த பின் திருமணம் செய்யலாம் என்று கூறி, கருவைக் கலைக்க விஸ்வா நிர்ப்பந்தித்ததாகவும் புகாரில் உள்ளது. அது இரட்டைக் குழந்தை என மருத்துவர்கள் தெரிவித்த போதும், அவர் நம்பிக்கையில் கருக்கலைப்புக்கு ஒப்புக்கொண்டதாகக் கூறப்படுகிறது. இதன் பின் வேறு ஒரு பெண்ணுடன் விஸ்வாவுக்குப் பழக்கம் ஏற்பட்டதாகவும், இதனால் அந்தப் பெண் சண்டையிட்டதாகவும் தெரிகிறது. இரண்டு மாதங்களுக்குப் பின் மீண்டும் கர்ப்பமான அவரை, மீண்டும் கருக்கலைப்புக்கு கட்டாயப்படுத்தியதாக அந்தப் பெண் குற்றம்சாட்டியுள்ளார். உடல்நலம் கடுமையாகப் பாதிக்கப்பட்டதால் கீழ்ப்பாக்கம் அரசு மருத்துவமனையில் அனுமதிக்கப்பட்டதாக அவர் தெரிவித்துள்ளார். போலீசார் உரிய நடவடிக்கை எடுக்கவில்லை என்று அவர் சென்னை காவல் ஆணையர் அலுவலகத்தில் புகார் அளித்தார். கீழ்ப்பாக்கம் அனைத்து மகளிர் காவல் நிலையத்தில் ஜீரோ எஃப்ஐஆர் முறையில் வழக்குப் பதிவு செய்யப்பட்டு, தரமணி காவல் நிலையத்துக்கு அனுப்பப்பட்டது. ஜிம் மாஸ்டர் விஸ்வா மீது பாலியல் வன்கொடுமை, கருக்கலைப்பு உள்ளிட்ட 5 பிரிவுகளில் வழக்குப் பதிவு செய்யப்பட்டுள்ளது. அவரை போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 சைதாப்பேட்டை ஜிம் மாஸ்டர் மீது 25 வயது பெண் பாலியல் புகார்: போலீஸ் தேடுதல்\n\n📰 முழு விவரம்:\nசைதாப்பேட்டை ஜிம்மில் பயிற்சியாளராக இருந்த விஸ்வா மீது 25 வயது பெண் புகார் அளித்துள்ளார். திருமணம் செய்வதாகக் கூறி பழகி, கர்ப்பமாக்கியதாகவும், கருக்கலைப்புக்கு கட்டாயப்படுத்தியதாகவும் புகாரில் கூறப்பட்டுள்ளது. இரண்டு மாதங்களுக்குப் பின் மீண்டும் கர்ப்பமானதாகவும், மீண்டும் கருக்கலைப்பு செய்யக் கட்டாயப்படுத்தியதாகவும் அந்தப் பெண் குற்றம்சாட்டியுள்ளார். கீழ்ப்பாக்கம் அரசு மருத்துவமனையில் அவர் சிகிச்சை பெற்றார். கீழ்ப்பாக்கம் அனைத்து மகளிர் காவல் நிலையத்தில் ஜீரோ எஃப்ஐஆர் முறையில் வழக்கு பதிவு செய்யப்பட்டு, தரமணி காவல் நிலையத்துக்கு அனுப்பப்பட்டது. விஸ்வா மீது பாலியல் வன்கொடுமை, கருக்கலைப்பு உள்ளிட்ட 5 பிரிவுகளில் வழக்குப் பதிவு செய்து போலீசார் அவரைத் தேடி வருகின்றனர்.\n📍 இடம்: சைதாப்பேட்டை, சென்னை மாவட்டம்\n👮 நடவடிக்கை: 5 பிரிவுகளில் வழக்குப் பதிவு; குற்றம்சாட்டப்பட்டவரைத் தேடும் பணி நடைபெறுகிறது\n\nSaidapet gym master booked, police search | Chennai news\n📍 சைதாப்பேட்டை, சென்னை | 15 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Saidapet #ChennaiNews #சென்னை",
-   "prompts": "A khaki-uniformed Tamil Nadu police officer stands at the entrance of an all-women police station in Chennai, with a young woman seen from behind filing a written complaint at a wooden counter. The place is a government office with white-washed walls, a tube light overhead, a bench of waiting women, and a grey steel almirah stacked with files. Two other police constables in khaki stand in the background, one holding a register book open. Through the doorway, a street of Saidapet is visible with two-wheelers and an autorickshaw passing in daylight. The woman wears a plain salwar kameez with a dupatta over her shoulders and is shown from behind and in soft focus so her face is not visible. Daylight streams in through the front door and the mood is serious and quiet. Camera at eye level, 35 mm lens, wide enough to show the office and the doorway to the street, no readable signboards or text anywhere in the frame. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a wooden police station table with a thick complaint register and a stack of folded paper case files, a blue ballpoint pen resting on an open page, and a steel tiffin-less glass of water beside it. Only the edge of a khaki sleeve is visible at the frame's edge. The pages are blank and no text is readable. Soft natural daylight from a window falls across the papers, and the shallow depth of field blurs the background of a plain office wall and a metal almirah. Camera slightly high, 50 mm lens, tight framing on the table objects only, with no faces or identifiable people shown. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.polimernews.com/bigstoriesnews/police-search-for-gym-trainer-accused-of-impregnating-young-woman-who-joined-gym-for-fitness-12910173",
-   "published": "2026-12-15T10:58:54+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 170 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "auto_images": true
-  },
-  {
-   "tamil_headline": "தியாகராயர் நகரில் தீவிர கொசு ஒழிப்புப் பணி: அமைச்சர் புஸ்ஸி ஆனந்த் தொடங்கி வைத்தார்",
-   "english_headline": "Intensive mosquito control drive in Thyagaraya Nagar: Minister Pussy Anand launches it with spraying",
-   "category": "Health",
-   "location": "Thyagaraya Nagar, Chennai district",
+   "location": "Kolathur, Bharat Rajiv Nagar, Chennai district",
    "importance": "High",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "டெங்கு தடுப்பு",
-    "loc": "தியாகராயர் நகர், சென்னை",
-    "hl1": "தியாகராயர் நகரில் தீவிர கொசு",
-    "hl2": "அமைச்சர் புஸ்ஸி",
+    "cat": "வீடுகள் இடிப்பு",
+    "loc": "கொளத்தூர், சென்னை",
+    "hl1": "கொளத்தூரில் 250 வீடுகள் இடிப்பு",
+    "hl2": "அதிர்ச்சியில் வாலிபர்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "தியாகராயர் நகரில் டெங்கு விழிப்புணர்வு நிகழ்ச்சி",
-       "அமைச்சர் புஸ்ஸி ஆனந்த் கொசு மருந்து தெளித்து தொடங்கி",
-       "இன்று (டிசம்பர் 15) காலை நடைபெற்றது"
+       "கொளத்தூர் பாரத் ராஜீவ்காந்தி நகரில் வீடுகள் இடிப்பு",
+       "தனியாருக்கு சொந்தமான நிலம் என்று கூறி அதிரடி நடவடிக்கை",
+       "சுமார் <b>250</b> வீடுகள் இடிக்கும் பணி தொடங்கியது"
       ]
      },
      {
-      "title": "ஒரு வார முகாம்",
+      "title": "பின்னணி",
       "lines": [
-       "தமிழ்நாடு முழுவதும் <b>டிசம்பர் 9 முதல் 15 வரை</b> ஒரு வார",
-       "டெங்கு, பருவகால காய்ச்சல் பரவலைத் தடுப்பதற்காக",
-       "சென்னை மாநகராட்சி சார்பில் நடத்தப்பட்டு வருகிறது"
+       "<b>40</b> ஆண்டுகளாக <b>248</b> குடும்பங்கள் வசிக்கின்றனர்",
+       "2007 முதல் நீதிமன்ற வழக்கு நடைபெற்றது",
+       "2023இல் உசேன் தரப்புக்கு சாதகமாக தீர்ப்பு"
       ]
      },
      {
-      "title": "நிகழ்ச்சியில்",
+      "title": "உயிரிழப்பு",
       "lines": [
-       "கொசு மருந்து தெளிப்பான், புகை மருந்து இயந்திரம் இயக்கம்",
-       "டெங்கு கொசுப் புழு இடங்கள் பற்றிய மாதிரி கண்காட்சி",
-       "நடமாடும் மருத்துவ வாகன சேவை கொடியசைத்து தொடக்கம்"
+       "ரமேஷ் (<b>32</b>) இன்று காலை மாரடைப்பால் உயிரிழந்தார்",
+       "ஆக்கிரமிப்பு அகற்றத்தால் வேதனை என மக்கள் தெரிவித்தனர்"
       ]
      },
      {
-      "title": "கவனம்",
+      "title": "மக்கள் கோரிக்கை",
       "lines": [
-       "நிலவேம்பு, மூலிகைக் கஷாயம் மக்களுக்கு வழங்கப்படுகிறது",
-       "சுகாதாரத் துறை, தூய்மைப் பணியாளர்கள் பங்கேற்பு",
-       "காய்ச்சல் அறிகுறி இருந்தால் உடனே மருத்துவரை அணுகுங்கள்"
+       "நீர்நிலை நிலம், அரசுதான் மீட்க வேண்டும் என மக்கள் கோரிக்கை",
+       "பட்டா வழங்க வேண்டும் என குடியிருப்புவாசிகள் கேட்கின்றனர்",
+       "<b>300</b>க்கு மேற்பட்ட போலீசார் பாதுகாப்புக்கு குவிப்பு"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "தியாகராயர் நகரில் தீவிர கொசு ஒழிப்புப் பணி இன்று காலை தொடங்கியது. அமைச்சர் புஸ்ஸி ஆனந்த் கொசு மருந்து தெளித்து இந்தப் பணியைத் தொடங்கி வைத்தார். இது டெங்கு காய்ச்சல் பரவலைத் தடுக்கும் விழிப்புணர்வு நிகழ்ச்சி. தியாகராயர் நகர் சட்டமன்றத் தொகுதிக்குட்பட்ட குடியிருப்புப் பகுதிகள் மற்றும் பூங்கா வளாகத்தில் இந்நிகழ்ச்சி நடைபெற்றது. அமைச்சர் தனது சொந்தத் தொகுதியில் கொசு மருந்து தெளிப்பானைக் கொண்டு மருந்து அடித்தார். பின்னர் புகை மருந்து இயந்திரத்தையும் இயக்கினார். டெங்கு கொசுப் புழுக்கள் உற்பத்தியாகும் இடங்கள் மற்றும் தடுப்பு முறைகள் குறித்த மாதிரி கண்காட்சியையும் அவர் பார்வையிட்டார். பொதுமக்களுக்கு உடனடி சிகிச்சை அளிக்கும் நடமாடும் மருத்துவ வாகனச் சேவையையும் அவர் கொடியசைத்துத் தொடங்கி வைத்தார். நிலவேம்பு மற்றும் மூலிகைக் கஷாயத்தின் தரத்தையும் அமைச்சர் ஆய்வு செய்தார். தமிழ்நாடு முழுவதும் டிசம்பர் 9 முதல் டிசம்பர் 15 வரை ஒரு வார கால தீவிர கொசு ஒழிப்பு முகாம்கள் நடத்தப்பட்டு வருகின்றன. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🦟 தியாகராயர் நகரில் தீவிர கொசு ஒழிப்புப் பணி: அமைச்சர் புஸ்ஸி ஆனந்த் தொடங்கி வைத்தார்\n\n📰 முழு விவரம்:\nதமிழ்நாடு முழுவதும் டெங்கு மற்றும் பருவகால காய்ச்சல் பரவலைக் கட்டுப்படுத்த, டிசம்பர் 9 முதல் டிசம்பர் 15 வரை ஒரு வார கால தீவிர கொசு ஒழிப்பு மற்றும் காய்ச்சல் தடுப்பு சிறப்பு முகாம்கள் நடத்தப்பட்டு வருகின்றன.\nஇதன் ஒரு பகுதியாக, பெருநகர சென்னை மாநகராட்சி சார்பில் இன்று (செவ்வாய்க்கிழமை) காலை தியாகராயர் நகர் சட்டமன்றத் தொகுதிக்குட்பட்ட குடியிருப்புப் பகுதிகள் மற்றும் பூங்கா வளாகத்தில் டெங்கு ஒழிப்பு விழிப்புணர்வு நிகழ்ச்சி நடைபெற்றது.\nஅமைச்சர் புஸ்ஸி ஆனந்த் சிறப்பு விருந்தினராகக் கலந்துகொண்டு கொசு மருந்து தெளித்து பணிகளைத் தொடங்கி வைத்தார். டெங்கு கொசுப் புழுக்கள் உற்பத்தியாகும் இடங்கள் மற்றும் தடுப்பு முறைகள் குறித்த மாதிரி கண்காட்சியையும் பார்வையிட்டார்.\nநடமாடும் மருத்துவ வாகனச் சேவையைக் கொடியசைத்துத் தொடங்கி வைத்தார். நிலவேம்பு மற்றும் மூலிகைக் கஷாயத்தின் தரத்தையும் ஆய்வு செய்தார்.\nஇந்நிகழ்ச்சியில் சென்னை மாநகராட்சி அதிகாரிகள், சுகாதாரத் துறை அலுவலர்கள், தூய்மைப் பணியாளர்கள் மற்றும் பொதுமக்கள் திரளாகக் கலந்துகொண்டனர்.\n\nIntensive mosquito control drive in Thyagaraya Nagar, Chennai | Chennai news\n📍 தியாகராயர் நகர், சென்னை மாவட்டம் | 15 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ThyagarayaNagar #டெங்கு #ChennaiNews",
-   "prompts": "A Tamil Nadu minister in a white shirt and veshti stands in a residential park compound in Thyagaraya Nagar, Chennai, holding a mosquito-spray pump while a fogging machine releases white smoke in the morning light. Around him, Greater Chennai Corporation officials in shirts and sanitary workers in uniforms gather on a tiled walkway lined with potted plants and a low compound wall. Several residents stand at a distance, seen from behind, watching the spraying. Two-wheelers are parked along the edge of the lane and a corporation fogging vehicle is visible beyond the gate. The scene is in soft, low-angle morning daylight with a faint haze of fog in the air. Camera: eye level, 35 mm lens, wide enough to show the park gate, the spraying activity and the crowd. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a hand-held mosquito-spraying pump and a fogging machine nozzle releasing a dense plume of white smoke on a concrete park walkway in Chennai. Beside them sits a table with a row of herbal kashayam cups and a small stack of folded awareness leaflets, with an exhibition board showing stagnant water containers and mosquito breeding spots slightly out of focus behind. A sanitary worker's rubber-gloved hands rest on the equipment, and the blurred figures of officials stand behind. Morning daylight, shallow depth of field, 50 mm lens at slightly high angle. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/mosquito-eradication-drive-in-thyagarayar-nagar-minister-bussy-anand-kicks-off-the-initiative-by-spraying-insecticide",
-   "published": "2026-12-15T05:18:02Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption copies the article word for word (17 words in a row, 30% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "கொளத்தூர் பாரத் ராஜீவ்காந்தி நகரில் 250 வீடுகள் இடிக்கப்பட்டன, இதனால் ஒரு வாலிபர் உயிரிழந்தார். தனியாருக்கு சொந்தமான நிலம் என்று கூறி இன்று காலை வீடுகளை இடிக்கும் பணி தொடங்கியது. சுமார் 6.7 ஏக்கர் நிலத்தில் 248 குடும்பங்கள் 40 ஆண்டுகளாக வசித்து வருகின்றனர். 2007ஆம் ஆண்டு முதல் சென்னை சிட்டி சிவில் நீதிமன்றத்தில் வழக்கு நடைபெற்றது. 2023ஆம் ஆண்டு உசேன் தரப்புக்கு சாதகமாக தீர்ப்பு வந்தது. இதையடுத்து குடியிருப்புகளை அகற்ற நீதிமன்றம் உத்தரவிட்டது. கடந்த ஆண்டு இரண்டு முறை வீடுகளை இடிக்கும் முயற்சி கைவிடப்பட்டது. வீடுகள் இடிக்கப்படும் என்ற தகவலால் 100க்கும் மேற்பட்டோர் சாலை மறியலில் ஈடுபட்டனர். இன்று காலை வீடுகளை இடிக்கும் பணி தொடங்கியபோது 300க்கு மேற்பட்ட போலீசார் பாதுகாப்புக்கு குவிக்கப்பட்டனர். இடிப்பின்போது போலீசார் மற்றும் மாநகராட்சி அதிகாரிகள் மீது கற்களால் தாக்குதல் நடந்ததாக தெரிகிறது. பாரத் ராஜீவ்காந்தி நகர் 4வது தெருவில் வசிக்கும் சந்திரசேகரின் மகன் ரமேஷ் (32 வயது) இன்று காலை மாரடைப்பால் உயிரிழந்தார். ஆக்கிரமிப்பு அகற்றத்தால் ஏற்பட்ட வேதனையே காரணம் என மக்கள் கூறுகின்றனர். ஆனால் அவருக்கு ஏற்கனவே உடல் ரீதியான பிரச்னைகள் இருந்ததாகவும், இந்த சம்பவத்துக்கும் அவரது மரணத்துக்கும் தொடர்பு இல்லை என்றும் போலீசார் தெரிவித்துள்ளனர். இந்த இடம் நீர்நிலை என்றும், அரசுதான் மீட்க வேண்டும் என்றும் மக்கள் கோருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கொளத்தூரில் 250 வீடுகள் இடிப்பு: அதிர்ச்சியில் வாலிபர் உயிரிழப்பு\n\n📰 முழு விவரம்:\nகொளத்தூர் பாரத் ராஜீவ்காந்தி நகரில் 6.7 ஏக்கர் நிலத்தில் 248 குடும்பங்கள் 40 ஆண்டுகளாக வசித்து வருகின்றனர். தனியாருக்கு சொந்தமான நிலம் என்று கூறி இன்று காலை வீடுகளை இடிக்கும் பணி தொடங்கியது. 2007 முதல் நடைபெற்ற வழக்கில் 2023ஆம் ஆண்டு உசேன் தரப்புக்கு சாதகமாக தீர்ப்பு வந்தது. இடிப்பின்போது கற்கள் வீசி தாக்குதல் நடந்ததாக தெரிகிறது. இந்த சம்பவத்தின்போது ரமேஷ் (32 வயது) மாரடைப்பால் உயிரிழந்தார். அவருக்கும் இந்த சம்பவத்துக்கும் தொடர்பு இல்லை என போலீசார் தெரிவித்துள்ளனர்.\n📍 இடம்: கொளத்தூர் பாரத் ராஜீவ்காந்தி நகர், சென்னை\n👮 நடவடிக்கை: 300க்கு மேற்பட்ட போலீசார் பாதுகாப்புக்கு குவிப்பு\n🙏 மக்கள் கோரிக்கை: நிலத்தை அரசு மீட்க வேண்டும், பட்டா வழங்க வேண்டும்\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nKolathur 250 houses demolished, youth dies | Chennai news\n📍 கொளத்தூர், சென்னை மாவட்டம் | 15 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Kolathur #ChennaiNews #சென்னை",
+   "prompts": "Early morning in a narrow residential lane of Bharat Rajiv Gandhi Nagar, Kolathur, Chennai, where a row of older brick-and-concrete houses is being pulled down by corporation workers with a crane-mounted excavator and hand tools. Over a dozen police in khaki stand in a line along the lane with lathis, keeping residents back, while a few men in shirts and women in sarees watch from doorways seen from behind and at a distance. Several houses on the lane have black cloth flags tied to their roofs and railings as a sign of protest. Dust hangs in the air and broken bricks and concrete slabs lie scattered across the road. Shot in soft morning daylight at eye level, 35 mm, wide enough to show the whole lane, the demolition machinery, the police line and the black flags, with no faces visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a sheet of black cloth flag tied to the broken edge of a half-demolished house wall in Bharat Rajiv Gandhi Nagar, Kolathur, Chennai. Behind it, a pile of broken red bricks, cement chunks and rubble sits on the sandy road, with a few loose stones scattered near the foot of the wall. A pair of worn rubber chappals lies in the debris, and a blue plastic water pot sits tipped on its side at the edge of the frame. Soft morning daylight, slightly high angle, 35 mm, shallow depth of field so the flag and rubble are sharp while the background lane is softly blurred, with no readable text and no people visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinakaran.com/news/demolition_houses_bharat_rajivnagar_kolathur",
+   "published": "2026-12-15T15:40:25+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இதையடுத்து கடந்தாண்டு 2 முறை வீடுகளை நடந்த முயற்சி கைவிடப்பட'); 600 ('இதன்பிறகு கடந்தாண்டு இறுதியில் சில வீடுகள் இடிக்கப்பட்டது.இந'); 100 ('இதனிடையே, வீடுகள் அகற்றப்பட உள்ளது என்று தகவல் வெளியான நிலைய'); 4 ('அத்துடன் வீடுகளை இடிப்பதற்கு எதிர்ப்பு தெரிவித்து அனைத்து வீ')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
-   "auto_images": true
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261215/04085a91089b8619.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261215/e0292e5952ad9684.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "திருவல்லிக்கேணியில் மீசையின்றி அருள்பாலிக்கும் வேங்கடகிருஷ்ணன்",
+   "english_headline": "Venkatakrishnan at Triplicane Parthasarathy temple gives darshan without moustache during Vaikunta Ekadasi Pagal Pathu festival",
+   "category": "Temples & Events",
+   "location": "Triplicane, Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கோவில் விழா",
+    "loc": "திருவல்லிக்கேணி, சென்னை",
+    "hl1": "திருவல்லிக்கேணியில் மீசையின்றி",
+    "hl2": "ஐந்து நாட்கள்",
+    "slides": [
+     {
+      "title": "இன்றைய விழா",
+      "lines": [
+       "திருவல்லிக்கேணி பார்த்தசாரதி பெருமாள் கோவிலில் பகல் பத்து",
+       "வைகுண்ட ஏகாதசி பகல் பத்து உற்சவத்தின் ஆறாம் நாள் இன்று",
+       "வேங்கட கிருஷ்ணன் மீசையின்றி பக்தர்களுக்கு அருள்பாலிக்கிறார்"
+      ]
+     },
+     {
+      "title": "ஏன் மீசையின்றி?",
+      "lines": [
+       "மகாபாரதப் போரில் அர்ஜுனனுக்குத் தேரோட்டியாக நின்றவர்",
+       "பீஷ்மரின் அம்புகளைத் தன் திருமேனியில் தாங்கிய வீரக் கோலம்",
+       "போர் முடிந்த பின் அமைதிக் கோலம்"
+      ]
+     },
+     {
+      "title": "எத்தனை நாட்கள்?",
+      "lines": [
+       "ஆறாம் நாள் முதல் ஐந்து நாட்களுக்கு மட்டும்",
+       "வைகுண்ட ஏகாதசி வரை மீசையின்றி காட்சி",
+       "சாதாரண நாட்களில் மீசையுடன் காட்சி"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "திருவல்லிக்கேணியில் பார்த்தசாரதி பெருமாள் மீசையின்றி காட்சியளிக்கிறார். வைகுண்ட ஏகாதசி பகல் பத்து உற்சவத்தின் ஆறாம் நாளான இன்று, டிசம்பர் 15ஆம் தேதி முதல் வேங்கட கிருஷ்ண பெருமாள் மீசையின்றி பக்தர்களுக்கு அருள்பாலிக்கிறார். திருவல்லிக்கேணி பார்த்தசாரதி பெருமாள் கோவில் 108 திவ்யதேசங்களில் ஒன்றாகும். இக்கோவிலில் மூலவர் வேங்கட கிருஷ்ணனாகவும், உற்சவர் பார்த்தசாரதியாகவும் அருள்பாலிக்கின்றனர். மகாபாரதப் போரில் அர்ஜுனனுக்குத் தேரோட்டியாக நின்றபோது, பீஷ்மரின் அம்புகளைத் தன் திருமேனியில் தாங்கிய வீரக் கோலமே மூலவரின் கோலம். அந்த வீரத்தின் அடையாளமாக சாதாரண நாட்களில் மீசையுடன் காட்சியளிக்கிறார். போர் முடிந்து காயங்கள் ஆறிய பின், அமைதியான கோலத்தை உணர்த்தும் வகையில் மீசையின்றி அருள்பாலிக்கிறார். ஆறாம் நாள் முதல் ஐந்து நாட்களுக்கு, வைகுண்ட ஏகாதசி வரை இந்தக் காட்சி தொடரும். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🙏 திருவல்லிக்கேணியில் மீசையின்றி அருள்பாலிக்கும் வேங்கடகிருஷ்ணன்\n\n📰 முழு விவரம்:\nவைகுண்ட ஏகாதசி பகல் பத்து உற்சவத்தின் ஆறாம் நாளான இன்று (டிச. 15) முதல், திருவல்லிக்கேணி பார்த்தசாரதி பெருமாள் கோவிலில் வேங்கட கிருஷ்ண பெருமாள் மீசையின்றி பக்தர்களுக்கு அருள்பாலித்து வருகிறார்.\nஇக்கோவில் 108 திவ்யதேசங்களில் ஒன்று. மூலவர் வேங்கட கிருஷ்ணனாகவும், உற்சவர் பார்த்தசாரதியாகவும் அருள்பாலிக்கின்றனர்.\nமகாபாரதப் போரில் அர்ஜுனனுக்குத் தேரோட்டியாக நின்றபோது, பீஷ்மரின் அம்புகளைத் தன் திருமேனியில் தாங்கி வீரக் கோலத்தில் நின்ற நிலையே மூலவரின் கோலம். அந்த வீரத்தின் அடையாளமாக சாதாரண நாட்களில் மீசையுடன் காட்சியளிக்கிறார்.\nபோர் முடிந்து, காயங்கள் ஆறிய பின் அமைதியான கோலத்தை உணர்த்தும் விதமாக மீசையின்றி அருள்பாலிக்கிறார்.\nஆறாம் நாள் முதல் ஐந்து நாட்களுக்கு, வைகுண்ட ஏகாதசி வரை இந்தத் திருக்கோலத்தில் அருள்பாலிப்பது வழக்கம். நேற்று ஆறாம் நாள் இந்தக் காட்சி இருந்தது.\n\nVenkatakrishnan without moustache at Triplicane Parthasarathy temple | Chennai news\n📍 திருவல்லிக்கேணி, சென்னை மாவட்டம் | 15 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Triplicane #ChennaiNews #சென்னை",
+   "prompts": "Devotees in traditional attire stand in a quiet, lamp-lit mandapam of the Triplicane Parthasarathy temple in Chennai during the Pagal Pathu festival of Vaikunta Ekadasi, facing the sanctum where the deity is being viewed for darshan. Seen from behind and at a distance, men in white veshti and shirts and women in sarees and flower-adorned hair stand in a neat row, their hands folded in prayer. The sanctum is framed by carved stone pillars and a brass lamp rack with glowing oil lamps, and the tall gopuram of the temple is faintly visible beyond the open hall. The festive atmosphere is warm, with soft golden light from lamps and early evening daylight filtering through the entrance. Shot at eye level with a 35 mm lens, wide enough to show the temple architecture and the crowd together, with no readable signboards or text visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of brass oil lamps (vilakku) lit in front of the sanctum at the Triplicane Parthasarathy temple in Chennai during the Vaikunta Ekadasi Pagal Pathu festival. The flames glow warmly on polished brass, with fresh jasmine and marigold garlands draped over the lamp stand and a few scattered flower petals on the stone floor. In the soft background, the carved stone pillars and the blurred silhouettes of devotees seen from behind suggest the sacred atmosphere of the sanctum. Golden evening light from the lamps creates a calm, reverent mood, with shallow depth of field keeping the lamps sharp while the crowd fades into soft focus. Shot at close range with a 50 mm lens and shallow depth of field, eye level, with no readable text or faces visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/venkatakrishnan-performs-moustacheless-grace-in-thiruvallikeni/4404063",
+   "published": "2026-12-15T15:32:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4402222 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 440222220261213075518 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261215/7dbf6aeb57693906.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261215/290bfa264d5036b8.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "நுங்கம்பாக்கம் கோயிலுக்கு சொந்தமான ரூ.8 கோடி கட்டிடங்கள் மீட்பு",
+   "english_headline": "Nungambakkam temple recovers commercial buildings worth Rs 8 crore after tenants failed to pay rent",
+   "category": "Government & Services",
+   "location": "Nungambakkam, Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கோயில் சொத்து மீட்பு",
+    "loc": "நுங்கம்பாக்கம், சென்னை",
+    "hl1": "நுங்கம்பாக்கம் கோயில் கட்டிடங்கள் மீட்பு",
+    "hl2": "மதிப்பு <b>ரூ.8 கோடி</b>",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "நுங்கம்பாக்கம் வடக்கு மாட வீதியில் உள்ள கோயில் சொத்து",
+       "<b>2,543 சதுர அடி</b> வணிகக் கட்டிடங்கள் ஆக்கிரமிப்பில் இருந்தன",
+       "4 கடைகளுக்கு இன்று காலை சீல் வைக்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "ஏன் ஆக்கிரமிப்பு?",
+      "lines": [
+       "வாடகைதாரர்கள் பல ஆண்டுகளாக வாடகை செலுத்தவில்லை",
+       "நிலுவை <b>ரூ.58 லட்சத்துக்கு</b> மேல்",
+       "அறநிலையத்துறை ஆய்வில் இது தெரியவந்தது"
+      ]
+     },
+     {
+      "title": "யார் நடவடிக்கை?",
+      "lines": [
+       "சென்னை உயர் நீதிமன்ற உத்தரவின்படி நடவடிக்கை",
+       "அறநிலையத்துறை அதிகாரிகள், போலீஸார் இணைந்து செயல்பட்டனர்",
+       "மீட்கப்பட்ட சொத்தின் மதிப்பு <b>ரூ.8 கோடி</b>"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "நுங்கம்பாக்கம் கோயிலுக்குச் சொந்தமான ரூ.8 கோடி மதிப்புள்ள வணிகக் கட்டிடங்கள் ஆக்கிரமிப்பிலிருந்து மீட்கப்பட்டுள்ளன. நுங்கம்பாக்கம் வடக்கு மாட வீதியில் அகத்தீஸ்வரர் பிரசன்ன வெங்கடேசப் பெருமாள் கோயில் அமைந்துள்ளது. இந்தக் கோயிலுக்குச் சொந்தமாக மொத்தம் 2,543 சதுர அடி பரப்பளவில் வணிகக் கட்டிடங்கள் உள்ளன. இந்தக் கட்டிடங்கள் 4 தனிநபர்களுக்கு மாத வாடகைக்கு விடப்பட்டிருந்தன. வாடகைதாரர்கள் பல ஆண்டுகளாக வாடகை செலுத்தவில்லை. நிலுவை ரூ.58 லட்சத்துக்கும் மேல் சேர்ந்தது. இந்து சமய அறநிலையத்துறை அதிகாரிகளின் ஆய்வில் இது தெரியவந்தது. இதையடுத்து நிலுவையை வசூலிக்கவும், கோயில் சொத்தை மீட்கவும் நடவடிக்கை எடுக்கப்பட்டது. சென்னை உயர் நீதிமன்ற உத்தரவின்படி, அறநிலையத்துறை அதிகாரிகள் மற்றும் போலீஸார் இணைந்து இன்று காலை சம்பந்தப்பட்ட 4 கடைகளுக்கு சீல் வைத்தனர். இதன் மூலம் கோயில் நிர்வாகத்தின் சுவாதீனத்துக்கு சொத்து கொண்டு வரப்பட்டது. மீட்கப்பட்ட சொத்துகளின் மொத்த மதிப்பு ரூ.8 கோடி என அறநிலையத்துறை தெரிவித்துள்ளது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏛️ நுங்கம்பாக்கம் கோயிலுக்கு சொந்தமான ரூ.8 கோடி கட்டிடங்கள் மீட்பு\n\n📰 முழு விவரம்:\nநுங்கம்பாக்கம் வடக்கு மாட வீதியில் உள்ள அகத்தீஸ்வரர் பிரசன்ன வெங்கடேசப் பெருமாள் கோயிலுக்குச் சொந்தமான 2,543 சதுர அடி வணிகக் கட்டிடங்கள் ஆக்கிரமிப்பிலிருந்து மீட்கப்பட்டுள்ளன. இந்தக் கட்டிடங்கள் 4 தனிநபர்களுக்கு மாத வாடகைக்கு விடப்பட்டிருந்தன. பல ஆண்டுகளாக வாடகை செலுத்தாததால் ரூ.58 லட்சத்துக்கும் மேல் நிலுவை இருந்தது. சென்னை உயர் நீதிமன்ற உத்தரவின்படி, அறநிலையத்துறை அதிகாரிகள் மற்றும் போலீஸார் இன்று காலை 4 கடைகளுக்கு சீல் வைத்தனர். மீட்கப்பட்ட சொத்தின் மதிப்பு ரூ.8 கோடி என அறநிலையத்துறை தெரிவித்துள்ளது.\n📍 இடம்: நுங்கம்பாக்கம் வடக்கு மாட வீதி, சென்னை\n🗓️ நாள்: டிசம்பர் 15, 2026\n👮 நடவடிக்கை: சென்னை உயர் நீதிமன்ற உத்தரவின்படி சீல் வைப்பு\n\nNungambakkam temple property recovered Chennai | Chennai news\n📍 நுங்கம்பாக்கம், சென்னை மாவட்டம் | 15 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Nungambakkam #ChennaiNews #சென்னை",
+   "prompts": "A Hindu Religious and Charitable Endowments Department official in a white shirt and trousers stands with police in khaki at the shutter of a small commercial shop on North Mada Street in Nungambakkam, Chennai, as the shutter is being sealed and a government officer pastes an official seal on it. Behind them, a row of other closed shopfronts of the temple-owned commercial buildings lines the narrow street, with a few two-wheelers parked at the kerb and an autorickshaw passing in the distance. A temple trustee in a veshti and shirt stands to the side, seen from behind, and a small group of onlookers stands far back on the pavement. It is bright daylight in the morning, with soft sunlight on the street. The camera is at eye level, 35 mm, wide enough to show the whole row of shops and the street. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an official seal and a red-and-white sealing strip pasted across the closed metal shutter of a small shop, with the padlock and government wax seal clearly visible. Behind it, the blurred figure of a police constable in khaki stands from behind, and the edge of the adjacent shopfront is visible. The light is clear morning daylight, the shutter shows some wear and dust, and the scene is shot at slightly high angle, 35 mm, focused on the seal and the lock. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.hindutamil.in/news/tamilnadu/rent-arrears-commercial-buildings-worth-rs-8-crore-belonging-to-nungambakkam-temple-recovered",
+   "published": "2026-12-15T10:01:12Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 663, ('இந்தக் கட்டிடங்கள் ஷேக் மொய்தீன், அசோக், முகமது தஸ்தகீர், பி'); 550, ('இந்தக் கட்டிடங்கள் ஷேக் மொய்தீன், அசோக், முகமது தஸ்தகீர், பி'); 1,180 ('இந்தக் கட்டிடங்கள் ஷேக் மொய்தீன், அசோக், முகமது தஸ்தகீர், பி'); 150 ('இந்தக் கட்டிடங்கள் ஷேக் மொய்தீன், அசோக், முகமது தஸ்தகீர், பி')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261215/fc30797dae29e475.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261215/659fc662b4f5c2a8.jpg"
+   ]
   }
  ]
 }
