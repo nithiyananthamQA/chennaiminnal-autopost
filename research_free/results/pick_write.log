@@ -1,22 +1,32 @@
-writing [N]: குடியரசுத் தலைவா் நாளை சென்னை வருகை: கிண்டி, அடையாறு சிவப்பு
-writing [N]: வண்டலூரில் பிடிபட்ட ஆட்கொல்லி புலியை 24 மணி நேரமும் கண்காணிக
+writing [N]: உடல் பிட்னஸுக்கு ஜிம்முக்கு போனா இளம் பெண்ணை கர்ப்பிணியாக்கி
+writing [N]: மானியம் இல்லாமல் 10 கிலோ கியாஸ் சிலிண்டர் பெற விண்ணப்பிக்கலா
+writing [N]: தியாகராயர் நகரில் தீவிர கொசு ஒழிப்பு பணி: மருந்து தெளித்து த
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: பிரதம மந்திரி நகர்ப்புற வீட்டுவசதி திட்டத்தின்கீழ் காலிப்பணி
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -32,105 +42,137 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2opZUpFUYF7WKtTjNEM"}
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (5s)
-attempt 1 groq/qwen/qwen3.8-27b: 3 problems
-  reel_script has English words (gov, in, tn, tnuhdb) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  known issue english_in_voice: voice script has English words the voice skips (gov, in, tn, tnuhdb) - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2opyZv7dzrndVU8gXwV"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-factcheck unavailable: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2or3JAkPVd4bHWzFF3M"}
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  fact-check: could not be run
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5895, Requested 2354. Please try again in 1.8675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-real photo step skipped for '39 Expert Posts for PMAY Scheme in Chenn': real photos switched off
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2osCJw6uS6aTiAkzXAV"}
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('புதிய இணைப்பு பெறும்போது சிலிண்டருக்கான விலையுடன் கூடுதலாக ர')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'சைதாப்பேட்டை', e.g. 'சைதாப்பேட்டை: ...' or 'சைதாப்பேட்டை-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('புதிய இணைப்பு பெறும்போது சிலிண்டருக்கான விலையுடன் கூடுதலாக ர')
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption states the event was held on 'டிசம்பர் 15' (December 15), but the article only says the event was held on Tuesday morning ('இன்று (செவ்வாய்க்கிழமை)') and gives December 9-15 as the date range of the week-long drive, not the date of this event.
+  The caption says the minister's 'சொந்தத் தொகுதியில்' (own constituency) fumigation machine was operated; this matches the article, but the reel_script says the minister operated the 'புகை மருந்து இயந்திரம்' in his own constituency, which is consistent; no issue here. (Listed for completeness, not a violation.)
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The caption states the event was held on 'டிசம்பர் 15' (December 15), but the article only says the event was held on Tuesday morning ('இன்று (செவ்வாய்க்கிழமை)') and gives December 9-15 as the date range of the week-long drive, not the date of this event.
+  fact-check: The caption says the minister's 'சொந்தத் தொகுதியில்' (own constituency) fumigation machine was operated; this matches the article, but the reel_script says the minister operated the 'புகை மருந்து இயந்திரம்' in his own constituency, which is consistent; no issue here. (Listed for completeness, not a violation.)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 170 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('புதிய இணைப்பு பெறும்போது சிலிண்டருக்கான விலையுடன் கூடுதலாக ர')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image brief failed, using the writer's image prompt: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for '39 Expert Posts for PMAY Scheme in Chenn': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-0904","first":"RN-677"}
-posting job started at once
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo step skipped for 'Non-subsidised 10 kg gas cylinder connec': real photos switched off
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the mosquito control drive 'இன்று தொடங்கியது' (started today) and the caption says the Dec 9–15 camps are 'நடைபெறுகின்றன' (being held); the article only says the one-week drive is 'நடத்தப்பட்டு வருகின்றன' (ongoing), which is consistent, but the reel_script's phrasing that the drive itself 'started today' conflates the one-week campaign's start with today's Thyagaraya Nagar event, mixing two facts into one sentence
+  The reel_script says the minister 'புகை மருந்து இயந்திரத்தை இயக்கி பணிகளைத் தொடங்கி வைத்தார்' and separately that he started it by spraying mosquito medicine; the article says he sprayed with a spray sprayer and also operated a fogging machine, so the reel_script's claim that the fogging machine alone started the work contradicts the article's sequence, which begins with the spray
+  The reel_script omits the article's note that the minister spoke at the event as chief guest in his own constituency (சொந்தத் தொகுதி), though the reel_script does mention 'தனது சொந்தத் தொகுதியில'; this is present, so the real omission is the Tamil Nadu-wide scope being presented as a single-day program in the slides ('தமிழ்நாடு முழுவதும் நடைபெறும் பணியின் ஒரு பகுதி' is fine), and the slide 'லாம்' claim is not an issue
+  The caption and reel_script describe the event as a 'விழிப்புணர்வு நிகழ்ச்சி' and the caption adds 'காய்ச்சல் தடுப்பு சிறப்பு முகாம்கள்', which is in the article, but the slides_spec line 'நடமாடும் மருத்துவ வாகன சேவையைக் கொடியசைத்து தொடங்கினார்' is accurate; no major factual error found beyond the mixed sentence in the reel_script
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the mosquito control drive 'இன்று தொடங்கியது' (started today) and the caption says the Dec 9–15 camps are 'நடைபெறுகின்றன' (being held); the article only says the one-week drive is 'நடத்தப்பட்டு வருகின்றன' (ongoing), which is consistent, but the reel_script's phrasing that the drive itself 'started today' conflates the one-week campaign's start with today's Thyagaraya Nagar event, mixing two facts into one sentence
+  fact-check: The reel_script says the minister 'புகை மருந்து இயந்திரத்தை இயக்கி பணிகளைத் தொடங்கி வைத்தார்' and separately that he started it by spraying mosquito medicine; the article says he sprayed with a spray sprayer and also operated a fogging machine, so the reel_script's claim that the fogging machine alone started the work contradicts the article's sequence, which begins with the spray
+  fact-check: The reel_script omits the article's note that the minister spoke at the event as chief guest in his own constituency (சொந்தத் தொகுதி), though the reel_script does mention 'தனது சொந்தத் தொகுதியில'; this is present, so the real omission is the Tamil Nadu-wide scope being presented as a single-day program in the slides ('தமிழ்நாடு முழுவதும் நடைபெறும் பணியின் ஒரு பகுதி' is fine), and the slide 'லாம்' claim is not an issue
+  fact-check: The caption and reel_script describe the event as a 'விழிப்புணர்வு நிகழ்ச்சி' and the caption adds 'காய்ச்சல் தடுப்பு சிறப்பு முகாம்கள்', which is in the article, but the slides_spec line 'நடமாடும் மருத்துவ வாகன சேவையைக் கொடியசைத்து தொடங்கினார்' is accurate; no major factual error found beyond the mixed sentence in the reel_script
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சைதாப்பேட்டை', e.g. 'சைதாப்பேட்டை: ...' or 'சைதாப்பேட்டை-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image brief failed, using the writer's image prompt: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_01
-real photo step skipped for 'President Droupadi Murmu visits Chennai:': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for 'President Droupadi Murmu visits Chennai:': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-0904","first":"RN-678"}
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+image NOT made for 'Non-subsidised 10 kg gas cylinder connec': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption copies the article word for word (17 words in a row, 30% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-1305","first":"RN-679"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-1305","first":"RN-680"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-1305","first":"RN-681"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/14/president-to-visit-chennai-tomorrow-guindy-and-adyar-declared-red-zones
-manual link added: https://www.dinakaran.com/news/appointment-pradhanmantri-housing-scheme
-manual link added: https://www.dailythanthi.com/news/tamilnadu/24-hour-staff-monitoring-the-man-killing-tiger-caught-in-vandalur
+manual link added: https://www.polimernews.com/bigstoriesnews/police-search-for-gym-trainer-accused-of-impregnating-young-woman-who-joined-gym-for-fitness-12910173
+manual link added: https://www.dailythanthi.com/news/tamilnadu/you-can-apply-to-obtain-a-10-kg-gas-cylinder-without-a-subsidy
+manual link added: https://www.dailythanthi.com/news/tamilnadu/mosquito-eradication-drive-in-thyagarayar-nagar-minister-bussy-anand-kicks-off-the-initiative-by-spraying-insecticide
 candidate filter: collected=3
 to write: 3 Chennai district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Chennai; time left 79 min
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/24-hour-staff-mo
-try (N) manual=True: https://www.dinakaran.com/news/appointment-pradhanmantri-hou
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
-NOT filed (N) வண்டலூரில் பிடிபட்ட ஆட்கொல்லி புலியை 24 மணி நேரமும: all free models failed: no usable answer from the models
-auto image failed for '39 Expert Posts for PMAY Scheme in Chenn': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/mosquito-eradica
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/you-can-apply-to
+try (N) manual=True: https://www.polimernews.com/bigstoriesnews/police-search-for
+auto image failed for 'Non-subsidised 10 kg gas cylinder connec': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> posting job retries
+auto images: 0 of 1 stories ({})
 posting job started at once
-auto image failed for 'President Droupadi Murmu visits Chennai:': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
-filed: 2 Chennai district stories (target 3), reels only
+auto images: 0 of 1 stories ({})
+auto images: 0 of 1 stories ({})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 2
+stories: 3

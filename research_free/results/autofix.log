@@ -1,9 +1,9 @@
-09:04:45 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-09:04:46 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-09:04:49 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-09:04:50 1 held news to fix: ['RN-676']
+13:05:57 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+13:05:57 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+13:06:01 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+13:06:03 1 held news to fix: ['RN-678']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,9 +19,109 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Name mismatch: draft uses 'திரெளபதி முரமு' instead of the article's 'திரெளபதி முா்மு'
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  fact-check: Name mismatch: draft uses 'திரெளபதி முரமு' instead of the article's 'திரெளபதி முா்மு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2owDJpnpxAjV1BKLTmS"}
-09:04:53 RN-676 NOT fixed (try 2 of 2 ): all free models failed: no usable answer from the models
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 43 problems
+  slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  stray Tamil sign '்' after 'ா' in « தலைவா் நா»
+  stray Tamil sign '்' after 'ா' in « தலைவா் தி»
+  stray Tamil sign 'ா' after 'ு' in «பதி முா்மு»
+  stray Tamil sign '்' after 'ா' in «தி முா்மு »
+  stray Tamil sign 'ா' after 'ா' in «ருகிறாா். »
+  stray Tamil sign '்' after 'ா' in «ுகிறாா். ட»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 16»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 16»
+  stray Tamil sign '்' after 'ா' in «தி அவா் செ»
+  stray Tamil sign 'ா' after 'ா' in «ருகிறாா். »
+  stray Tamil sign '்' after 'ா' in «ுகிறாா். ட»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 17»
+  stray Tamil sign 'ா' after 'ா' in « தனியாா் க»
+  stray Tamil sign '்' after 'ா' in «தனியாா் கல»
+  stray Tamil sign '்' after 'ா' in «ல் அவா் பங»
+  stray Tamil sign 'ா' after 'ா' in «சுகிறாா். »
+  stray Tamil sign '்' after 'ா' in «ுகிறாா். ட»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 18»
+  stray Tamil sign 'ா' after 'ா' in «ற்கிறாா். »
+  stray Tamil sign '்' after 'ா' in «்கிறாா். அ»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 16»
+  stray Tamil sign 'ா' after 'ா' in «போலீஸாா் எ»
+  stray Tamil sign '்' after 'ா' in «ோலீஸாா் எச»
+  stray Tamil sign '்' after 'ா' in «ுள்ளனா். ம»
+  stray Tamil sign '்' after 'ா' in « தலைவா் நா»
+  stray Tamil sign '்' after 'ா' in « தலைவா் தி»
+  stray Tamil sign 'ா' after 'ு' in «பதி முா்மு»
+  stray Tamil sign '்' after 'ா' in «தி முா்மு »
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 16»
+  stray Tamil sign 'ா' after 'ா' in «ருகிறாா். »
+  stray Tamil sign '்' after 'ா' in «ுகிறாா். ப»
+  stray Tamil sign 'ா' after 'ா' in «ருகிறாா்.
+»
+  stray Tamil sign '்' after 'ா' in «ுகிறாா்.
+🎤»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 17»
+  stray Tamil sign 'ா' after 'ா' in « தனியாா் க»
+  stray Tamil sign '்' after 'ா' in «தனியாா் கல»
+  stray Tamil sign 'ா' after 'ா' in «ற்கிறாா்.
+»
+  stray Tamil sign '்' after 'ா' in «்கிறாா்.
+🎤»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 18»
+  stray Tamil sign 'ா' after 'ா' in «ற்கிறாா்.
+»
+  stray Tamil sign '்' after 'ா' in «்கிறாா்.
+📍»
+  stray Tamil sign '்' after 'ா' in «ிசம்பா் 16»
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft's tamil_headline and caption say the President visits Chennai 'நாளை' (tomorrow), but the article gives the date as டிசம்பர் 16 and the posting date is not stated as the day before; this relative-time claim is not supported by the article.
+  The caption's 'President visits Chennai tomorrow' English line is an invented relative-time claim not in the article.
+  The reel_script states the red zone covers 'அவரது வாகனம் பயணிக்கும் பகுதிகள்' (his vehicle route areas) as declared by police; the article says so, so this is fine, but the reel_script omits that the red zone restrictions apply to Adyar, Guindy and Meenambakkam specifically in the headline context, which is minor and not a problem.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft's tamil_headline and caption say the President visits Chennai 'நாளை' (tomorrow), but the article gives the date as டிசம்பர் 16 and the posting date is not stated as the day before; this relative-time claim is not supported by the article.
+  fact-check: The caption's 'President visits Chennai tomorrow' English line is an invented relative-time claim not in the article.
+  fact-check: The reel_script states the red zone covers 'அவரது வாகனம் பயணிக்கும் பகுதிகள்' (his vehicle route areas) as declared by police; the article says so, so this is fine, but the reel_script omits that the red zone restrictions apply to Adyar, Guindy and Meenambakkam specifically in the headline context, which is minor and not a problem.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script and caption say the President is arriving on டிசம்பர் 16 (Dec 16) and visiting through 18 in a way that suggests the whole trip is in Chennai; the article says she is in Chennai on 16 and 17, while 18 is at Auroville in Villupuram district, so the draft's 'டிச. 16 முதல் 18 வரை சென்னையில் பல நிகழ்ச்சிகள்' (slide 1) wrongly places the 18th event in Chennai.
+  The slides_spec 'hl2' and slide 3 state the drone/hot-air balloon ban runs from டிச. 16 to 18, which the article supports, but slide 2 and the caption add 'மீனம்பாக்கம்' to the red zone list, while the article lists Adyar, Guindy and Meenambakkam as red zones only in the general sense; this is acceptable, but the reel_script omits that the red zone also covers the President's vehicle route in a clear way, and the caption sentence 'அவரது வாகனம் பயணிக்கும் பகுதிகளும் சிவப்பு மண்டலம்' is fine.
+  The caption says the President 'பங்கேற்கிறார்' at the Brahma Kumaris event on 17 and other events, but the article says she will attend and speak ('பங்கேற்று பேசுகிறார்'); the reel_script's 'பங்கேற்று பேசுகிறார்' is consistent, so no problem there, but the reel_script says 'பல நிகழ்ச்சிகளில்' while the article says 'பல்வேறு நிகழ்ச்சிகளில்' which is equivalent.
+  The reel_script omits the detail that the President is travelling from Madurai by a special aircraft explicitly on 16; it does include it, so no issue. However the reel_script and caption say the red zone applies to 'மீனம்பாக்கம்' and the wording 'அடையாறு, கிண்டி, மீனம்பாக்கம் பகுதிகளும்' is accurate.
+  The caption says 'Chennai news' hashtags and the Tamil phrase 'இதை மீறி பறக்கவிட்டால்' is rendered as 'மீறினால்' which is fine.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script and caption say the President is arriving on டிசம்பர் 16 (Dec 16) and visiting through 18 in a way that suggests the whole trip is in Chennai; the article says she is in Chennai on 16 and 17, while 18 is at Auroville in Villupuram district, so the draft's 'டிச. 16 முதல் 18 வரை சென்னையில் பல நிகழ்ச்சிகள்' (slide 1) wrongly places the 18th event in Chennai.
+  fact-check: The slides_spec 'hl2' and slide 3 state the drone/hot-air balloon ban runs from டிச. 16 to 18, which the article supports, but slide 2 and the caption add 'மீனம்பாக்கம்' to the red zone list, while the article lists Adyar, Guindy and Meenambakkam as red zones only in the general sense; this is acceptable, but the reel_script omits that the red zone also covers the President's vehicle route in a clear way, and the caption sentence 'அவரது வாகனம் பயணிக்கும் பகுதிகளும் சிவப்பு மண்டலம்' is fine.
+  fact-check: The caption says the President 'பங்கேற்கிறார்' at the Brahma Kumaris event on 17 and other events, but the article says she will attend and speak ('பங்கேற்று பேசுகிறார்'); the reel_script's 'பங்கேற்று பேசுகிறார்' is consistent, so no problem there, but the reel_script says 'பல நிகழ்ச்சிகளில்' while the article says 'பல்வேறு நிகழ்ச்சிகளில்' which is equivalent.
+  fact-check: The reel_script omits the detail that the President is travelling from Madurai by a special aircraft explicitly on 16; it does include it, so no issue. However the reel_script and caption say the red zone applies to 'மீனம்பாக்கம்' and the wording 'அடையாறு, கிண்டி, மீனம்பாக்கம் பகுதிகளும்' is accurate.
+  fact-check: The caption says 'Chennai news' hashtags and the Tamil phrase 'இதை மீறி பறக்கவிட்டால்' is rendered as 'மீறினால்' which is fine.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1524. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+13:07:10 RN-678 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: Name mismatch: draft uses 'திரெளபதி முரமு' instead of the article's 'திரெளபதி முா்மு'
