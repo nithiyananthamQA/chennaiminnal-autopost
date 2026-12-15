@@ -1,9 +1,12 @@
-writing [N]: சென்னையில் 10 மின்சாரத் திருட்டு சம்பவங்கள் கண்டுபிடிப்பு: ர
-writing [N]: சென்னையில் நாளை மின்தடை ஏற்படும் இடங்கள்
+writing [N]: கஞ்சா விற்பனையில் ஈடுபட்ட சென்னை ஆசாமி கைது
+writing [N]: 3,732 கிலோ பிளாஸ்டிக் பறிமுதல் கடைகளுக்கு ரூ.10.56 லட்சம் அப
+writing [N]: 32 மோட்டார்கள் ஒரே நாளில் பறிமுதல்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -14,31 +17,11 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-writing [N]: இளைஞரை காலில் விழ வைத்த தவெக முன்னாள் நிர்வாகி புருஷோத்தமன் 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -55,152 +38,122 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  reel_script has 77 words; need 91-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-switching away from gemini/gemini-3-flash-preview for 10 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  The article does not say the plastic was seized in 'சென்னை கடைகள்' as a city-wide total; the 3,732 kg / 8,967 shops figures are said to be reported by the 'மாநகராட்சி' for this year, but the headline and reel attribute them to Chennai shops in a way that conflates the year-to-date figures with the one-and-a-half-month drive.
+  The reel_script says the 1,362 shops were 'பாதிக்கப்பட்டன' (affected), which is not what the article says; the article says 1,362 commercial establishments/shops used banned plastic and were fined.
+  The reel_script and caption say the 1,362 establishments and 568 kg/10.56 lakh fine were from 'சமீபத்தில் நடந்த ஒன்றரை மாத சோதனை' conducted by the same authority, but the article says the 1,362 establishments paid 10.56 lakh in fines over one-and-a-half months, while 568 kg was seized among the shops that violated the rules; the reel's sentence structure mixes these two facts into one sentence.
+  The reel_script and caption say 'தமிழ்நாடு அரசு' imposed the 28-item ban; the article only says the ban was imposed in Tamil Nadu (தமிழகத்தில் ... தடை விதிக்கப்பட்டுள்ளது) and does not name the state government as the issuing body.
+  The caption states 'வாழை இலை, காகிதம் போன்ற மாற்று பொருட்களை பயன்படுத்தவும்' as a public instruction and the slides/reel say vendors 'must' use these; the article only says the alternatives are recommended (அறிவுறுத்தப்பட்டுள்ளது), so 'வேண்டும்' overstates the advisory.
+  The caption describes the enforcement as 'சென்னை மாநகரில் தடை செய்யப்பட்ட பிளாஸ்டிக் பொருட்கள் பயன்படுத்திய கடைகளில் சோதனை' and the reel says 'சென்னை கடைகளில்' throughout, but the article never names Chennai as the location of these inspections; it only says the report came from the மாநகராட்சி.
+  The reel_script's sentence 'இந்தாண்டு இதுவரை 8,967 வணிக நிறுவனங்களில் சோதனை நடத்தப்பட்டது' and the slide 'இந்தாண்டு 8,967 கடைகளில் சோதனை' are fine, but the caption says 'இதில் மொத்தம் 3,732 கிலோ பிளாஸ்டிக் பொருட்கள் பறிமுதல் செய்யப்பட்டன' linking the year-to-date seizure to the same 8,967 inspections without a clear basis in the article's wording.
+attempt 1 groq/qwen/qwen3.8-27b: 7 problems
+  fact-check: The article does not say the plastic was seized in 'சென்னை கடைகள்' as a city-wide total; the 3,732 kg / 8,967 shops figures are said to be reported by the 'மாநகராட்சி' for this year, but the headline and reel attribute them to Chennai shops in a way that conflates the year-to-date figures with the one-and-a-half-month drive.
+  fact-check: The reel_script says the 1,362 shops were 'பாதிக்கப்பட்டன' (affected), which is not what the article says; the article says 1,362 commercial establishments/shops used banned plastic and were fined.
+  fact-check: The reel_script and caption say the 1,362 establishments and 568 kg/10.56 lakh fine were from 'சமீபத்தில் நடந்த ஒன்றரை மாத சோதனை' conducted by the same authority, but the article says the 1,362 establishments paid 10.56 lakh in fines over one-and-a-half months, while 568 kg was seized among the shops that violated the rules; the reel's sentence structure mixes these two facts into one sentence.
+  fact-check: The reel_script and caption say 'தமிழ்நாடு அரசு' imposed the 28-item ban; the article only says the ban was imposed in Tamil Nadu (தமிழகத்தில் ... தடை விதிக்கப்பட்டுள்ளது) and does not name the state government as the issuing body.
+  fact-check: The caption states 'வாழை இலை, காகிதம் போன்ற மாற்று பொருட்களை பயன்படுத்தவும்' as a public instruction and the slides/reel say vendors 'must' use these; the article only says the alternatives are recommended (அறிவுறுத்தப்பட்டுள்ளது), so 'வேண்டும்' overstates the advisory.
+  fact-check: The caption describes the enforcement as 'சென்னை மாநகரில் தடை செய்யப்பட்ட பிளாஸ்டிக் பொருட்கள் பயன்படுத்திய கடைகளில் சோதனை' and the reel says 'சென்னை கடைகளில்' throughout, but the article never names Chennai as the location of these inspections; it only says the report came from the மாநகராட்சி.
+  fact-check: The reel_script's sentence 'இந்தாண்டு இதுவரை 8,967 வணிக நிறுவனங்களில் சோதனை நடத்தப்பட்டது' and the slide 'இந்தாண்டு 8,967 கடைகளில் சோதனை' are fine, but the caption says 'இதில் மொத்தம் 3,732 கிலோ பிளாஸ்டிக் பொருட்கள் பறிமுதல் செய்யப்பட்டன' linking the year-to-date seizure to the same 8,967 inspections without a clear basis in the article's wording.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அவ்வாறு நிதி கொடுக்க மறுத்தவர்களை புருஷோத்தமன் மிரட்டியதாக க')
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say the ₹64.43 lakh total fine was levied on the 10 cases, but the article says ₹64,43,590 is compensation (இழப்பீடு) owed for the thefts; the draft calls it a 'fine' (அபராதம்), which the article does not say.
-  The draft says the two high-value thefts are among the 10, but the article says two high-value thefts are included in the 10 total; this matches, so no problem here. However, the reel_script says 'இரண்டு உயர் மதிப்பிலான மின்சாரத் திருட்டுகளும் அடங்கும்' which is accurate and not a problem.
-  The reel_script and slides say the 8 thefts were found 'in the joint inspection' at IT Corridor division, and the 8 thefts received ₹8,06,070; the article supports this, but the reel_script omits that the other 2 cases were found in the other inspection, so the source of the remaining 2 cases is not described (minor omission of an important fact about where the remaining cases were found).
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say the ₹64.43 lakh total fine was levied on the 10 cases, but the article says ₹64,43,590 is compensation (இழப்பீடு) owed for the thefts; the draft calls it a 'fine' (அபராதம்), which the article does not say.
-  fact-check: The draft says the two high-value thefts are among the 10, but the article says two high-value thefts are included in the 10 total; this matches, so no problem here. However, the reel_script says 'இரண்டு உயர் மதிப்பிலான மின்சாரத் திருட்டுகளும் அடங்கும்' which is accurate and not a problem.
-  fact-check: The reel_script and slides say the 8 thefts were found 'in the joint inspection' at IT Corridor division, and the 8 thefts received ₹8,06,070; the article supports this, but the reel_script omits that the other 2 cases were found in the other inspection, so the source of the remaining 2 cases is not described (minor omission of an important fact about where the remaining cases were found).
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 98 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அவ்வாறு நிதி கொடுக்க மறுத்தவர்களை புருஷோத்தமன் மிரட்டியதாக க')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script copies the article word for word (19 words in a row, 26% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (16 words in a row, 42% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
   slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says 'புழல் பகுதியில் நாளை மதியம் வரை மின்தடை' (power cut until afternoon in Puzhal area) and 'புழல் பகுதி' is a narrowed framing; the article says the outage covers Puzhal and surrounding areas under the Puzhal substation, which is roughly consistent, but the reel_script also says the outage happens in the areas 'புழல், காவாங்கரை, ... ஆகிய பகுதிகளில் மின் விநியோகம் இருக்காது' and then 'மின்தடை இருக்கும்' for the second list, whereas the article says all listed areas will lose supply, so the reel_script splits them without basis
-  reel_script claims the outage in the first set of areas means 'மின் விநியோகம் இருக்காது' while the article only states that supply will be stopped in all listed places; the split into two groups is an unsupported distinction
-  slides_spec 'என்ன செய்வது?' slide lists 'சாமியார்மடம், நியூ ஸ்டார் சிட்டி, வள்ளுவர் தெரு' as the first line, which is a list of areas, not an action, so the slide's content does not match its title and mixes a location list into the 'what to do' section
-  reel_script omits that the power cut is caused by essential maintenance work on substations and lines, and that the Tamil Nadu Electricity Distribution Corporation announced it in a press release; the announcing body is mentioned, but the 'maintenance on substations and power lines to ensure uninterrupted supply' purpose is dropped
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script says 'புழல் பகுதியில் நாளை மதியம் வரை மின்தடை' (power cut until afternoon in Puzhal area) and 'புழல் பகுதி' is a narrowed framing; the article says the outage covers Puzhal and surrounding areas under the Puzhal substation, which is roughly consistent, but the reel_script also says the outage happens in the areas 'புழல், காவாங்கரை, ... ஆகிய பகுதிகளில் மின் விநியோகம் இருக்காது' and then 'மின்தடை இருக்கும்' for the second list, whereas the article says all listed areas will lose supply, so the reel_script splits them without basis
-  fact-check: reel_script claims the outage in the first set of areas means 'மின் விநியோகம் இருக்காது' while the article only states that supply will be stopped in all listed places; the split into two groups is an unsupported distinction
-  fact-check: slides_spec 'என்ன செய்வது?' slide lists 'சாமியார்மடம், நியூ ஸ்டார் சிட்டி, வள்ளுவர் தெரு' as the first line, which is a list of areas, not an action, so the slide's content does not match its title and mixes a location list into the 'what to do' section
-  fact-check: reel_script omits that the power cut is caused by essential maintenance work on substations and lines, and that the Tamil Nadu Electricity Distribution Corporation announced it in a press release; the announcing body is mentioned, but the 'maintenance on substations and power lines to ensure uninterrupted supply' purpose is dropped
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says the 8 thefts found in the IT Corridor joint inspection were the 8 thefts for which Rs 8,06,070 was levied; the article says the Rs 8,06,070 is the compensation for those 8 thefts, which matches. However, the slide 'எங்கே' line states 'இந்த 8 திருட்டுக்கு ரூ.8,06,070 இழப்பீடு' correctly, so no error here.
-  The reel_script states the Rs 4,46,000 settlement was paid by consumers to avoid criminal action, but the article says the settlement was paid to avoid criminal proceedings; this matches. No mismatch found in that sentence.
-  The reel_script and slides say the 2 high-value thefts are included among the 10, which matches the article.
-  The reel_script omits the enforcement wings that jointly conducted the inspections (Chennai Central, North, West, South, Chengalpattu, Kanchipuram), which is not a critical fact.
-  The caption says 'அதிரடி சோதனைகளில் 10 மின்சாரத் திருட்டு சம்பவங்கள் கண்டறியப்பட்டன' and the reel_script says 'இரண்டு உயர் மதிப்பிலான மின்சாரத் திருட்டுகளும் அடங்கும்' - consistent with the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says the 8 thefts found in the IT Corridor joint inspection were the 8 thefts for which Rs 8,06,070 was levied; the article says the Rs 8,06,070 is the compensation for those 8 thefts, which matches. However, the slide 'எங்கே' line states 'இந்த 8 திருட்டுக்கு ரூ.8,06,070 இழப்பீடு' correctly, so no error here.
-  fact-check: The reel_script states the Rs 4,46,000 settlement was paid by consumers to avoid criminal action, but the article says the settlement was paid to avoid criminal proceedings; this matches. No mismatch found in that sentence.
-  fact-check: The reel_script and slides say the 2 high-value thefts are included among the 10, which matches the article.
-  fact-check: The reel_script omits the enforcement wings that jointly conducted the inspections (Chennai Central, North, West, South, Chengalpattu, Kanchipuram), which is not a critical fact.
-  fact-check: The caption says 'அதிரடி சோதனைகளில் 10 மின்சாரத் திருட்டு சம்பவங்கள் கண்டறியப்பட்டன' and the reel_script says 'இரண்டு உயர் மதிப்பிலான மின்சாரத் திருட்டுகளும் அடங்கும்' - consistent with the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Power cut tomorrow from 10 AM to 3 PM in': real photos switched off
+real photo step skipped for 'Chennai man arrested for selling ganja i': real photos switched off
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை மாநகராட்சி' and the news itself, e.g. 'சென்னை மாநகராட்சி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok gemini/gemini-3.6-flash (50s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 62 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4403623 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image NOT made for 'Chennai man arrested for selling ganja i': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
 ok anthropic/claude-haiku-5-5
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image NOT made for 'Power cut tomorrow from 10 AM to 3 PM in': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-2111","first":"RN-685"}
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (17 words in a row, 54% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 62 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4403623 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261216-0104","first":"RN-688"}
+ok anthropic/claude-haiku-5-5
 posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-2111","first":"RN-686"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-2111","first":"RN-687"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261216-0104","first":"RN-689"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  caption copies the article word for word (16 words in a row, 39% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 62 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4403623 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 62 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4403623 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261216-0105","first":"RN-690"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/areas-in-chennai-to-experience-power-cuts-tomorrow
-manual link added: https://www.dailythanthi.com/news/tamilnadu/10-cases-of-electricity-theft-detected-in-chennai-fines-totaling-rs-6443-lakh-imposed
-manual link added: https://www.dinakaran.com/news/former-tvk-functionary-arrested/amp
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore/chennai-asami-involved-in-the-sale-of-cannabis-arrested/4404721
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/3732-kg-plastic-seized-shops-fined-rs-1056-lakh/4404629
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/32-motors-in-one-day-seized/4404627
 candidate filter: collected=3
 to write: 3 Chennai district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Chennai; time left 79 min
-try (N) manual=True: https://www.dinakaran.com/news/former-tvk-functionary-arrest
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/10-cases-of-elec
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/areas-in-chennai
-auto image failed for 'Power cut tomorrow from 10 AM to 3 PM in': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> posting job retries
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-cudd
+auto image failed for 'Chennai man arrested for selling ganja i': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> posting job retries
 auto images: 0 of 1 stories ({})
 posting job started at once
 auto images: 0 of 1 stories ({})
