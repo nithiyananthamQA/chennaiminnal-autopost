@@ -1,7 +1,7 @@
-13:05:56 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-13:05:56 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-13:06:00 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-13:06:03 1 held news to fix: ['RN-700']
+17:11:14 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+17:11:14 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+17:11:18 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+17:11:22 2 held news to fix: ['RN-700', 'RN-702']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -14,31 +14,62 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (19s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('பகுஜன் சமாஜ் கட்சியின் மாநிலத் தலைவர் ஆம்ஸ்ட்ராங், கடந்த 202'); 27 ('இந்த வழக்கில் பொன்னை பாலு உள்பட 27 பேர் கைது செய்யப்பட்ட நில'); 27 ('இதனிடையே, இந்த வழக்கில் கைது செய்யப்பட்ட 27 பேருக்கும் ஜாமீன'); 12 ('இவர்களுக்கு வழங்கப்பட்ட ஜாமீனை ரத்து செய்ய வேண்டும் என ஆம்ஸ்'); 12 ('இதை எதிர்தது, 12 பேர் தரப்பில் தாக்கல் செய்யப்பட்ட மனுக்களை '); 5 ('இதை எதிர்தது, 12 பேர் தரப்பில் தாக்கல் செய்யப்பட்ட மனுக்களை ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (15s)
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  numbers not found in the article: 2027
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை உயர்நீதிமன்றம்' and the news itself, e.g. 'சென்னை உயர்நீதிமன்றம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை உயர்நீதிமன்றம்' and the news itself, e.g. 'சென்னை உயர்நீதிமன்றம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption copies the article word for word (15 words in a row, 22% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை உயர்நீதிமன்றம்' and the news itself, e.g. 'சென்னை உயர்நீதிமன்றம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+ok groq/qwen/qwen3.8-27b (5s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+17:12:54 RN-700 FIXED - posts with the corrected text: ஆம்ஸ்ட்ராங் கொலை வழக்கு: பொன்னை பாலு உள்ளிட்ட 10 பேருக்கு ஜனவரி 7 வரை அவகாசம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  caption copies the article word for word (15 words in a row, 41% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை உயர்நீதிமன்றம்' and the news itself, e.g. 'சென்னை உயர்நீதிமன்றம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('இவர்களுக்கு வழங்கப்பட்ட ஜாமீனை ரத்து செய்ய வேண்டும் என ஆம்ஸ்'); 12 ('இதை எதிர்தது, 12 பேர் தரப்பில் தாக்கல் செய்யப்பட்ட மனுக்களை ')
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 1,860 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 2 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 91,347 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 1 ('பெண்களைவிட 1 லட்சத்து 10,513 ஆண்கள் கூடுதலாக உயிரிழந்துள்ளனர'); 10,513 ('பெண்களைவிட 1 லட்சத்து 10,513 ஆண்கள் கூடுதலாக உயிரிழந்துள்ளனர')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 9
-  caption copies the article word for word (15 words in a row, 18% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script writes ages as newspaper shorthand (ஆண்களும், 2,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 110513, 291347, 401860
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 1,860 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 2 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 91,347 ('குறிப்பாக, 15 முதல் 64 வயதுக்குட்பட்ட உழைக்கும் வயதினரிடையே '); 1 ('பெண்களைவிட 1 லட்சத்து 10,513 ஆண்கள் கூடுதலாக உயிரிழந்துள்ளனர'); 10,513 ('பெண்களைவிட 1 லட்சத்து 10,513 ஆண்கள் கூடுதலாக உயிரிழந்துள்ளனர')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 2027, 9
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (6s)
-proofread rejected (3 problems)
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-13:06:47 RN-700 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - numbers not found in the article: 2027, 9
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 2 problems
+17:13:31 RN-702 FIXED - posts with the corrected text: சென்னையில் பெண்களைவிட ஆண்கள் இளம் வயதிலேயே அதிகம் உயிரிழப்பு
