@@ -1,6 +1,6 @@
-writing [N]: பராமரிப்பு பணி: பூந்தமல்லியில் நாளை மறுநாள் மின்தடை
+writing [N]: புதுச்சேரி: கல்லூரி ஊழியர்களின் ஊதியத் தொகை மாயமான விவகாரம் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -16,134 +16,174 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: சென்னையில் கஞ்சா விற்பனை மாணவர் உட்பட 5 பேர் கைது
-writing [N]: கூட்டுறவு துறை அதிகாரியை மிரட்டியது யார்? போன் பதிவுகளை வைத்
+writing [N]: பெட்ரோல் ‘பங்க்’ ஊழியரிடம் ரூ.10,000 பறித்த மூவர் கைது
+writing [N]: போதை ஊசி செலுத்திய வாலிபர் பலி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  slide 3 line 2 is cut off mid-phrase ('ோன், கே.டி.எம். பைக்') - write a complete short phrase
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 6 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4406295 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440629520261217190817 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-  known issue card_cut_mid_phrase: card cut off mid-phrase (', ஐபோன், கே.டி.எம். பைக்') - rewrite so it does not happen again
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 84 ('8.84 கோடி மாயமான சைபர் மோசடி வழக்கில் திரைப்படத் தயாரிப்பாளர')
 ok groq/qwen/qwen3.8-27b (4s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  source/outlet name or link appears: தினகரன், dinakaran
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4405410 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 440541020261216193024 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 16 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script copies the article word for word (20 words in a row, 17% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 6 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4406295 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440629520261217190817 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  source/outlet name or link appears: தினகரன், dinakaran
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4405410 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 440541020261216193024 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 16 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-attempt 2 groq/qwen/qwen3.8-27b: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1729. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  caption copies the article word for word (15 words in a row, 18% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  hl1 (the first headline on screen) must name the place 'புதுச்சேரி', e.g. 'புதுச்சேரி: ...' or 'புதுச்சேரி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 300 ('கூட்டுறவு சங்கம் மூலம் இயங்கும் கல்லூரியில் பணியாற்றும் 300-'); 84 ('8.84 கோடி மாயமான சைபர் மோசடி வழக்கில் திரைப்படத் தயாரிப்பாளர')
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  slide 3 line 2 is cut off mid-phrase ('ோன், கே.டி.எம். பைக்') - write a complete short phrase
-  reel_script must tell how the story ENDED, as the article's last lines say ('சென்னையில் கஞ்சா விற்பனை மாணவர் உட்பட 5 பேர் கைது') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  reel_script has numbers without their meaning (,000); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 6 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4406295 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440629520261217190817 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-  known issue card_cut_mid_phrase: card cut off mid-phrase (', ஐபோன், கே.டி.எம். பைக்') - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  source/outlet name or link appears: தினகரன், dinakaran
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4405410 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 440541020261216193024 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
+  numbers not found in the article: 500
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 84 ('8.84 கோடி மாயமான சைபர் மோசடி வழக்கில் திரைப்படத் தயாரிப்பாளர')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7101, Requested 2433. Please try again in 11.505s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Power cut in Poonamallee and Parivakkam ': real photos switched off
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 871, Requested 492. Please try again in 21.78s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('அண்ணாசாலை: பெட்ரோல் ‘பங்க்’ ஊழியரிடம் 10 ஆயிரம் ரூபாய் வழிப்'); 10 ('கடந்த 15ம் தேதி இரவு இருசக்கர வாகனத்தில் வந்த மூவர், அவரிடம்')
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 13 problems
+  reel_script says the 4 friends carried him and 'put him at home' — article says the friends took him by auto and dumped him at his house; mostly fine, but the reel_script also says the victim was 'இருந்தார்' in front of the mayanam with friends and that 'பிரியா' sold the injection — the article says he bought the injection from Priya, consistent.
+  reel_script states 'அங்கு நான்கு பேரும் போதை ஊசி செலுத்திக் கொண்டனர்' and 'உடலில் வலிப்பு' — consistent with article.
+  reel_script says 'நான்கு நண்பர்களுடன்' — article says 'நான்கு நபர்களுடன்'; not a factual conflict.
+  Caption and slides say 'பிரியா என்பவரிடம் ஊசி வாங்கியதாக கூறுகிறார்' — the article does not say the victim or anyone 'கூறுகிறார்'; this is an invented attribution of a statement.
+  The 5 arrested people's ages are given as (22 வயது), (18 வயது) etc. in the caption; the article gives these ages, so fine.
+  The caption says 'நான்கு பேரும் போதை ஊசி செலுத்திக் கொண்டனர்' while the reel_script says the same; consistent.
+  Slide 'மாதவரம் பழனியப்பா நகர் மகன்' is an ungrammatical/unclear Tamil phrase; it does not form a clear sentence.
+  Slide 'கொடுங்கையூரில் போதை ஊசி தாக்கம்' is unclear in meaning as a headline (hl1).
+  reel_script says 'கடந்த டிசம்பர் 15ம் தேதி' — the article gives no month; the month 'டிசம்பர்' is an invented detail not stated in the article.
+  Caption and slides also say 'டிசம்பர் 15ம் தேதி' — the same invented month appears throughout.
+  The article's ' ஆட்டோவில் ஏற்றிச்சென்று, அவரது வீட்டில் வீசிவிட்டு' is rendered in the reel as 'வீட்டில் விட்டுவிட்டு' — a softened but acceptable wording; not a problem.
+  reel_script says 'மாதவரம் போலீசார் வழக்கு பதிவு செய்துள்ளனர்' — accurate; but the arrests line says 'கைது செய்தனர்' for only four named and then the fifth, which is fine.
+  Caption's '👮 நடவடிக்கை: 5 நபர்கள் கைது, வழக்கு பதிவு' is accurate.
+attempt 1 groq/qwen/qwen3.8-27b: 13 problems
+  fact-check: reel_script says the 4 friends carried him and 'put him at home' — article says the friends took him by auto and dumped him at his house; mostly fine, but the reel_script also says the victim was 'இருந்தார்' in front of the mayanam with friends and that 'பிரியா' sold the injection — the article says he bought the injection from Priya, consistent.
+  fact-check: reel_script states 'அங்கு நான்கு பேரும் போதை ஊசி செலுத்திக் கொண்டனர்' and 'உடலில் வலிப்பு' — consistent with article.
+  fact-check: reel_script says 'நான்கு நண்பர்களுடன்' — article says 'நான்கு நபர்களுடன்'; not a factual conflict.
+  fact-check: Caption and slides say 'பிரியா என்பவரிடம் ஊசி வாங்கியதாக கூறுகிறார்' — the article does not say the victim or anyone 'கூறுகிறார்'; this is an invented attribution of a statement.
+  fact-check: The 5 arrested people's ages are given as (22 வயது), (18 வயது) etc. in the caption; the article gives these ages, so fine.
+  fact-check: The caption says 'நான்கு பேரும் போதை ஊசி செலுத்திக் கொண்டனர்' while the reel_script says the same; consistent.
+  fact-check: Slide 'மாதவரம் பழனியப்பா நகர் மகன்' is an ungrammatical/unclear Tamil phrase; it does not form a clear sentence.
+  fact-check: Slide 'கொடுங்கையூரில் போதை ஊசி தாக்கம்' is unclear in meaning as a headline (hl1).
+  fact-check: reel_script says 'கடந்த டிசம்பர் 15ம் தேதி' — the article gives no month; the month 'டிசம்பர்' is an invented detail not stated in the article.
+  fact-check: Caption and slides also say 'டிசம்பர் 15ம் தேதி' — the same invented month appears throughout.
+  fact-check: The article's ' ஆட்டோவில் ஏற்றிச்சென்று, அவரது வீட்டில் வீசிவிட்டு' is rendered in the reel as 'வீட்டில் விட்டுவிட்டு' — a softened but acceptable wording; not a problem.
+  fact-check: reel_script says 'மாதவரம் போலீசார் வழக்கு பதிவு செய்துள்ளனர்' — accurate; but the arrests line says 'கைது செய்தனர்' for only four named and then the fifth, which is fine.
+  fact-check: Caption's '👮 நடவடிக்கை: 5 நபர்கள் கைது, வழக்கு பதிவு' is accurate.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Rs 8.85 crore salary money vanishes from': real photos switched off
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slide 2 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('அண்ணாசாலை: பெட்ரோல் ‘பங்க்’ ஊழியரிடம் 10 ஆயிரம் ரூபாய் வழிப்'); 10 ('கடந்த 15ம் தேதி இரவு இருசக்கர வாகனத்தில் வந்த மூவர், அவரிடம்')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Power cut in Poonamallee and Parivakkam '
+images made: 2 for 'Rs 8.85 crore salary money vanishes from'
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-2105","first":"RN-725"}
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the victim collapsed 'in the 15th evening' context is fine, but slides_spec 'hl1' and reel/caption say the youth died 'in Kodungaiyur' while the article only says he was dropped at his home (Madhavaram, Palaniappa Nagar) — the place of death is not stated in the article
+  reel_script and caption say the victim was dropped 'at his home' and died there; the article says the others carried him by auto and dumped him at his house, which matches, but the draft states he died there, which the article only implies (acceptable) — however slides_spec line 'அப்துல் ரகுமான், 25 வயது வாலிபர் உயிரிழந்தார' is a grammatical error ('உயிரிழந்தார' missing the closing punctuation/ 'வாலிபர்' placed after age inconsistently) and the word 'பலி' in hl1 is fine
+  caption and reel_script state the arrested persons' ages as 22, 18, 18, 18 and 20 for Sanjay Kumar; the caption gives Sanjay Kumar's age as '20' without the years label, and the reel_script omits the ages of the accused entirely, so the arrest details are inconsistent between draft parts
+  slides_spec 'cat' value 'போதை ஊசி' and 'loc' 'கொடுங்கையூர், சென்னை' are fine, but reel_script says the arrests were 'கைது செய்யப்பட்டுள்ளனர்' while the article says they were arrested and are being questioned, which is consistent; no further issue
+  Missing key fact: the reel_script does not mention that the four persons who used the injection together with the victim were the ones who carried him, nor that the arrested men include Sanjay Kumar from Manali Puthunagar (location of the arrested man omitted)
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the victim collapsed 'in the 15th evening' context is fine, but slides_spec 'hl1' and reel/caption say the youth died 'in Kodungaiyur' while the article only says he was dropped at his home (Madhavaram, Palaniappa Nagar) — the place of death is not stated in the article
+  fact-check: reel_script and caption say the victim was dropped 'at his home' and died there; the article says the others carried him by auto and dumped him at his house, which matches, but the draft states he died there, which the article only implies (acceptable) — however slides_spec line 'அப்துல் ரகுமான், 25 வயது வாலிபர் உயிரிழந்தார' is a grammatical error ('உயிரிழந்தார' missing the closing punctuation/ 'வாலிபர்' placed after age inconsistently) and the word 'பலி' in hl1 is fine
+  fact-check: caption and reel_script state the arrested persons' ages as 22, 18, 18, 18 and 20 for Sanjay Kumar; the caption gives Sanjay Kumar's age as '20' without the years label, and the reel_script omits the ages of the accused entirely, so the arrest details are inconsistent between draft parts
+  fact-check: slides_spec 'cat' value 'போதை ஊசி' and 'loc' 'கொடுங்கையூர், சென்னை' are fine, but reel_script says the arrests were 'கைது செய்யப்பட்டுள்ளனர்' while the article says they were arrested and are being questioned, which is consistent; no further issue
+  fact-check: Missing key fact: the reel_script does not mention that the four persons who used the injection together with the victim were the ones who carried him, nor that the arrested men include Sanjay Kumar from Manali Puthunagar (location of the arrested man omitted)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0104","first":"RN-728"}
 posting job started at once
-real photo step skipped for 'Five arrested including a physiotherapy ': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('அண்ணாசாலை: பெட்ரோல் ‘பங்க்’ ஊழியரிடம் 10 ஆயிரம் ரூபாய் வழிப்'); 10 ('கடந்த 15ம் தேதி இரவு இருசக்கர வாகனத்தில் வந்த மூவர், அவரிடம்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'மாதவரம்' and the news itself, e.g. 'மாதவரம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The tamil_headline and reel_script say 'மாதவரம் போலீசார் 5 பேரை கைது' / 5 people arrested, but the article lists 5 people (4 from Kodungaiyur and Sanjay Kumar); the article says they were 'arrested' only in the sense of being detained for questioning ('கைது செய்து விசாரித்து வருகின்றனர'), which is consistent, so this is fine; however the reel_script says 'வீட்டில் வீசிவிட்டுச் சென்றனர்' and 'அவர் இறந்துவிட்டார்' while the article says he died after being dumped at his house, so the reel_script's sentence order implies he died at the house rather than after being left there, which is an unclear cause sequence.
+  The reel_script states that Abdul Rahman bought the injection 'with four people' at the Madhavaram cemetery, while the article says he bought it together with four other persons; the draft's sentence 'நான்கு பேருடன் சேர்ந்து மாதவரம் மயானம் அருகில் பிரியா என்பவரிடம் அதை வாங்கினார்' is consistent, but the slide and caption mention 'நால்வரும் போதை ஊசி போட்டுக்கொண்டனர' which is consistent as well.
+  The slides_spec line 'அப்துல் ரகுமான், 25 வயது வாலிபர் உயிரிழந்தார' is ungrammatical (missing the final 'ா' in உயிரிழந்தார) and the text 'ஊசி' slide line 'கொடுங்கையூர், கடும்பாடி அம்மன் கோவில் 4வது தெருவில் ஊசி' has no clear meaning as a sentence in Tamil.
+  The caption states 'அவர் இறந்தார' and the article's core fact that the arrested persons were 'கைது செய்து விசாரித்து வருகின்றனர' (detained and being questioned) is presented as arrests in the headline, which goes beyond the article's wording.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The tamil_headline and reel_script say 'மாதவரம் போலீசார் 5 பேரை கைது' / 5 people arrested, but the article lists 5 people (4 from Kodungaiyur and Sanjay Kumar); the article says they were 'arrested' only in the sense of being detained for questioning ('கைது செய்து விசாரித்து வருகின்றனர'), which is consistent, so this is fine; however the reel_script says 'வீட்டில் வீசிவிட்டுச் சென்றனர்' and 'அவர் இறந்துவிட்டார்' while the article says he died after being dumped at his house, so the reel_script's sentence order implies he died at the house rather than after being left there, which is an unclear cause sequence.
+  fact-check: The reel_script states that Abdul Rahman bought the injection 'with four people' at the Madhavaram cemetery, while the article says he bought it together with four other persons; the draft's sentence 'நான்கு பேருடன் சேர்ந்து மாதவரம் மயானம் அருகில் பிரியா என்பவரிடம் அதை வாங்கினார்' is consistent, but the slide and caption mention 'நால்வரும் போதை ஊசி போட்டுக்கொண்டனர' which is consistent as well.
+  fact-check: The slides_spec line 'அப்துல் ரகுமான், 25 வயது வாலிபர் உயிரிழந்தார' is ungrammatical (missing the final 'ா' in உயிரிழந்தார) and the text 'ஊசி' slide line 'கொடுங்கையூர், கடும்பாடி அம்மன் கோவில் 4வது தெருவில் ஊசி' has no clear meaning as a sentence in Tamil.
+  fact-check: The caption states 'அவர் இறந்தார' and the article's core fact that the arrested persons were 'கைது செய்து விசாரித்து வருகின்றனர' (detained and being questioned) is presented as arrests in the headline, which goes beyond the article's wording.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Youth dies after drug injection triggers': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Five arrested including a physiotherapy '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-2105","first":"RN-726"}
-real photo step skipped for 'Co-operative department officer Dinakara': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Co-operative department officer Dinakara'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-2106","first":"RN-727"}
+images made: 2 for 'Youth dies after drug injection triggers'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0105","first":"RN-729"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/maintenance-work-power-cut-in-poonamallee-the-day-after-tomorrow
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/5-people-including-a-student-selling-cannabis-in-chennai-arrested/4406410
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/who-threatened-the-co-operative-department-officer/4406187
+manual link added: https://www.hindutamil.in/news/crime/producer-ravindran-arrested-in-connection-with-cyber-crime-by-puducherry-police
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/three-men-snatch-rs-10000-from-petrol-bunk-employee-arrested/4406659
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/youth-dies-of-drug-overdose/4406585
 candidate filter: collected=3
 to write: 3 Chennai district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Chennai; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/who-threatene
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/maintenance-work
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
+try (N) manual=True: https://www.hindutamil.in/news/crime/producer-ravindran-arre
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
+NOT filed (N) பெட்ரோல் ‘பங்க்’ ஊழியரிடம் ரூ.10,000 பறித்த மூவர் : stale: price news from 17 Dec, not today
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Chennai district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
