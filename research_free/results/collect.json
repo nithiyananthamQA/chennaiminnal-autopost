@@ -3,21 +3,21 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.maalaimalar.com/news/tamilnadu/police-struggle-to-find-leads-in-the-rs-150-crore-tasmac-cash-heist-even-a-month-after-the-incident",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/giant-trailer-truck-breaks-down-severe-traffic-congestion-from-vanagaram-to-arumbakkam",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/missing-government-officer-found-dead-adayar-river",
+  "manual link added: https://www.dailythanthi.com/news/tamilnadu/murder-of-a-police-officer-on-duty-where-did-this-gang-of-drug-users-get-the-audacity-edappadi-palaniswami-asks",
+  "manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/17/murder-of-a-student-in-vilathikulam-double-death-sentence-for-the-culprit-overturned",
+  "manual link added: https://www.maalaimalar.com/news/tamilnadu/increased-demand-for-drinking-water-in-chennai-additional-supply-via-116-lorries",
   "candidate filter: collected=3",
   "to write: 3 Chennai district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Chennai; time left 79 min",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/missing-governme",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/giant-trailer-tr",
-  "try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/police-struggle-t",
+  "try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/increased-demand-",
+  "try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/17/murder-of-a-s",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/murder-of-a-poli",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 74 min",
   "filed: 3 Chennai district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,52 +25,95 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "ok gemini/gemini-3.6-flash (54s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "ok gemini/gemini-3.6-flash (50s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "ok gemini/gemini-3.6-flash (51s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (15s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
+  "switching away from gemini/gemini-3-flash-preview for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok gemini/gemini-3.5-flash (51s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (5s)",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
@@ -78,210 +121,194 @@
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "சென்னை மதுரவாயலில் பழுதான டிரெய்லர் லாரி: வானகரம் - அரும்பாக்கம் வரை 10 கிமீ நெரிசல்",
-   "english_headline": "Broken-down trailer truck with 100-tonne concrete jams Chennai's Maduravoyal road for about 5 hours; traffic stretches 10 km from Vanagaram to Arumbakkam",
-   "category": "Roads & Transport",
-   "location": "Maduravoyal, Chennai city, Chennai district",
+   "tamil_headline": "விளாத்திகுளம் மாணவி கொலை வழக்கு: தர்மமுனீஸ்வரனுக்கு விதிக்கப்பட்ட இரட்டை மரண தண்டனை ரத்து",
+   "english_headline": "Double death sentence overturned for Dharmamuneeswaran in Vilathikulam student murder case by Madras High Court",
+   "category": "Crime & Safety",
+   "location": "Vilathikulam, Thoothukudi district",
    "importance": "High",
-   "scope": "local",
+   "scope": "district",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "போக்குவரத்து நெரிசல்",
-    "loc": "மதுரவாயல், சென்னை",
-    "hl1": "மதுரவாயலில் பழுதான லாரி: 10 கிமீ நெரிசல்",
-    "hl2": "சுமார் 5 மணி நேரம் நெரிசல்",
+    "cat": "நீதிமன்றத் தீர்ப்பு",
+    "loc": "விளாத்திகுளம், தூத்துக்குடி",
+    "hl1": "மாணவி கொலை: மரண தண்டனை ரத்து",
+    "hl2": "தர்மமுனீஸ்வரன் மேல்முறையீடு",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "வழக்கின் பின்னணி",
       "lines": [
-       "100 டன் கான்கிரீட் பாலப் பகுதியை ஏற்றிய டிரெய்லர் லாரி பழுது",
-       "சென்னை மதுரவாயல் முக்கிய சாலையில் நடுவழியில் நின்றது",
-       "லாரியை அப்புறப்படுத்த சுமார் <b>5 மணி நேரம்</b> முயற்சி"
+       "விளாத்திகுளம் அருகே பிளஸ் 2 மாணவி கொலை செய்யப்பட்ட வழக்கு",
+       "குற்றவாளி <b>தர்மமுனீஸ்வரனுக்கு</b> இரட்டை மரண தண்டனை",
+       "தூத்துக்குடி போக்சோ நீதிமன்றம் கடந்த மே 25-ல் தீர்ப்பளித்தது"
       ]
      },
      {
-      "title": "எவ்வளவு நெரிசல்?",
+      "title": "நீதிமன்றத்",
       "lines": [
-       "வானகரம் முதல் அரும்பாக்கம் வரை <b>10 கிமீ</b> வாகனங்கள் நின்றன",
-       "கோயம்பேடு சந்தைக்குச் செல்லும் லாரிகள், பேருந்துகள் சிக்கின",
-       "வெளி மாவட்ட ஆம்னி பேருந்துகளும் நெரிசலில் சிக்கின"
+       "சென்னை உயர்நீதிமன்ற மதுரை அமர்வு தண்டனையை ரத்து செய்தது",
+       "தர்மமுனீஸ்வரன் தரப்பு மேல்முறையீட்டு மனு ஏற்பு",
+       "நீதிபதிகள் ஏ.டி. ஜெகதீஷ் சந்திரா, பி. முருகேசன் உத்தரவு"
       ]
      },
      {
-      "title": "மாற்றுப் பாதை",
+      "title": "முக்கிய விவரம்",
       "lines": [
-       "வாகனங்கள் மாற்றுப் பாதையில் திருப்பி விடப்பட்டன",
-       "வளசரவாக்கம், மதுரவாயல், வானகரம் போக்குவரத்து போலீசார்",
-       "பழுதான லாரி தற்போது ஓரமாக நிறுத்தப்பட்டுள்ளது"
-      ]
-     },
-     {
-      "title": "பாதிப்பு",
-      "lines": [
-       "பள்ளி, கல்லூரி, அலுவலகம் செல்வோர் கடும் அவதி",
-       "பயணிகளும் நீண்ட நேரம் காத்திருந்து அவதி",
-       "காலை நேரம் என்பதால் நெரிசல் அதிகமானது"
+       "கீழமை நீதிமன்றத்திற்கு சில வழிகாட்டுதல்கள் வழங்கப்பட்டுள்ளன",
+       "அறிவியல் பூர்வ ஆதாரங்கள் குறித்து இருதரப்பும் வாதம்",
+       "தீர்ப்பு நகல் வந்த பிறகே முழு காரணம் தெரியவரும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "மதுரவாயலில் பழுதான லாரியால் வானகரம் முதல் அரும்பாக்கம் வரை 10 கிலோமீட்டர் தூரம் போக்குவரத்து நெரிசல். யூ வடிவ கான்கிரீட் பாலப் பகுதியை ஏற்றி வந்த 100 டன் டிரெய்லர் லாரி திடீரென பழுதாகி நின்றது. பூந்தமல்லி, கோயம்பேடு, போரூர் பகுதிகளை இணைக்கும் முக்கிய சாலையில் இந்த லாரி நடுவழியில் நின்றது. மதுரவாயல் துறைமுக பகுதியில் உயர்மட்ட பாலம் அமைக்கும் பணிக்காக இந்த கான்கிரீட் பகுதி கொண்டு செல்லப்பட்டது. எடை அதிகம் என்பதால் லாரியை அப்புறப்படுத்த போலீசார் தவித்தனர். சுமார் 5 மணி நேரம் லாரியை அப்புறப்படுத்தும் பணிகள் நடந்தன. ஆனால் முயற்சி பலன் அளிக்கவில்லை. காலை நேரம் என்பதால் கோயம்பேடு சந்தைக்குச் செல்லும் லாரிகள், பேருந்துகள் நீண்ட நேரம் நெரிசலில் சிக்கின. வாகனங்கள் மாற்றுப் பாதையில் திருப்பி விடப்பட்டன. வளசரவாக்கம், மதுரவாயல், வானகரம் பகுதிகளைச் சேர்ந்த போக்குவரத்துப் போலீசார் பணியில் ஈடுபடுத்தப்பட்டனர். வெளி மாவட்டங்களிலிருந்து சென்னைக்கு வந்த ஆம்னி பேருந்துகளும் நெரிசலில் சிக்கின. இதனால் பள்ளி, கல்லூரி, அலுவலகம் செல்வோரும், பயணிகளும் கடும் அவதியடைந்தனர். தற்போது பழுதான டிரெய்லர் லாரி ஓரமாக நிறுத்தி வைக்கப்பட்டுள்ளது. வாகனங்கள் படிப்படியாக நகர்ந்து போக்குவரத்து சீரடைந்து வருகிறது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚚 மதுரவாயலில் பழுதான ராட்சத டிரெய்லர் லாரி: வானகரம் - அரும்பாக்கம் வரை 10 கிமீ நெரிசல்\n\n📰 முழு விவரம்:\nசென்னை மதுரவாயல் துறைமுகப் பகுதியில் யூ வடிவ கான்கிரீட் பாலப் பகுதியை ஏற்றி வந்த 100 டன் டிரெய்லர் லாரி பழுதாகி நடுவழியில் நின்றது.\nபூந்தமல்லி, கோயம்பேடு, போரூர் பகுதிகளை இணைக்கும் முக்கிய சாலையில் இந்த நெரிசல் ஏற்பட்டது.\nலாரியை அப்புறப்படுத்த சுமார் 5 மணி நேரம் முயற்சி நடந்தது; முயற்சி பலன் அளிக்கவில்லை.\nகோயம்பேடு சந்தைக்குச் செல்லும் லாரிகள், பேருந்துகள் நீண்ட நேரம் சிக்கின; வாகனங்கள் மாற்றுப் பாதையில் திருப்பி விடப்பட்டன.\nவளசரவாக்கம், மதுரவாயல், வானகரம் போக்குவரத்துப் போலீசார் பணியில் ஈடுபடுத்தப்பட்டனர்.\nதற்போது பழுதான லாரி ஓரமாக நிறுத்தப்பட்டுள்ளது.\n📍 இடம்: மதுரவாயல், சென்னை\n🗓️ நாள்: டிசம்பர் 17, 2026\nℹ️ மக்கள் கவனத்திற்கு: இப்பகுதி வழியாகச் செல்வோர் மாற்றுப் பாதையைப் பயன்படுத்துங்கள்.\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nChennai truck breakdown Maduravoyal traffic jam | Chennai news\n📍 மதுரவாயல், சென்னை | 17 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Maduravoyal #ChennaiNews #சென்னை",
-   "prompts": "A broken-down trailer truck carrying a huge 100-tonne U-shaped concrete bridge section stands stalled on a main road in Maduravoyal, Chennai, with a long line of halted lorries, buses and two-wheelers stretching into the distance down the road. Traffic police in khaki uniform stand near the front of the stuck trailer, directing vehicles and setting up diversion barricades along the wide urban road lined with concrete shops, electric poles and a flyover pillar under construction. Shot from behind and far away, a few commuters and drivers stand beside their vehicles, some looking toward the stalled truck. Morning daylight, clear sky, warm Chennai light. Camera at eye level, 35 mm, wide enough to show the full jam and the length of the road. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the heavy grey concrete U-shaped bridge segment resting on the flatbed of a broken-down trailer truck, its massive curved underside and steel support frame clearly visible, with the truck's wheels and tyres pressed against the tarmac of a Maduravoyal road. Behind it, a traffic police officer in khaki uniform is seen slightly blurred, and a row of stopped buses and two-wheelers wait in the background. Morning sunlight, dusty road surface, no readable signboards. Camera at slightly low angle, 35 mm, focused on the concrete segment and the stalled trailer to tell the story of the stuck heavy load. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/giant-trailer-truck-breaks-down-severe-traffic-congestion-from-vanagaram-to-arumbakkam",
-   "published": "2026-12-17T05:24:37Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "விளாத்திகுளம் மாணவி கொலை வழக்கில் குற்றவாளிக்கு விதிக்கப்பட்ட இரட்டை மரண தண்டனையை சென்னை உயர்நீதிமன்ற மதுரை அமர்வு ரத்து செய்துள்ளது. தூத்துக்குடி மாவட்டம் விளாத்திகுளம் அருகே பிளஸ் 2 மாணவி ஒருவர் பாலியல் வன்கொடுமை செய்யப்பட்டு கொலை செய்யப்பட்டார். இந்த வழக்கில் ராமநாதபுரம் மாவட்டத்தைச் சேர்ந்த தர்மமுனீஸ்வரன் என்பவரை போலீசார் கைது செய்தனர். தூத்துக்குடி மாவட்ட போக்சோ நீதிமன்றம் கடந்த மே மாதம் 25ஆம் தேதி தர்மமுனீஸ்வரனுக்கு இரட்டை மரண தண்டனை விதித்து தீர்ப்பளித்தது. இந்த தண்டனையை எதிர்த்து தர்மமுனீஸ்வரன் தரப்பில் சென்னை உயர்நீதிமன்ற மதுரை அமர்வில் மேல்முறையீடு செய்யப்பட்டது. இந்த வழக்கை விசாரித்த நீதிபதிகள் ஏ டி ஜெகதீஷ் சந்திரா மற்றும் பி. முருகேசன் ஆகியோர் இன்று தீர்ப்பு வழங்கினர். தர்மமுனீஸ்வரனின் மேல்முறையீட்டு மனுவை ஏற்று அவருக்கு விதிக்கப்பட்ட மரண தண்டனையை ரத்து செய்து நீதிபதிகள் உத்தரவிட்டனர். ஏற்கனவே ஒரு மூதாட்டியை கொலை செய்த வழக்கில் தர்மமுனீஸ்வரனுக்கு ஆயுள் தண்டனை உறுதி செய்யப்பட்டுள்ளது குறிப்பிடத்தக்கது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ விளாத்திகுளம் மாணவி கொலை வழக்கு: தர்மமுனீஸ்வரனின் இரட்டை மரண தண்டனை ரத்து\n\n📰 முழு விவரம்:\nதூத்துக்குடி மாவட்டம் விளாத்திகுளம் அருகே பிளஸ் 2 மாணவி பாலியல் வன்கொடுமை செய்யப்பட்டு கொலை செய்யப்பட்ட வழக்கில் முக்கிய தீர்ப்பு வெளியாகியுள்ளது. இந்த வழக்கில் ராமநாதபுரம் மாவட்டத்தைச் சேர்ந்த தர்மமுனீஸ்வரனுக்கு தூத்துக்குடி போக்சோ நீதிமன்றம் கடந்த மே 25-ல் இரட்டை மரண தண்டனை விதித்திருந்தது. இதனை எதிர்த்து தொடரப்பட்ட மேல்முறையீட்டு வழக்கில், சென்னை உயர்நீதிமன்ற மதுரை அமர்வு இன்று மரண தண்டனையை ரத்து செய்து உத்தரவிட்டது. நீதிபதிகள் ஏ.டி. ஜெகதீஷ் சந்திரா, பி. முருகேசன் ஆகியோர் அடங்கிய அமர்வு இந்த தீர்ப்பை வழங்கியுள்ளது. ஏற்கனவே ஒரு மூதாட்டி கொலை வழக்கில் இவருக்கு ஆயுள் தண்டனை உறுதி செய்யப்பட்டுள்ளது குறிப்பிடத்தக்கது.\n\n📍 இடம்: விளாத்திகுளம், தூத்துக்குடி மாவட்டம்\n🗓️ நாள்: 17 டிசம்பர் 2026\n⚖️ நடவடிக்கை: இரட்டை மரண தண்டனை ரத்து\nℹ️ மக்கள் கவனத்திற்கு: நீதிமன்ற வழிகாட்டுதல்களுடன் இந்த உத்தரவு பிறப்பிக்கப்பட்டுள்ளது.\n\nமுக்கியமான செய்திகளைத் தெரிந்துகொள்ள Share செய்யுங்கள்.\n\nVilathikulam student murder case death sentence overturned | Tamil Nadu news\n📍 Vilathikulam, Thoothukudi | 17 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Vilathikulam #Thoothukudi #CourtNews #ChennaiNews",
+   "prompts": "A Madurai bench of the Madras High Court sits in a wood-panelled courtroom on a Thursday afternoon as two judges deliver a verdict that overturns a double death sentence in a student murder case. Seen from the back of the room, lawyers in black coats and white bands stand at the bar, and court clerks sit at a long table stacked with case files and bundled legal papers. Tall windows let in afternoon daylight, and a wall clock shows the late-afternoon hour. Ceiling fans turn overhead and the wooden benches are half-filled with lawyers and a few family members seen from behind. No faces are visible; the judges are seen far away at the raised bench. Camera at eye level, 35 mm, wide enough to show the full courtroom. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of bound case files and typed judgment papers lying on a wooden table in a High Court courtroom in Madurai, with a black lawyer's coat folded beside them and a wooden gavel-free desk surface under soft afternoon light from a window. In the blurred background, a court clerk's hands are only partly visible as he sorts documents. A thin strip of the Tamil Nadu court setting shows wooden panelling and a brass desk bell. No readable text or names are visible. Camera close and slightly high, 35 mm, shallow depth of field. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/tamilnadu/2026/Dec/17/murder-of-a-student-in-vilathikulam-double-death-sentence-for-the-culprit-overturned",
+   "published": "2026-12-17T15:30:54+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; hl1 (the first headline on screen) must name the place 'விளாத்திகுளம்', e.g. 'விளாத்திகுளம்: ...' or 'விளாத்திகுளம்-இல் ...' - viewers share news of their own area; caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('இந்த வழக்கில் அறிவியல் பூர்வமான தடயவியல் ஆதாரங்களின் அடிப்பட'); 4 ('மேலும், கீழமை நீதிமன்றத்திற்கு சில வழிகாட்டுதல்களுடன் இந்த உ')",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 3 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/b27af6e456b7e890.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/1783b54769338778.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/81cccc462436feeb.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/f0fd984d6ece47cf.jpg"
    ]
   },
   {
-   "tamil_headline": "டாஸ்மாக் வசூல் பணம் ரூ.1.50 கோடி கொள்ளை: ஒரு மாதமாகியும் துப்பு கிடைக்காமல் போலீஸ் திணறல்",
-   "english_headline": "Rs 1.50 crore TASMAC collection robbed near Chennai outskirts; police still have no clue after a month",
-   "category": "Crime & Safety",
-   "location": "Oragadam, Sriperumbudur taluk, Chennai district",
+   "tamil_headline": "சென்னையில் குடிநீர் தேவை அதிகரிப்பு: 116 லாரிகளில் கூடுதல் விநியோகம்",
+   "english_headline": "Chennai water demand rises; 116 extra tankers to supply water within a week",
+   "category": "Civic Issues",
+   "location": "Chennai city, Chennai district",
    "importance": "High",
    "scope": "",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "கொள்ளை வழக்கு",
-    "loc": "ஒரகடம், சென்னை மாவட்டம்",
-    "hl1": "ஒரகடத்தில் ரூ.1.50 கோடி கொள்ளை",
-    "hl2": "ஒரு மாதமாகியும் துப்பு இல்லை",
+    "cat": "குடிநீர் விநியோகம்",
+    "loc": "சென்னை மாவட்டம்",
+    "hl1": "சென்னையில் குடிநீர் தேவை அதிகரிப்பு",
+    "hl2": "116 லாரிகள் கூடுதல்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "ஏன் சிக்கன",
       "lines": [
-       "டாஸ்மாக் கடைகளின் வசூல் பணம் <b>ரூ.1.50 கோடி</b> கொள்ளை",
-       "நவம்பர் <b>9ஆம் தேதி</b> இரவு <b>10 மணிக்கு</b> ஒரகடம் கடையில் சம்பவம்",
-       "வங்கி ஏஜெண்ட் தாஸ், டிரைவர் அபீப் பணி செய்தவர்கள்"
+       "கோடையில் குடிநீர் தட்டுப்பாடு வரலாம்",
+       "இதனால் ஒரு நாள் விட்டு ஒரு நாள் குடிநீர் விநியோகம்",
+       "சென்னை குடிநீர் வாரியம் முன்னெச்சரிக்கை எடுக்கிறது"
       ]
      },
      {
-      "title": "எப்படி நடந்தது?",
+      "title": "லாரி விநியோகம்",
       "lines": [
-       "பணம் வசூலிக்க தாஸ் கடைக்குள் சென்றார்",
-       "டிரைவர் மட்டும் காரில் இருந்தார்",
-       "இருசக்கர வாகனத்தில் வந்தவர்கள் காரை மோதி தகராறு"
+       "தினமும் <b>453 லாரிகளில்</b> குடிநீர் இலவசமாக வழங்கப்படுகிறது",
+       "<b>3600 நடை</b> (ட்ரிப்) பல்வேறு பகுதிகளுக்கு",
+       "குழாய் வசதி இல்லாத பகுதிகளுக்கு டேங்க் தண்ணீர்"
       ]
      },
      {
-      "title": "கொள்ளையர்கள்",
+      "title": "கூடுதல் லாரிகள்",
       "lines": [
-       "3-க்கும் மேற்பட்டோர் பணத்துடன் காரை கடத்தினர்",
-       "படப்பை அருகே காரணிதாங்கலில் காரை நிறுத்தினர்",
-       "<b>ரூ.1.50 கோடி</b> பணத்தை எடுத்து தப்பினர்"
+       "தேவை அதிகரித்த நிறுவனங்களுக்காக <b>116 லாரிகள்</b> கூடுதல்",
+       "ஒரு வாரத்திற்குள் கூடுதல் குடிநீர் வழங்கப்படும்",
+       "ஆன்லைனில் பதிவு செய்தால் கிடைக்கும்"
       ]
      },
      {
-      "title": "போலீஸ் நடவடிக்கை",
+      "title": "மக்களுக்கு",
       "lines": [
-       "காரை மீட்டு கைரேகை நிபுணர்கள் தடயம் சேகரித்தனர்",
-       "<b>7 தனிப்படைகள்</b> அமைத்து விசாரணை நடக்கிறது",
-       "ஒரு மாதமாகியும் குற்றவாளிகளைப் பிடிக்கவில்லை"
+       "ஒரு நாள் விட்டு ஒரு நாள் <b>910 மில்லியன் லிட்டர்</b>",
+       "அனுமதியின்றி வைத்த மோட்டார்கள் பறிமுதல் செய்யப்படுகின்றன",
+       "சிக்கன நடவடிக்கைக்கு ஒத்துழைப்பு தாருங்கள்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஒரகடத்தில் டாஸ்மாக் வசூல் பணம் ரூ.1.50 கோடி கொள்ளை போனது, ஒரு மாதமாகியும் போலீசாருக்கு துப்பு கிடைக்கவில்லை. நவம்பர் 9ஆம் தேதி இரவு 10 மணிக்கு, சென்னை புறநகரில் உள்ள ஒரகடம் டாஸ்மாக் கடையில் வசூல் செய்ய வங்கி ஏஜெண்ட் தாஸ் சென்றார். அவரது டிரைவர் அபீப் வெள்ளை நிற ஸ்விஃப்ட் காரில் இருந்தார். அப்போது இருசக்கர வாகனத்தில் வந்த மர்ம நபர்கள் காரை மோதியதாகக் கூறப்படுகிறது. இதனால் டிரைவருக்கும் அந்த நபருக்கும் தகராறு ஏற்பட்டது. அந்தச் சந்தர்ப்பத்தைப் பயன்படுத்திய 3-க்கும் மேற்பட்ட மர்ம நபர்கள் பணத்துடன் காரைக் கடத்திச் சென்றனர். பின்னர் படப்பை அருகே காரணிதாங்கலில் காரை சாலையோரம் நிறுத்திவிட்டு, ரூ.1.50 கோடி பணத்தை மட்டும் எடுத்துக்கொண்டு தப்பினர். மர்ம நபர்கள் காரை கடத்தி பணத்தை எடுத்துச் சென்ற நிலையில், ஒரு மாதமாக எந்த தடயமும் கிடைக்கவில்லை. காரை மீட்ட போலீசார் கைரேகை நிபுணர்களை வரவழைத்து தடயங்களை சேகரித்தனர். கொள்ளையர்களைப் பிடிக்க 7 தனிப்படைகள் அமைக்கப்பட்டு, சுற்றியுள்ள சிசிடிவி காட்சிகள் ஆய்வு செய்யப்படுகின்றன. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஒரகடத்தில் ரூ.1.50 கோடி டாஸ்மாக் வசூல் பணம் கொள்ளை: ஒரு மாதமாகியும் துப்பு இல்லை\n\n📰 முழு விவரம்:\nநவம்பர் 9ஆம் தேதி இரவு 10 மணிக்கு, சென்னை புறநகர் ஒரகடம் டாஸ்மாக் கடையில் வசூல் செய்ய வங்கி ஏஜெண்ட் தாஸ் சென்றார். டிரைவர் அபீப் வெள்ளை நிற ஸ்விஃப்ட் காரில் இருந்தார். இருசக்கர வாகனத்தில் வந்த மர்ம நபர்கள் காரை மோதியதாகக் கூறப்படுகிறது; இதனால் டிரைவருக்கும் அவருக்கும் தகராறு ஏற்பட்டது. அந்தச் சந்தர்ப்பத்தில் 3-க்கும் மேற்பட்ட மர்ம நபர்கள் பணத்துடன் காரைக் கடத்திச் சென்றனர். படப்பை அருகே காரணிதாங்கலில் காரை நிறுத்திவிட்டு, ரூ.1.50 கோடி பணத்தை எடுத்துக்கொண்டு தப்பினர்.\nமர்ம நபர்கள் காரை கடத்தி பணத்தை எடுத்துச் சென்ற நிலையில், ஒரு மாதமாக எந்த தடயமும் கிடைக்காமல் போலீசார் திணறி வருகின்றனர்.\n👮 நடவடிக்கை: ஸ்ரீபெரும்புதூர் துணை காவல் கண்காணிப்பாளர் கீர்த்திவாசன், ஒரகடம் ஆய்வாளர் வடிவேல் முருகன் ஆகியோர் நேரில் சென்று காரை மீட்டு ஆய்வு செய்தனர். கைரேகை நிபுணர்கள் தடயங்களை சேகரித்தனர். 7 தனிப்படைகள் அமைக்கப்பட்டு சிசிடிவி காட்சிகள் ஆய்வு செய்யப்படுகின்றன.\n\nOragadam Rs 1.50 crore TASMAC cash robbery, police still no clue | Chennai news\n📍 ஒரகடம், சென்னை மாவட்டம் | 17 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Oragadam #கொள்ளை #ChennaiNews",
-   "prompts": "A white Maruti Swift car sits abandoned on the edge of a quiet outskirts road near Oragadam in Sriperumbudur taluk, its driver-side door left open and its rear seat empty after the cash was taken. Behind it stretches a plain tarmac road lined with dusty shoulders, a low compound wall, and a row of tiled-roof roadside shops with their shutters half down. Three police personnel in khaki uniform stand near the car at a distance, seen from behind, while one fingerprint expert in a dark shirt crouches by the door with a small case, dusting for prints. Two parked two-wheelers and an autorickshaw are visible at the roadside. It is night, lit only by a street lamp and the headlights of a police jeep parked a little further on, the sky dark blue. Camera at eye level, 35 mm, wide enough to show the road, the car, and the police at work. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the open driver-side door of a white Swift car, showing the empty seat and the interior floor mat where a bundle of cash once lay, with a small yellow evidence marker placed on the seat. Shallow depth of field keeps the door frame sharp while the background softly blurs into the dim night road of an outskirts liquor-shop area. A gloved hand of a police officer in khaki sleeve enters the frame lightly, pointing at the seat, slightly out of focus. Faint white powder from fingerprint dusting is visible on the door handle. Night lighting from a distant street lamp and a police torch gives a cool, moody light. Camera slightly high, 50 mm, tight on the car interior to show the missing cash and the investigation. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.maalaimalar.com/news/tamilnadu/police-struggle-to-find-leads-in-the-rs-150-crore-tasmac-cash-heist-even-a-month-after-the-incident",
-   "published": "2026-12-17T04:16:46Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('மர்மநபர்கள் காரை கடத்தி பணத்தை எடுத்துச் சென்ற நிலையில், ஒரு')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "சென்னையில் குடிநீர் தேவை அதிகரித்துள்ளதால், 116 கூடுதல் லாரிகள் மூலம் தண்ணீர் வழங்கப்படவுள்ளது. கோடையில் குடிநீர் தட்டுப்பாடு ஏற்படலாம் என்பதால் சென்னை குடிநீர் வாரியம் முன்னெச்சரிக்கை நடவடிக்கைகளை மேற்கொண்டு வருகிறது. தற்போது ஒரு நாள் விட்டு ஒரு நாள் குடிநீர் விநியோகம் செய்யப்படுகிறது. தினமும் 453 லாரிகளில் 3600 நடை குடிநீர் இலவசமாக வழங்கப்படுகிறது. குழாய் வசதி இல்லாத பகுதிகளுக்கு டேங்க் தண்ணீர் வழங்கப்படுகிறது. ஒரு நாள் விட்டு ஒரு நாள் குடிநீர் வழங்குவதால் சில நிறுவனங்களுக்கு தேவை அதிகரித்துள்ளது. அதனால் கூடுதலாக 116 லாரிகள் இயக்கப்படவுள்ளன. இன்னும் ஒரு வாரத்திற்குள் கூடுதல் குடிநீர் வழங்கப்படும். ஆன்லைனில் பதிவு செய்தால் குடிநீர் கிடைக்கும். சென்னையில் ஒரு நாள் விட்டு ஒரு நாள் 910 மில்லியன் லிட்டர் குடிநீர் வழங்கப்படுகிறது. அனுமதியின்றி வீடுகளில் வைக்கப்பட்ட மோட்டார்கள் பறிமுதல் செய்யப்படுகின்றன. சட்டத்துக்கு விரோதமாக செயல்படுபவர்கள் மீது நடவடிக்கை எடுக்கப்படும். பொதுமக்கள் சிக்கன நடவடிக்கைக்கு ஒத்துழைப்பு தர வேண்டும். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚰 சென்னையில் குடிநீர் தேவை அதிகரிப்பு: 116 லாரிகளில் கூடுதல் விநியோகம்\n\n📰 முழு விவரம்:\nகோடையில் குடிநீர் தட்டுப்பாடு ஏற்படலாம் என்பதால் சென்னை குடிநீர் வாரியம் முன்னெச்சரிக்கை நடவடிக்கைகளை மேற்கொண்டு வருகிறது. தற்போது ஒரு நாள் விட்டு ஒரு நாள் குடிநீர் விநியோகம் செய்யப்படுகிறது.\nதினமும் 453 லாரிகளில் 3600 நடை (ட்ரிப்) பல்வேறு பகுதிகளுக்கு குடிநீர் இலவசமாக வழங்கப்படுகிறது. குழாய் வசதி இல்லாத பகுதிகளுக்கு டேங்க் தண்ணீர் வழங்கப்படுகிறது; இதற்காக 2,100 ட்ரிப் லாரிகள் இயக்கப்படுகின்றன.\nஅரசு மருத்துவமனைகள், கல்வி நிறுவனங்களுக்குத் தேவையான அளவு குடிநீர் வழங்கப்படுகிறது. தேவை அதிகரித்த சில நிறுவனங்களுக்காக கூடுதலாக 116 லாரிகள் மூலம் தண்ணீர் வழங்க ஏற்பாடு செய்யப்பட்டுள்ளது. இன்னும் ஒரு வாரத்திற்குள் கூடுதல் குடிநீர் விநியோகம் தொடங்கும்; ஆன்லைனில் பதிவு செய்தால் வழங்கப்படும்.\n🚰 ஒரு நாள் விட்டு ஒரு நாள் 910 மில்லியன் லிட்டர் குடிநீர் வழங்கப்படுகிறது.\n🔍 அனுமதியின்றி வீடுகளில் வைக்கப்பட்ட அதிக சக்தி மோட்டார்கள் பறிமுதல் செய்யப்படுகின்றன. சட்டத்துக்கு விரோதமாக செயல்படுபவர்கள் மீது நடவடிக்கை எடுக்கப்படும்.\nபொதுமக்கள் சிக்கன நடவடிக்கைக்கு ஒத்துழைப்பு தர வேண்டும்.\n\nChennai water supply demand 116 extra tankers | Chennai news\n📍 சென்னை, சென்னை மாவட்டம் | 17 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #குடிநீர் #சென்னை",
+   "prompts": "A Chennai Metrowater tanker lorry stops on a city residential street as residents in sarees and shirts, seen from behind, line up with plastic pots and steel vessels to fill drinking water. The street is lined with concrete houses, a few two-wheelers parked at the kerb and a row of plastic water drums and buckets along the pavement. Some workers in khaki-green uniforms hand over the hose and check a list on a clipboard. Bright summer daylight, hard shadows, dusty road. Camera at eye level, 35 mm, wide enough to show the street and the tanker's full body with the queue of residents in the foreground, all faces turned away or blurred. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a seized high-power electric water motor placed on a concrete floor in a Chennai house, with a few plastic water pots and a bucket beside it. Behind it, a worker's boots and a khaki uniform sleeve are visible, slightly out of focus, while a tiled wall and a doorway show a home interior. Harsh daylight coming through a window casts a sharp shadow. Camera at a low angle, 50 mm, shallow depth of field, focused on the motor's coiled cable and metal casing, with no readable markings or labels. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.maalaimalar.com/news/tamilnadu/increased-demand-for-drinking-water-in-chennai-additional-supply-via-116-lorries",
+   "published": "2026-12-17T08:45:17Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/70759fd05983ba82.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/edac8e1bf5eba3cf.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/41c07f6e72f6d5f4.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/9b9617d468487a23.jpg"
    ]
   },
   {
-   "tamil_headline": "ராஜா அண்ணாமலைபுரத்தில் மாயமான அரசு அதிகாரி அடையாறு ஆற்றில் பிணமாக மீட்பு",
-   "english_headline": "Missing govt official found dead in Adyar river near Raja Annamalaipuram, police probe",
+   "tamil_headline": "சென்னையில் எடப்பாடி பழனிசாமி கண்டனம்: பணியில் இருந்த காவலர் தாக்கப்பட்டு உயிரிழந்த சம்பவத்திற்கு ரூ.1 கோடி நிவாரணம் கோரிக்கை",
+   "english_headline": "EPS condemns attack on on-duty police officer, demands Rs 1 crore compensation and govt job for deceased constable's family",
    "category": "Crime & Safety",
-   "location": "Raja Annamalaipuram, Chennai, Chennai district",
+   "location": "Chennai, Chennai district",
    "importance": "High",
-   "scope": "local",
+   "scope": "district",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "போலீஸ் விசாரணை",
-    "loc": "ராஜா அண்ணாமலைபுரம்",
-    "hl1": "ராஜா அண்ணாமலைபுரத்தில் மாயமான அதிகாரி",
-    "hl2": "2 நாட்களுக்கு பிறகு",
+    "cat": "அரசியல் கண்டனம்",
+    "loc": "சென்னை",
+    "hl1": "சென்னை: எடப்பாடி பழனிசாமி கண்டனம்",
+    "hl2": "காவலர் லோகநாதன் உயிரிழப்பு",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "காவலர் உயிரிழப்பு",
       "lines": [
-       "அரசு அதிகாரி தினகரன் (52 வயது) 2 நாட்களுக்கு முன் மாயமானார்",
-       "அடையாறு ஆற்றில் அவர் பிணமாக மீட்கப்பட்டார்",
-       "சென்னை ராஜா அண்ணாமலைபுரம் சத்யா ஸ்டுடியோ அருகே"
+       "சேலம் ஆட்டையாம்பட்டி தலைமைக் காவலர் லோகநாதன்",
+       "பேருந்தில் ரகளை செய்த போதை இளைஞர்கள் தாக்குதல்",
+       "<b>10 நாட்கள்</b> சிகிச்சைக்குப் பின் உயிரிழந்தார்"
       ]
      },
      {
-      "title": "எங்கே வேலை?",
+      "title": "எடப்பாடி கண்டனம்",
       "lines": [
-       "தமிழ்நாடு கூட்டுறவு விற்பனை இணையத்தில் துணை பதிவாளர்",
-       "சென்னை ராஜா அண்ணாமலைபுரம் செயின்ட் மேரீஸ் சாலை அலுவலகம்",
-       "டிசம்பர் 14 மதியம் 2.30 மணிக்கு செல்போனை வைத்துவிட்டு"
+       "சென்னையில் <b>எடப்பாடி பழனிசாமி</b> கடும் கண்டனம்",
+       "பணியில் உள்ள காவலர்களுக்கே பாதுகாப்பு இல்லை",
+       "சட்ட ஒழுங்கை பாதுகாக்க அரசு தவறவிட்டுள்ளது"
       ]
      },
      {
-      "title": "மகன் புகார்",
+      "title": "7 மாத நிலவரம்",
       "lines": [
-       "மகன் கார்த்திக் ஸ்ரீவத்சன் அபிராமபுரம் போலீசில் புகார்",
-       "பணிச்சுமையால் மன அழுத்தத்தில் இருந்ததாக புகாரில்",
-       "போலீசார் வழக்குப்பதிவு செய்து தேடி வந்தனர்"
+       "கடந்த <b>7 மாதங்களில்</b> <b>3 காவலர்கள்</b> உயிரிழப்பு",
+       "இதில் <b>1 ஊர்க்காவல் படைவீரர்</b> அடங்குவர்",
+       "<b>10க்கும் மேற்பட்ட</b> காவலர்கள் மீது தாக்குதல்"
       ]
      },
      {
-      "title": "போலீஸ் விசாரணை",
+      "title": "முக்கிய",
       "lines": [
-       "நேற்று காலை உடல் கரை ஒதுங்கியது; தினகரன் என உறுதி",
-       "உடல் ராயப்பேட்டை அரசு மருத்துவமனைக்கு அனுப்பப்பட்டது",
-       "தற்கொலையா என போலீசார் விசாரித்து வருகின்றனர்"
+       "போதைக்கும்பல் மீது தாமதமின்றி கடுமையான நடவடிக்கை",
+       "காவலர் லோகநாதன் குடும்பத்திற்கு <b>ரூ.1 கோடி</b> நிவாரணம்",
+       "குடும்பத்தில் ஒருவருக்கு <b>அரசு வேலை</b> வழங்க வலியுறுத்தல்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சென்னை ராஜா அண்ணாமலைபுரம் அருகே அடையாறு ஆற்றில் மாயமான அரசு அதிகாரி பிணமாக மீட்கப்பட்டார். குரோம்பேட்டையைச் சேர்ந்த தினகரன், 52 வயது. இவர் ராஜா அண்ணாமலைபுரம் செயின்ட் மேரீஸ் சாலையில் உள்ள தமிழ்நாடு கூட்டுறவு விற்பனை இணையம் அலுவலகத்தில் துணை பதிவாளராகப் பணியாற்றி வந்தார். டிசம்பர் 14ஆம் தேதி வழக்கம்போல அலுவலகத்துக்கு வந்து பணிகளைச் செய்தார். பிற்பகல் 2.30 மணியளவில் தனது செல்போனை அலுவலகத்திலேயே வைத்துவிட்டு வெளியே சென்றார். அவரது மகன் கார்த்திக் ஸ்ரீவத்சன் அபிராமபுரம் போலீஸ் நிலையத்தில் புகார் கொடுத்தார். பணிச்சுமையால் தினகரன் மன அழுத்தத்தில் இருந்ததாகவும் புகாரில் தெரிவித்தார். போலீசார் வழக்குப்பதிவு செய்து அவரைத் தேடி வந்தனர். நேற்று காலை ராஜா அண்ணாமலைபுரம் சத்யா ஸ்டுடியோ அருகே அடையாறு ஆற்றில் ஓர் ஆணின் உடல் கரை ஒதுங்கியது. அந்த உடல் தினகரனுடையது என போலீசார் உறுதி செய்தனர். உடல் ராயப்பேட்டை அரசு மருத்துவமனைக்கு பிரேத பரிசோதனைக்கு அனுப்பப்பட்டது. தினகரன் தற்கொலை செய்துகொண்டாரா என போலீசார் விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ராஜா அண்ணாமலைபுரத்தில் மாயமான அரசு அதிகாரி 2 நாட்களுக்கு பிறகு அடையாறு ஆற்றில் பிணமாக மீட்பு\n\n📰 முழு விவரம்:\nகுரோம்பேட்டையைச் சேர்ந்த தினகரன் (52 வயது), ராஜா அண்ணாமலைபுரம் செயின்ட் மேரீஸ் சாலையில் உள்ள தமிழ்நாடு கூட்டுறவு விற்பனை இணையம் அலுவலகத்தில் துணை பதிவாளராகப் பணியாற்றி வந்தார்.\nடிசம்பர் 14ஆம் தேதி பிற்பகல் 2.30 மணியளவில் செல்போனை அலுவலகத்திலேயே வைத்துவிட்டு வெளியே சென்று மாயமானார்.\nஅவரது மகன் கார்த்திக் ஸ்ரீவத்சன் அபிராமபுரம் போலீஸ் நிலையத்தில் புகார் கொடுத்தார். பணிச்சுமையால் மன அழுத்தத்தில் இருந்ததாகவும் புகாரில் தெரிவித்தார்.\nநேற்று காலை ராஜா அண்ணாமலைபுரம் சத்யா ஸ்டுடியோ அருகே அடையாறு ஆற்றில் ஓர் ஆணின் உடல் கரை ஒதுங்கியது. அது தினகரன் என போலீசார் உறுதி செய்தனர்.\nஉடல் ராயப்பேட்டை அரசு மருத்துவமனைக்கு பிரேத பரிசோதனைக்கு அனுப்பப்பட்டது. தற்கொலையா என போலீசார் விசாரித்து வருகின்றனர்.\n\n📍 இடம்: ராஜா அண்ணாமலைபுரம், சென்னை\n🗓️ நாள்: டிசம்பர் 14 மாயம்; டிசம்பர் 16 உடல் மீட்பு\n👮 நடவடிக்கை: அபிராமபுரம் போலீசார் வழக்குப்பதிவு; பிரேத பரிசோதனை\n\nChennai missing govt official found dead Adyar river | Chennai news\n📍 ராஜா அண்ணாமலைபுரம், சென்னை | 16 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ராஜாஅண்ணாமலைபுரம் #ChennaiNews #சென்னை",
-   "prompts": "Early morning on the muddy bank of the Adyar river in Raja Annamalaipuram, Chennai, where a white police jeep is parked on the road above. Three Tamil Nadu police constables in khaki uniforms stand at the water's edge, seen from behind at a distance, forming a cordon with a yellow tape line stretched along the bank. Small groups of onlookers in shirts and sarees gather on the embankment steps, some holding umbrellas against the light. Brown river water flows slowly past dry grass and concrete steps, and a few plastic bags are caught on the bank. The sky is soft morning daylight with a light haze. Shot at eye level, 35 mm, wide enough to show the river, road and parked police vehicle, no faces visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on the riverbank of the Adyar river at dawn, showing a wet, muddy patch of ground where a blue police tarpaulin is spread over the edge of the water. Only the khaki sleeve and boots of a police constable are visible at the frame edge, standing beside a yellow tape barrier pegged into the mud. Brown river water ripples against the bank, with floating leaves and a plastic bottle near the edge. Concrete embankment steps and a rusted iron railing blur in the background. Soft grey morning daylight, eye-level camera at 35 mm, no bodies or injuries shown, no people's faces. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/missing-government-officer-found-dead-adayar-river",
-   "published": "2026-12-16T21:00:31Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: source/outlet name or link appears: தினகரன்",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "சென்னையில் அ தி மு க பொதுச்செயலாளர் எடப்பாடி பழனிசாமி, பணியில் இருந்த காவலர் லோகநாதன் உயிரிழந்த சம்பவத்துக்கு கடும் கண்டனம் தெரிவித்துள்ளார். சேலம் மாநகரம் ஆட்டையாம்பட்டி காவல் நிலையத் தலைமைக் காவலர் லோகநாதன், வாகன சோதனையில் ஈடுபட்டிருந்தார். தனியார் பேருந்தில் ரகளை செய்த போதை இளைஞர்களை ஓட்டுநர் லோகநாதனிடம் ஒப்படைத்தார். விசாரணையின் போது அந்த போதைக்கும்பல் லோகநாதனை கொடூரமாகத் தாக்கியது. அரசு மற்றும் தனியார் மருத்துவமனைகளில் 10 நாட்கள் சிகிச்சை பெற்ற லோகநாதன் பலனின்றி உயிரிழந்தார். புதிய அரசு ஆட்சி அமைந்த 7 மாத காலத்தில் 1 ஊர்க்காவல் படைவீரர் உட்பட 3 காவலர்கள் உயிரிழந்துள்ளனர் என்றும் 10க்கும் மேற்பட்ட காவலர்கள் தாக்கப்பட்டுள்ளனர் என்றும் பழனிசாமி கூறியுள்ளார். போதைப்பொருள் புழக்கத்தை இரும்புக்கரம் கொண்டு ஒடுக்க வேண்டும் என்று அவர் வலியுறுத்தியுள்ளார். உயிரிழந்த காவலர் லோகநாதன் குடும்பத்திற்கு ரூ.1 கோடி நிவாரணமும் குடும்பத்தில் ஒருவருக்கு அரசு வேலையும் வழங்க வேண்டும் எனக் கேட்டுக்கொண்டுள்ளார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சென்னையில் எடப்பாடி பழனிசாமி கண்டனம்: பணியில் இருந்த காவலர் தாக்கப்பட்டு உயிரிழப்பு\n\n📰 முழு விவரம்:\nசேலம் மாநகரம் ஆட்டையாம்பட்டி காவல் நிலையத் தலைமைக் காவலர் லோகநாதன் வாகன சோதனையில் ஈடுபட்டிருந்தபோது, தனியார் பேருந்தில் ரகளை செய்த போதை இளைஞர்களை பேருந்து ஓட்டுநர் அவரிடம் ஒப்படைத்தார். விசாரணையின்போதே அந்தப் போதைக்கும்பல் காவலர் லோகநாதனை கொடூரமாகத் தாக்கியதில், 10 நாட்கள் அரசு மற்றும் தனியார் மருத்துவமனைகளில் சிகிச்சை பெற்றும் பலனின்றி அவர் உயிரிழந்தார்.\nஇச்சம்பவம் குறித்து சென்னையில் அ.தி.மு.க. பொதுச்செயலாளர் எடப்பாடி பழனிசாமி வெளியிட்ட அறிக்கையில், பணியில் இருந்த காவலரை அடித்துக்கொல்லும் அளவுக்கு போதைக்கும்பலுக்கு துணிச்சல் வந்துள்ளதாகக் குற்றம்சாட்டியுள்ளார். மேலும், புதிய அரசு பொறுப்பேற்ற 7 மாத காலத்தில் 1 ஊர்க்காவல் படைவீரர் உட்பட 3 காவலர்கள் உயிரிழந்துள்ளதாகவும், 10க்கும் மேற்பட்ட காவலர்கள் கடுமையாகத் தாக்கப்பட்டுள்ளதாகவும் தெரிவித்துள்ளார். போதைப்பொருள் புழக்கத்தை இரும்புக்கரம் கொண்டு ஒடுக்க வேண்டும் என்றும், உயிரிழந்த தலைமைக் காவலர் லோகநாதன் குடும்பத்திற்கு ரூ.1 கோடி நிவாரணத்துடன் குடும்பத்தில் ஒருவருக்கு அரசு வேலை வழங்க வேண்டும் என்றும் அவர் வலியுறுத்தியுள்ளார்.\n\n📍 இடம்: சென்னை\n🗓️ நாள்: 17 டிசம்பர் 2026\n👮 நடவடிக்கை: போதைக்கும்பல் மீது கடுமையான சட்ட நடவடிக்கை எடுக்க வலியுறுத்தல்\nℹ️ மக்கள் கவனத்திற்கு: உயிரிழந்த காவலர் குடும்பத்திற்கு ரூ.1 கோடி நிவாரணம் மற்றும் அரசு வேலை கோரிக்கை\n\nசெய்தியை அறிய மற்றவர்களுக்கும் Share செய்யுங்கள்\n\nChennai EPS statement on police head constable death | Chennai news\n📍 சென்னை, சென்னை மாவட்டம் | 17 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #EPS #சென்னை",
+   "prompts": "A uniformed Tamil Nadu police constable in khaki stands beside a parked police vehicle on a busy city road in Chennai, seen from behind, as a group of youths is held back by two other khaki-clad policemen at a distance during a night vehicle checking. A private bus with its door open sits at the kerb, and autorickshaws and two-wheelers pass along the road. Several shop fronts with their lights on line the pavement, and a few onlookers stand far away. The scene shows the moment of the constable's duty on a roadside check, with the tension of the attack implied through the posture of the policemen and the scattered group. Daylight is fading into evening, and the camera is at eye level, 35 mm, wide enough to show the full street and the bus. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a police constable's black leather belt, baton and khaki cap resting on the open door step of a parked police vehicle, with a sheet of folded paper and a small pile of seized items (no readable text) placed on the seat. Behind it, the blurred edge of a private bus and the wet tarmac of a city road reflect the streetlights. No people are visible in focus, only the shadow of a uniformed figure far in the background. The light is dim evening lamplight mixed with the glow of passing headlights, and the camera is slightly high, 50 mm, close enough to show the objects clearly. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/tamilnadu/murder-of-a-police-officer-on-duty-where-did-this-gang-of-drug-users-get-the-audacity-edappadi-palaniswami-asks",
+   "published": "2026-12-17T08:27:11Z",
+   "verification": "DRAFT (gemini/gemini-3.6-flash) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft gemini/gemini-3.6-flash, 2 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/5785c5ee040410b0.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/e9131331482af983.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/eac6c70d055e523b.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261217/64b17f5bee467922.jpg"
    ]
   }
  ]
