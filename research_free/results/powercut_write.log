@@ -1425,3 +1425,70 @@ filed: 1 Chennai district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
 stories: 1
+bridge 'recent' did not answer (try 1 of 3): HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
+writing [N]: Chennai Power Cut: சென்னையில் சனிக்கிழமை (19-12-2026) அதுவும
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 4 problems
+  Missing place: வொயலநல்லூர் (Voilenallur) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+  Missing place: திருக்கோயில்பத்து (Thirukoilpattu) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+  Missing place: துளசி தாஸ் நகர் (Thulasi Das Nagar) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+  Missing place: குமணஞ்சாவடி (Kummanchavadi) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Missing place: வொயலநல்லூர் (Voilenallur) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+  fact-check: Missing place: திருக்கோயில்பத்து (Thirukoilpattu) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+  fact-check: Missing place: துளசி தாஸ் நகர் (Thulasi Das Nagar) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+  fact-check: Missing place: குமணஞ்சாவடி (Kummanchavadi) is listed in the article and caption but omitted from the 'Which areas?' slide in slides_spec.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('அதன்படி நாளை தினம் (19-12-2026) சென்னையில் எந்தெந்த இடங்களில')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://tamil.abplive.com/news/chennai/chennai-power-cut-19-12-2026-check-areas-power-shutdown-scheduled-on-december-19th-282250#district-section
+candidate filter: collected=1
+to write: 1 Chennai district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Chennai; time left 37 min
+try (N) manual=True: https://tamil.abplive.com/news/chennai/chennai-power-cut-19-
+NOT filed (N) Chennai Power Cut: சென்னையில் சனிக்கிழமை (19-12-20: duplicate after write
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 37 min
+filed: 0 Chennai district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 0
