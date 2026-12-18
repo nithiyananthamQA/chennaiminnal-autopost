@@ -1,9 +1,17 @@
-writing [N]: ரயில்களில் கற்பூரம் ஏற்றினால் 3 ஆண்டு சிறை தண்டனை: சென்னை ரய
-writing [N]: சிலிண்டா் வெடித்து விபத்து: காயமடைந்த இளைஞா் உயிரிழப்பு
+writing [N]: திருவல்லிக்கேணி பார்த்தசாரதி கோயில் வைகுண்ட ஏகாதசிக்கு ஆன்லை
+writing [N]: சென்னை | ரவுடியை கொன்று கல்லைக் கட்டி கடலில் வீசிய கும்பல் க
+writing [N]: காற்றழுத்த தாழ்வுப் பகுதி உருவாக வாய்ப்பு: வானிலை ஆய்வு மையம
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7bgroq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -24,6 +32,11 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -34,246 +47,128 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-writing [N]: காசிமேடில் 14 மாதத்திற்குபின் வெளிவந்த மர்மம் ரவுடியை கொன்று
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (5s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 84 ('இவ்​வாறு அதில் தெரி​விக்​கப்​பட்​டுள்​ளது..புதிய வண்ணத்தில் ')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  The draft says the arrests were made in the reel_script, but article says arrests were made 'நேற்று' (yesterday) - date not an issue; however caption says 'சூசை, 19' with a comma format inconsistent but not a factual error
-  Caption gives the murder date as அக்டோபர் 10 of last year, but the article says the murder was on அக். 10 of 'கடந்தாண்டு' which matches; however the reel_script says 'ஒரு ஆண்டுக்கு மேல் தகவல் இல்லாததால்' while the article says 'ஓராண்டு காலமாக' - acceptable
-  Caption states the murder was in a 'தகராறில்' at Anna Nagar and the body was taken in a boat owned by சரண், which matches; no problem there
-  The reel_script calls the murder victim 'ரவுடி' and says '5 பேர் கும்பல்' killed him, consistent with article
-  Caption says the body was taken '75 கி.மீ. தூரம்' while reel_script says 'நடுக்கடலுக்குக் கொண்டு சென்றனர்' - consistent
-  The slide 'எப்படி நடந்தது?' says 'அக்டோபர் 10, அண்ணா நகர் மாரியம்மன் கோவில் அருகே நடந்தது' - matches article
-  The caption and reel_script omit that the murder was 'முன்விரோதம்' linked to Santhosh's assault on victim; the reel_script omits the key motive detail (victim had repeatedly assaulted Santhosh and his brother-in-law Soosai while drunk) which is an important fact
-  The English tag line 'Kasimedu rowdy murder, body dumped at sea | Chennai news' is an invented addition not in the article, though it is a caption tag rather than a factual claim
-claude rewrite 1 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: The draft says the arrests were made in the reel_script, but article says arrests were made 'நேற்று' (yesterday) - date not an issue; however caption says 'சூசை, 19' with a comma format inconsistent but not a factual error
-  fact-check: Caption gives the murder date as அக்டோபர் 10 of last year, but the article says the murder was on அக். 10 of 'கடந்தாண்டு' which matches; however the reel_script says 'ஒரு ஆண்டுக்கு மேல் தகவல் இல்லாததால்' while the article says 'ஓராண்டு காலமாக' - acceptable
-  fact-check: Caption states the murder was in a 'தகராறில்' at Anna Nagar and the body was taken in a boat owned by சரண், which matches; no problem there
-  fact-check: The reel_script calls the murder victim 'ரவுடி' and says '5 பேர் கும்பல்' killed him, consistent with article
-  fact-check: Caption says the body was taken '75 கி.மீ. தூரம்' while reel_script says 'நடுக்கடலுக்குக் கொண்டு சென்றனர்' - consistent
-  fact-check: The slide 'எப்படி நடந்தது?' says 'அக்டோபர் 10, அண்ணா நகர் மாரியம்மன் கோவில் அருகே நடந்தது' - matches article
-  fact-check: The caption and reel_script omit that the murder was 'முன்விரோதம்' linked to Santhosh's assault on victim; the reel_script omits the key motive detail (victim had repeatedly assaulted Santhosh and his brother-in-law Soosai while drunk) which is an important fact
-  fact-check: The English tag line 'Kasimedu rowdy murder, body dumped at sea | Chennai news' is an invented addition not in the article, though it is a caption tag rather than a factual claim
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 84 ('இவ்​வாறு அதில் தெரி​விக்​கப்​பட்​டுள்​ளது..புதிய வண்ணத்தில் ')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script has numbers without their meaning (28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 32, ('இது தொடர்பாக, புதுவண்ணாரப்பேட்டையைச் சேர்ந்த பாபு என்ற அப்து'); 26, ('இது தொடர்பாக, புதுவண்ணாரப்பேட்டையைச் சேர்ந்த பாபு என்ற அப்து'); 25 ('இது தொடர்பாக, புதுவண்ணாரப்பேட்டையைச் சேர்ந்த பாபு என்ற அப்து')
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  slide 1 line 1 longer than 60 characters
+  not grounded: location 'பட்டினப்பாக்கம்' is not in the article
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 32 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 26 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 25 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 19 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 4 ('.அங்கு உடலை அடை​யாளம் காண முடி​யாத வகை​யில் மறைப்​ப​தற்​காக ')
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
   hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 84 ('இவ்​வாறு அதில் தெரி​விக்​கப்​பட்​டுள்​ளது..புதிய வண்ணத்தில் ')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('முதல் கட்​ட​மாக சுரேஷ், சந்​தோஷ், பாபு, சரண், கனக​ராஜ் ஆகிய ')
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script and slides_spec give the date as டிசம்பர் 14ஆம் தேதி / 14ஆம் தேதி, but the article only says 'கடந்த 14-ஆம் தேதி' with no month; the month 'December' is invented
-  caption's 'டிசம்பர் 14ஆம் தேதி' repeats the invented month
-  slides_spec line 'சிகிச்சை பலனின்றி இறந்தார்' adds that he died without response to treatment, which the article does not state explicitly
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script and slides_spec give the date as டிசம்பர் 14ஆம் தேதி / 14ஆம் தேதி, but the article only says 'கடந்த 14-ஆம் தேதி' with no month; the month 'December' is invented
-  fact-check: caption's 'டிசம்பர் 14ஆம் தேதி' repeats the invented month
-  fact-check: slides_spec line 'சிகிச்சை பலனின்றி இறந்தார்' adds that he died without response to treatment, which the article does not state explicitly
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1705. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Missing important fact: The article states that the body was tied with a stone (கல்லைக் கட்டி) before being thrown into the sea, but the reel_script and caption omit this specific detail, stating only that the body was thrown into the sea.
-  Missing important fact: The article mentions that the victim, Vicky, was unmarried and lived with his mother, which is a key biographical detail omitted from the draft.
-  Missing important fact: The article specifies that the murder was planned by Santosh along with his associates due to prior enmity caused by Vicky attacking Santosh and his brother-in-law Soosai while drunk; the draft simplifies this to just 'prior enmity' without the specific context of the planning or the victims of the prior attacks.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Missing important fact: The article states that the body was tied with a stone (கல்லைக் கட்டி) before being thrown into the sea, but the reel_script and caption omit this specific detail, stating only that the body was thrown into the sea.
-  fact-check: Missing important fact: The article mentions that the victim, Vicky, was unmarried and lived with his mother, which is a key biographical detail omitted from the draft.
-  fact-check: Missing important fact: The article specifies that the murder was planned by Santosh along with his associates due to prior enmity caused by Vicky attacking Santosh and his brother-in-law Soosai while drunk; the draft simplifies this to just 'prior enmity' without the specific context of the planning or the victims of the prior attacks.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Young man dies after cylinder explodes a': real photos switched off
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Young man dies after cylinder explodes a'
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0504","first":"RN-730"}
-posting job started at once
-real photo step skipped for 'Chennai railway division warns: lighting': real photos switched off
-writing [N]: பருவமழை காலத்தில் தலைநகரில் நிலத்தடி நீர்மட்டம் அதள பாதாளம்!
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 90 ('ஆயிரம் பேருக்கு அன்​னதானம், 5 இடங்​களில் மருத்​துவ முகாம்​கள')
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  not grounded: location 'பட்டினப்பாக்கம்' is not in the article
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 32 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 26 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 25 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 19 ('இதில் சந்​தேகத்​தின் பேரில் 4 பேரை பிடித்து போலீ​ஸார் விசா​ர'); 19 ('.அங்கு உடலை அடை​யாளம் காண முடி​யாத வகை​யில் மறைப்​ப​தற்​காக '); 29 ('.அங்கு உடலை அடை​யாளம் காண முடி​யாத வகை​யில் மறைப்​ப​தற்​காக ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1019. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Gang arrested for killing a rowdy in Che': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 90 ('ஆயிரம் பேருக்கு அன்​னதானம், 5 இடங்​களில் மருத்​துவ முகாம்​கள')
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4404608 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440460820261216003648 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
-ok groq/qwen/qwen3.8-27b (17s)
-proofread by groq/qwen/qwen3.8-27b: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  reel_script copies the article word for word (15 words in a row, 16% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (15 words in a row, 15% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
   slides_spec.loc 'சென்னை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4404608 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440460820261216003648 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  not grounded: location 'வங்கக்கடல்' is not in the article
+  day word wrong: the draft says நாளை but its day (18 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+images made: 2 for 'Gang arrested for killing a rowdy in Che'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0904","first":"RN-734"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 90 ('ஆயிரம் பேருக்கு அன்​னதானம், 5 இடங்​களில் மருத்​துவ முகாம்​கள')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Chennai railway division warns: lighting'
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1776. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+posting job started at once
+ok groq/qwen/qwen3.8-27b (1s)
+real photo step skipped for '1,750 free online darshan slots for Vaik': real photos switched off
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4404608 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440460820261216003648 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 15 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
+  slide 3 must have 2-3 lines
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1705. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0505","first":"RN-731"}
-writing [N]: ஆன்லைன் மோசடியில் பணம் பறிபோனால் ‘1930’-க்கு உடனே அழைப்பது ஏ
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Chennai groundwater level falls to deep ': real photos switched off
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Chennai groundwater level falls to deep '
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
-  reel_script has English words (cybercrime, gov, in, www) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  source/outlet name or link appears: www.
-  caption copies the article word for word (19 words in a row, 30% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('மேலும், www.cybercrime.gov.in என்ற இணையதளம் மூலமாகவும் புகார')
-  known issue english_in_voice: voice script has English words the voice skips (cybercrime, gov, in, www) - rewrite so it does not happen again
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0505","first":"RN-732"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('மேலும், www.cybercrime.gov.in என்ற இணையதளம் மூலமாகவும் புகார')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  reel_script has English words (cybercrime, gov, in, www) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  source/outlet name or link appears: www.
-  caption copies the article word for word (18 words in a row, 33% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('மேலும், www.cybercrime.gov.in என்ற இணையதளம் மூலமாகவும் புகார')
-  known issue english_in_voice: voice script has English words the voice skips (cybercrime, gov, in, www) - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+images made: 2 for '1,750 free online darshan slots for Vaik'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0905","first":"RN-735"}
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1860. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1019. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Lost money in an online fraud? Call 1930': real photos switched off
+real photo step skipped for 'Low pressure area likely to form over so': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Lost money in an online fraud? Call 1930'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0506","first":"RN-733"}
+images made: 2 for 'Low pressure area likely to form over so'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0905","first":"RN-736"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.hindutamil.in/news/crime/online-money-scam-call-1930-immediately-cyber-crime-police-advise
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/the-ground-water-level-in-the-capital-is-abysmal-during-the-monsoon-season/4406399
-manual link added: https://www.hindutamil.in/news/tamilnadu/chennai-railway-division-warns-lighting-camphor-on-trains-carries-prison-sentence
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/mystery-shrouds-kasimed-after-14-months-5-arrested-for-killing-rowdy-and-throwing-him-into-sea/4406411
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/17/cylinder-explosion-injured-youth-passes-away
-candidate filter: collected=5
-to write: 5 Chennai district candidates (max 5 stories)
-round: top 5 of 5 candidates
-candidates waiting: 5 Chennai; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/chennai-railway-div
+manual link added: https://www.hindutamil.in/news/crime/gang-arrested-for-murdering-a-rowdy-and-dumping-his-body-in-sea
+manual link added: https://www.hindutamil.in/news/tamilnadu/possibility-of-a-low-pressure-area-forming-imd-weather-report
+manual link added: https://www.hindutamil.in/news/tamilnadu/1750-free-darshan-tickets-to-be-made-available-online-for-vaikuntha-ekadashi-at-the-parthasarathy-temple
+candidate filter: collected=3
+to write: 3 Chennai district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Chennai; time left 79 min
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/1750-free-darshan-t
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/possibility-of-a-lo
+try (N) manual=True: https://www.hindutamil.in/news/crime/gang-arrested-for-murde
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-try (N) manual=True: https://www.hindutamil.in/news/crime/online-money-scam-call-
-NOT filed (N) காசிமேடில் 14 மாதத்திற்குபின் வெளிவந்த மர்மம் ரவுட: duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-candidate loop ended: left 0, tried={'N': 5}, done={'N': 4}, time left 77 min
-filed: 4 Chennai district stories (target 5), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":0} 
-stories: 4
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
