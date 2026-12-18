@@ -1,183 +1,151 @@
-writing [N]: வடபழனி - பூந்தமல்லி மெட்ரோ ரயில் சேவை பாதிப்பு!
+writing [N]: புழல் சிறைக்குள் கஞ்சா-சிகரெட் வீச்சு
+writing [N]: அம்பத்தூரில் குடோன்களில் கஞ்சா பதுக்கலா?- மோப்ப நாயுடன் போலீwriting [N]: போலி நிறுவனங்கள் தொடங்கி வங்கியில் ரூ.30 லட்சம் கடன் வாங்கி 
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-writing [N]: கோடைகாலம் - கூடுதல் நீராதாரங்களை பயன்பாட்டுக்கு கொண்டு வர கு
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (47s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('யாரிடம் கொடுக்கப்படுகிறது என்றும் சிறை அதிகாாரிகள் விசாரித்த')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (11s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  caption copies the article word for word (15 words in a row, 28% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.5-flash (46s)
+attempt 1 gemini/gemini-3.5-flash: 1 problems
+  slide 1 line 2 longer than 60 characters
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3-flash-preview (6s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+ok gemini/gemini-3-flash-preview (10s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (10s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (15s)
+proofread rejected (1 problems)
+  caption needs 5 hashtags (Instagram max), has 8
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-writing [N]: பைக் மோதி 50 வயது நபர் பலி
+ok gemini/gemini-3-flash-preview (4s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 3 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (7s)
+real photo step skipped for 'Two arrested in Chennai for Rs 30 lakh b': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (13s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (3s)
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (4s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  caption talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
-  known issue meta_article: caption talks about the article instead of the news ('குறிப்பிடப்படவில்லை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script writes ages as newspaper shorthand (கிணறுகள், 3,, பொதுக்குழாய்கள், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 62 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 52 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 3 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 8 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 4 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+attempt 3 groq/qwen/qwen3.8-27b: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Two arrested in Chennai for Rs 30 lakh b'
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The caption's 'நாள்' line gives the date 18 திசம்பர் 2026, which is not stated in the article; the article gives only the Oct 11 2026 opening date and no date for today's disruption.
-  The caption's 'மக்கள் கவனத்திற்கு' line advising passengers to leave early in view of the delay is an invented advisory not present in the article.
-  The article states the disruption was a 'Friday' (வெள்ளிக்கிழமை), but the reel_script and caption say 'இன்று காலை' without any conflict; however the caption's posting date 18 திசம்பர் 2026 is presented as the day of the event, which the article does not support.
-attempt 1 groq/qwen/qwen3.8-27b: 3 problems
-  fact-check: The caption's 'நாள்' line gives the date 18 திசம்பர் 2026, which is not stated in the article; the article gives only the Oct 11 2026 opening date and no date for today's disruption.
-  fact-check: The caption's 'மக்கள் கவனத்திற்கு' line advising passengers to leave early in view of the delay is an invented advisory not present in the article.
-  fact-check: The article states the disruption was a 'Friday' (வெள்ளிக்கிழமை), but the reel_script and caption say 'இன்று காலை' without any conflict; however the caption's posting date 18 திசம்பர் 2026 is presented as the day of the event, which the article does not support.
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script says the ganja was seized 'at the Ambattur O.T. bus stand' as a fact, and the caption repeats it; the article says the arrests were made at the bus stand but this detail is consistent, so no issue there. However, the reel_script and caption state the ganja was seized 'இதுகுறித்து... போலீசார் கைது செய்தனர்' (fine) but the reel_script says the 19-year-old and 24-year-old were arrested while the article says the 10 kg ganja was recovered from them, which matches; no issue found there.
+  The reel_script states the raid found that ganja and drug tablets were hidden in the shops ('பதுக்கப்பட்டுள்ளதா என ... ஆய்வு செய்தனர்' is accurate), but the caption says 'கஞ்சா மற்றும் போதை மாத்திரைகள் பதுக்கல் குறித்து தீவிர சோதனை நடத்தப்பட்டது' which is accurate; however the reel_script and caption omit that the article reports no result of the raid, which is an important missing fact (no arrests or seizures from the raid are reported).
+proofread rejected (2 problems)
+  fact-check: The reel_script says the ganja was seized 'at the Ambattur O.T. bus stand' as a fact, and the caption repeats it; the article says the arrests were made at the bus stand but this detail is consistent, so no issue there. However, the reel_script and caption state the ganja was seized 'இதுகுறித்து... போலீசார் கைது செய்தனர்' (fine) but the reel_script says the 19-year-old and 24-year-old were arrested while the article says the 10 kg ganja was recovered from them, which matches; no issue found there.
+  fact-check: The reel_script states the raid found that ganja and drug tablets were hidden in the shops ('பதுக்கப்பட்டுள்ளதா என ... ஆய்வு செய்தனர்' is accurate), but the caption says 'கஞ்சா மற்றும் போதை மாத்திரைகள் பதுக்கல் குறித்து தீவிர சோதனை நடத்தப்பட்டது' which is accurate; however the reel_script and caption omit that the article reports no result of the raid, which is an important missing fact (no arrests or seizures from the raid are reported).
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft's caption and reel_script say the accident happened on the 14th (டிசம்பர் 14), but the article says the accident occurred on the 14th of the month only without giving the month; the draft assigns the month December, which is not stated in the article.
-  The slides_spec 'யார்?' slide says the accident happened on '14ஆம் தேதி' and the caption adds 'டிசம்பர்', while the article only says 'கடந்த 14ம் தேதி' with no month, so the month is an invented detail.
-  The article does not say the victim was a 'pedestrian'; the English hashtag line 'pedestrian dies' is an inference not stated in the article, though the victim was crossing the road.
-  The caption's 'நடவடிக்கை' line describes police action, which is consistent with the article, but the reel_script says the police are 'விசாரித்து வருகின்றனர' - this matches the article and is fine; no further problems found beyond the invented month.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft's caption and reel_script say the accident happened on the 14th (டிசம்பர் 14), but the article says the accident occurred on the 14th of the month only without giving the month; the draft assigns the month December, which is not stated in the article.
-  fact-check: The slides_spec 'யார்?' slide says the accident happened on '14ஆம் தேதி' and the caption adds 'டிசம்பர்', while the article only says 'கடந்த 14ம் தேதி' with no month, so the month is an invented detail.
-  fact-check: The article does not say the victim was a 'pedestrian'; the English hashtag line 'pedestrian dies' is an inference not stated in the article, though the victim was crossing the road.
-  fact-check: The caption's 'நடவடிக்கை' line describes police action, which is consistent with the article, but the reel_script says the police are 'விசாரித்து வருகின்றனர' - this matches the article and is fine; no further problems found beyond the invented month.
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('தொழில்நுட்பக் கோளாறு காரணமாக சென்னை வடபழனி - பூந்தமல்லி இடைய')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script writes ages as newspaper shorthand (மதிப்பிலும், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The draft says the incident happened on the GST road in Meenambakkam, but the article only says he was trying to cross the GST road in Meenambakkam; this is consistent. However, the draft's caption and reel_script say he died on the 14th; the article says he was injured on the 14th and died 'yesterday' (நேற்று), so the date of death is not given and the draft's implied timing of the death is not supported.
-  The reel_script states the victim 'was taken by people nearby and admitted to Rajiv Gandhi Government Hospital' which matches the article, but the caption's 'நாள்: கடந்த 14ஆம் தேதி' attributes the whole event date to the 14th, which the article does not explicitly state for the accident itself beyond the 'கடந்த 14ம் தேதி' attempt-to-cross reference; this is consistent.
-  The slide 'யார்?' and 'சிகிச்சை, விசாரணை' state the police investigation is by Parangimalai traffic investigation wing, which matches the article.
-  The draft's slide says 'கிண்டியில் இருந்து தாம்பரம் நோக்கி' appears only in caption and reel, not in slides; no problem there.
-  The caption's English hashtag line 'Meenambakkam bike accident, man dies | Chennai news' is a footer and is excluded.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The draft says the incident happened on the GST road in Meenambakkam, but the article only says he was trying to cross the GST road in Meenambakkam; this is consistent. However, the draft's caption and reel_script say he died on the 14th; the article says he was injured on the 14th and died 'yesterday' (நேற்று), so the date of death is not given and the draft's implied timing of the death is not supported.
-  fact-check: The reel_script states the victim 'was taken by people nearby and admitted to Rajiv Gandhi Government Hospital' which matches the article, but the caption's 'நாள்: கடந்த 14ஆம் தேதி' attributes the whole event date to the 14th, which the article does not explicitly state for the accident itself beyond the 'கடந்த 14ம் தேதி' attempt-to-cross reference; this is consistent.
-  fact-check: The slide 'யார்?' and 'சிகிச்சை, விசாரணை' state the police investigation is by Parangimalai traffic investigation wing, which matches the article.
-  fact-check: The draft's slide says 'கிண்டியில் இருந்து தாம்பரம் நோக்கி' appears only in caption and reel, not in slides; no problem there.
-  fact-check: The caption's English hashtag line 'Meenambakkam bike accident, man dies | Chennai news' is a footer and is excluded.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  Reel script says 'இரு நகரங்களுக்கும் இடையே' (between two cities) but the article describes the route between Vadapalani and Poonamallee within Chennai area; minor mischaracterization of location.
-  Reel script states the metro was delayed in the morning; article says trains were delayed and the 10 am message said trains were 'மீண்டும் தாமதமாக' - acceptable, but the reel_script claims 'சேவை இரு திசைகளிலும் காலை 6 மணி முதல் இரவு 9 மணி வரை இயங்குகிறது' which matches; no issue there.
-  Slide 'பயணிகளுக்கு' line 'மாற்று வழிகளை முன்கூட்டியே திட்டமிடுங்கள்' (plan alternative routes in advance) is an advice not in the article.
-  Caption includes an English line 'Vadapalani Poonamallee Metro service disrupted, trains delayed | Chennai news' which is not part of the article's text (an added English tagline), and the caption's '📅 பயணிகள் சேவை' fact and others are fine.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: Reel script says 'இரு நகரங்களுக்கும் இடையே' (between two cities) but the article describes the route between Vadapalani and Poonamallee within Chennai area; minor mischaracterization of location.
-  fact-check: Reel script states the metro was delayed in the morning; article says trains were delayed and the 10 am message said trains were 'மீண்டும் தாமதமாக' - acceptable, but the reel_script claims 'சேவை இரு திசைகளிலும் காலை 6 மணி முதல் இரவு 9 மணி வரை இயங்குகிறது' which matches; no issue there.
-  fact-check: Slide 'பயணிகளுக்கு' line 'மாற்று வழிகளை முன்கூட்டியே திட்டமிடுங்கள்' (plan alternative routes in advance) is an advice not in the article.
-  fact-check: Caption includes an English line 'Vadapalani Poonamallee Metro service disrupted, trains delayed | Chennai news' which is not part of the article's text (an added English tagline), and the caption's '📅 பயணிகள் சேவை' fact and others are fine.
-ok anthropic/claude-haiku-5-5
-real photo step skipped for '50-year-old Ayyappan dies after bike hit': real photos switched off
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script writes ages as newspaper shorthand (கிணறுகள், 3,, குழாய்கள், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
-  source/outlet name or link appears: ஆதாரம்
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 62 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 52 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 3 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 8 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு'); 4 ('.இந்த திட்டத்தின் கீழ் மேற்கொள்ளப்பட உள்ள முக்கிய பணிகள் வரு')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for '50-year-old Ayyappan dies after bike hit'
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1307","first":"RN-737"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1708","first":"RN-740"}
 posting job started at once
-real photo step skipped for 'Chennai Water Board plans Rs 49.50 crore': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
+real photo step skipped for '10 kg ganja seized in Ambattur: Police c': real photos switched off
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (1 problems)
+  slide 2 title longer than 18 characters
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Chennai Water Board plans Rs 49.50 crore'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1307","first":"RN-738"}
-real photo step skipped for 'Vadapalani-Poonamallee Metro service dis': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '10 kg ganja seized in Ambattur: Police c'
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1708","first":"RN-741"}
+real photo step skipped for 'Marijuana and cigarettes thrown into Puz': real photos switched off
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
 image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-images made: 2 for 'Vadapalani-Poonamallee Metro service dis'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1308","first":"RN-739"}
+images made: 2 for 'Marijuana and cigarettes thrown into Puz'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1710","first":"RN-742"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.maalaimalar.com/news/tamilnadu/new-alternative-water-sources-in-chennai-summer-drinking-water-shortages
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/50-year-old-dead-after-being-hit-by-a-bike/4406616
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/18/disruption-to-the-vadapalanipoonamallee-metro-rail-service
+manual link added: https://www.maalaimalar.com/news/tamilnadu/drugs-being-stashed-in-godowns-in-ambattur-police-conduct-searches-with-a-sniffer-dog
+manual link added: https://www.maalaimalar.com/news/tamilnadu/fraud-committed-by-setting-up-shell-companies-and-obtaining-a-bank-loan-of-rs-30-lakh
+manual link added: https://www.maalaimalar.com/news/tamilnadu/ganja-and-cigarettes-thrown-into-puzhal-prison
 candidate filter: collected=3
 to write: 3 Chennai district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Chennai; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/new-alternative-w
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/ganja-and-cigaret
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/fraud-committed-b
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/drugs-being-stash
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 75 min
 filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
