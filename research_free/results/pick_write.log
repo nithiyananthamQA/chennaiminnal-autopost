@@ -1,6 +1,16 @@
-writing [N]: விமானத்தில் கடத்தி வரப்பட்ட 
-ரூ.1.8 கோடி தங்கப் பசை பறிமுதல்
+writing [N]: பல் மருத்துவக் கல்லூரியில் ரூ.8.84 கோடி மோசடி - திரைப்பட தயா
+writing [N]: சென்னையில் 20 ஆயிரம் போதை மாத்திரைகள் பறிமுதல்: 3 பேர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: பெருங்குடி குப்பை கொட்டும் வளாகத்தில் 5 ஆயிரம் மரக்கன்றுகள் 
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -12,24 +22,41 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: யூரியா முறைகேடு 115 டன் பறிமுதல்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-writing [N]: ஏ.டி.எம்.,மில் கொள்ளை முயற்சி: பைக்கை திருடி பெட்ரோல் தீர்ந்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 ok groq/qwen/qwen3.8-27b (4s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 10 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந'); 6 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந'); 46 ('இதுவரை 49 லட்சத்து 60 ஆயிரத்து 202 மெட்ரிக் டன் (75%) பழைய க')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
@@ -37,216 +64,130 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message"
 switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 (the first headline on screen) must name the place 'பேசின்பாலம்', e.g. 'பேசின்பாலம்: ...' or 'பேசின்பாலம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('திருவள்ளூர் மாவட்டம், செவ்வாப்பேட்டையைச் சேர்ந்தவர் ரமேஷ், 3')
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  The reel_script says the gold was 'seized at Chennai airport' and the headline says the same; the article supports seizure at the airport, so this is fine, but the caption's 'மதிப்பு ரூ.1.8 கோடியாகும்' is consistent — no issue there.
-  The reel_script says the officers 'searched his clothes' (உடைகளைச் சோதனை செய்தபோது) while the article says 'உடமைகளை' (belongings/luggage), so the draft changes the object searched from belongings to clothes, an unsupported detail.
-  The reel_script says 'இரு பொட்டலங்களில் தங்கம் இருப்பது' and the slide says 'கண்டெடுக்கப்பட்டது', but the article specifies the 1.5 kg was in two packets; the reel_script omits the 1.5 kg quantity and the value at that point, mixing facts across sentences.
-  The caption says the Bengaluru youth was stopped 'வெளியேறும்போது' (while exiting), which is a reasonable paraphrase, but the reel_script says he 'வெளியேறினார்' (he exited) and then officials stopped him, which reverses the article's sequence (he came out with belongings, officials stopped him).
-  The reel_script says the officers 'தடுத்து நிறுத்தினர்' before the search but does not mention the arrest's cause; more importantly, the reel_script and caption fail to state that the gold weight of 1.5 kg was smuggled 'பெருமளவில்' — minor omission.
-  The slide claims 'வருவாய் புலனாய்வுத் துறை தொடர் விசாரணை நடத்துகிறது' — the article says the agency seized and continues investigation, so this is supported.
-  The caption states the gold 'கடத்தப்பட்டது' at the airport and the 'நடவடிக்கை' line says the revenue intelligence department arrested the youth; the article supports this.
-attempt 1 groq/qwen/qwen3.8-27b: 7 problems
-  fact-check: The reel_script says the gold was 'seized at Chennai airport' and the headline says the same; the article supports seizure at the airport, so this is fine, but the caption's 'மதிப்பு ரூ.1.8 கோடியாகும்' is consistent — no issue there.
-  fact-check: The reel_script says the officers 'searched his clothes' (உடைகளைச் சோதனை செய்தபோது) while the article says 'உடமைகளை' (belongings/luggage), so the draft changes the object searched from belongings to clothes, an unsupported detail.
-  fact-check: The reel_script says 'இரு பொட்டலங்களில் தங்கம் இருப்பது' and the slide says 'கண்டெடுக்கப்பட்டது', but the article specifies the 1.5 kg was in two packets; the reel_script omits the 1.5 kg quantity and the value at that point, mixing facts across sentences.
-  fact-check: The caption says the Bengaluru youth was stopped 'வெளியேறும்போது' (while exiting), which is a reasonable paraphrase, but the reel_script says he 'வெளியேறினார்' (he exited) and then officials stopped him, which reverses the article's sequence (he came out with belongings, officials stopped him).
-  fact-check: The reel_script says the officers 'தடுத்து நிறுத்தினர்' before the search but does not mention the arrest's cause; more importantly, the reel_script and caption fail to state that the gold weight of 1.5 kg was smuggled 'பெருமளவில்' — minor omission.
-  fact-check: The slide claims 'வருவாய் புலனாய்வுத் துறை தொடர் விசாரணை நடத்துகிறது' — the article says the agency seized and continues investigation, so this is supported.
-  fact-check: The caption states the gold 'கடத்தப்பட்டது' at the airport and the 'நடவடிக்கை' line says the revenue intelligence department arrested the youth; the article supports this.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+  slide 4 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('அவர்கள் மும்பைக்கு விமானத்தில் சென்று, ரெயிலில் கடத்தி வந்த '); 12 ('ஏற்கனவே 12 லட்சத்திற்கு மேற்பட்ட போதை மாத்திரைகள் கடந்த 1 வர'); 1 ('ஏற்கனவே 12 லட்சத்திற்கு மேற்பட்ட போதை மாத்திரைகள் கடந்த 1 வர')
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  numbers not found in the article: 2928398
+  reel_script copies the article word for word (15 words in a row, 12% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (15 words in a row, 19% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 10 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந'); 5 ('பெருங்குடி குப்பை கொட்டும் வளாகத்தில் 5 ஆயிரம் மரக்கன்றுகள் ')
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption needs 5 hashtags (Instagram max), has 8
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script copies the article word for word (17 words in a row, 30% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (17 words in a row, 41% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
+  reel_script copies the article word for word (39 words in a row, 57% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  hl1 (the first headline on screen) must name the place 'புதுச்சேரி', e.g. 'புதுச்சேரி: ...' or 'புதுச்சேரி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('ரூ.37 1/2 லட்சம் 2 கணக்குகளுக்கு மாற்றப்பட்ட விவகாரத்தில் தொ'); 55 ('ரூ.37 1/2 லட்சம் 2 கணக்குகளுக்கு மாற்றப்பட்ட விவகாரத்தில் தொ'); 1 ('.இந்த மோசடியில் ரூ.37 1/2 லட்சம் 2 கணக்குகளுக்கு மாற்றப்பட்ட')
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says the ATM is 'காவல் கண்காணிப்பாளர்ஐ' (garbled, meaningless 'superintendent of police' inserted), mixing an unrelated fact into a sentence
-  reel_script claims the ATM was in 'பேசின்பாலம்' in the headline, but the article places the ATM near Stanley Hospital, not necessarily in Basin Bridge; the headline location 'பேசின்பாலம்' for the ATM robbery is not supported
-  reel_script says the thief was caught 'போலீசாரிடம் பிடிபட்டார்' while pushing a bike, but the reel_script attributes the stolen bike as the one being 'தள்ளிச் சென்ற' correctly; however the reel_script's 'ஒரு இருசக்கர வாகனத்தைத் தள்ளிச் சென்ற' omits that the bike was the stolen one from Basin Bridge (the link is stated later, acceptable), while the slides_spec 'யார் சிக்கினார்?' line says 'பேசின்பாலத்தில் நிறுத்தியிருந்த பைக்கை திருடியவர்' and loc 'பேசின்பாலம், சென்னை' are not supported as the ATM location
-  caption and reel_script omit the complainant Ramesh's report and the complaint context is only partly included; reel_script omits that the bike belonged to Ramesh (it mentions Ramesh's bike, so this is fine), but reel_script and caption state Ramesh as complainant only in caption, which is acceptable
-  the age of James is given as 27 in the article and the draft; no violation there, but the caption states 'நேற்று' for the court appearance and the article says 'நேற்று' so fine
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: reel_script says the ATM is 'காவல் கண்காணிப்பாளர்ஐ' (garbled, meaningless 'superintendent of police' inserted), mixing an unrelated fact into a sentence
-  fact-check: reel_script claims the ATM was in 'பேசின்பாலம்' in the headline, but the article places the ATM near Stanley Hospital, not necessarily in Basin Bridge; the headline location 'பேசின்பாலம்' for the ATM robbery is not supported
-  fact-check: reel_script says the thief was caught 'போலீசாரிடம் பிடிபட்டார்' while pushing a bike, but the reel_script attributes the stolen bike as the one being 'தள்ளிச் சென்ற' correctly; however the reel_script's 'ஒரு இருசக்கர வாகனத்தைத் தள்ளிச் சென்ற' omits that the bike was the stolen one from Basin Bridge (the link is stated later, acceptable), while the slides_spec 'யார் சிக்கினார்?' line says 'பேசின்பாலத்தில் நிறுத்தியிருந்த பைக்கை திருடியவர்' and loc 'பேசின்பாலம், சென்னை' are not supported as the ATM location
-  fact-check: caption and reel_script omit the complainant Ramesh's report and the complaint context is only partly included; reel_script omits that the bike belonged to Ramesh (it mentions Ramesh's bike, so this is fine), but reel_script and caption state Ramesh as complainant only in caption, which is acceptable
-  fact-check: the age of James is given as 27 in the article and the draft; no violation there, but the caption states 'நேற்று' for the court appearance and the article says 'நேற்று' so fine
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1605, ('{'title': 'இதையும் படிங்க', 'maincat': 'பொது', 'maincatid': '); 2 ('{'title': 'இதையும் படிங்க', 'maincat': 'பொது', 'maincatid': '); 4407432 ('{'title': 'இதையும் படிங்க', 'maincat': 'பொது', 'maincatid': '); 18 ('{'title': 'இதையும் படிங்க', 'maincat': 'பொது', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'பொது', 'maincatid': '); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'பொது', 'maincatid': ')
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  reel_script and slides_spec say the gold was seized at Chennai airport (சென்னை விமான நிலையத்தில்) and the headline/loc frame it so; the article only says it was carried by flight into Chennai airport and seized, which is consistent, but the draft's 'சென்னை விமான நிலையத்தில் ... பறிமுதல்' is acceptable — however the caption's 'Chennai airport' English tag is fine; no clear error remains there
-  reel_script says the gold was 'கடத்தி வரப்பட்டது' and then lists 'மொத்தம் 1.5 கிலோ 24 கேரட் சுத்தமான தங்கப் பசை இரு பொட்டலங்களில் இருந்தது' — the article says the 1.5 kg was found in two packets, which matches; no error there
-  slides_spec 'எப்படிப்' is an ungrammatical/truncated Tamil title with no clear meaning
-  slides_spec line 'வருவாய் புலனாய்வுத் துறையினர் பறிமுதல் செய்தனர்' is fine, but reel_script omits the fact that the Revenue Intelligence department (the seizing agency) was described as central (மத்திய) only in the reel; the seizing agency is missing from the headline-level script is not a problem
-  reel_script says 'பெங்களூரைச் சேர்ந்த சுமார் 30 வயது இளைஞர்' is not mentioned as the arrested person's 'கர்நாடக' origin in the same sentence; this is consistent with the article, so no error
-  slides_spec 'யார் கைது?' slide line 'பெங்களூரைச் சேர்ந்த சுமார் 30 வயது இளைஞர்' and separate line 'கர்நாடக மாநிலத்தைச் சேர்ந்த இளைஞர் கைது செய்யப்பட்டார்' repeats the same fact; not an error
-  reel_script states 'அதிகாரிகள் நிறுத்தி விசாரித்தனர்' and 'சேதனையிட்டபோது' is absent; the draft says 'உடமைகளைச் சோதனையிட்டபோது' which is correct
-  caption 'நிறுத்தி விசாரிக்கப்பட்டார்' is grammatical; no problem
-claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: reel_script and slides_spec say the gold was seized at Chennai airport (சென்னை விமான நிலையத்தில்) and the headline/loc frame it so; the article only says it was carried by flight into Chennai airport and seized, which is consistent, but the draft's 'சென்னை விமான நிலையத்தில் ... பறிமுதல்' is acceptable — however the caption's 'Chennai airport' English tag is fine; no clear error remains there
-  fact-check: reel_script says the gold was 'கடத்தி வரப்பட்டது' and then lists 'மொத்தம் 1.5 கிலோ 24 கேரட் சுத்தமான தங்கப் பசை இரு பொட்டலங்களில் இருந்தது' — the article says the 1.5 kg was found in two packets, which matches; no error there
-  fact-check: slides_spec 'எப்படிப்' is an ungrammatical/truncated Tamil title with no clear meaning
-  fact-check: slides_spec line 'வருவாய் புலனாய்வுத் துறையினர் பறிமுதல் செய்தனர்' is fine, but reel_script omits the fact that the Revenue Intelligence department (the seizing agency) was described as central (மத்திய) only in the reel; the seizing agency is missing from the headline-level script is not a problem
-  fact-check: reel_script says 'பெங்களூரைச் சேர்ந்த சுமார் 30 வயது இளைஞர்' is not mentioned as the arrested person's 'கர்நாடக' origin in the same sentence; this is consistent with the article, so no error
-  fact-check: slides_spec 'யார் கைது?' slide line 'பெங்களூரைச் சேர்ந்த சுமார் 30 வயது இளைஞர்' and separate line 'கர்நாடக மாநிலத்தைச் சேர்ந்த இளைஞர் கைது செய்யப்பட்டார்' repeats the same fact; not an error
-  fact-check: reel_script states 'அதிகாரிகள் நிறுத்தி விசாரித்தனர்' and 'சேதனையிட்டபோது' is absent; the draft says 'உடமைகளைச் சோதனையிட்டபோது' which is correct
-  fact-check: caption 'நிறுத்தி விசாரிக்கப்பட்டார்' is grammatical; no problem
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script has numbers without their meaning (27); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  hl1 (the first headline on screen) must name the place 'ஸ்டான்லி மருத்துவமனை', e.g. 'ஸ்டான்லி மருத்துவமனை: ...' or 'ஸ்டான்லி மருத்துவமனை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('திருவள்ளூர் மாவட்டம், செவ்வாப்பேட்டையைச் சேர்ந்தவர் ரமேஷ், 3')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-writing [N]: வீட்டில் தனியாக இருந்த மூதாட்டியின் கழுத்தை அறுத்து நகை பறிப
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  reel_script and slides_spec say the gold was seized at Chennai airport in the headline line, which the article supports (Chennai airport is where it arrived), but the caption's 'Chennai airport' location is fine; however the reel_script and slides say the arrested youth is from Karnataka while the article says he is from Bengaluru (Karnataka) - this is consistent, so no issue there; the real problem: the caption says the youth was 'சந்தேகத்துக்குரிய வகையில் நடந்ததால்' which is a grammatically awkward phrase, and the caption/reel say the youth was detained and 'shall be' questioned without the article stating he was formally arrested before questioning - acceptable. Main confirmed problem: the reel_script says 'மேலும் செய்திகளுக்கு' closing is fixed and allowed, but the slides_spec line 'கர்நாடக மாநிலத்தைச் சேர்ந்த இளைஞர் கைது' is a repeat, not an error. Additionally the caption's English line 'Chennai airport gold paste worth Rs 1.8 crore seized | Chennai news' is an English title, not Tamil, and is not an error under the rules.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: reel_script and slides_spec say the gold was seized at Chennai airport in the headline line, which the article supports (Chennai airport is where it arrived), but the caption's 'Chennai airport' location is fine; however the reel_script and slides say the arrested youth is from Karnataka while the article says he is from Bengaluru (Karnataka) - this is consistent, so no issue there; the real problem: the caption says the youth was 'சந்தேகத்துக்குரிய வகையில் நடந்ததால்' which is a grammatically awkward phrase, and the caption/reel say the youth was detained and 'shall be' questioned without the article stating he was formally arrested before questioning - acceptable. Main confirmed problem: the reel_script says 'மேலும் செய்திகளுக்கு' closing is fixed and allowed, but the slides_spec line 'கர்நாடக மாநிலத்தைச் சேர்ந்த இளைஞர் கைது' is a repeat, not an error. Additionally the caption's English line 'Chennai airport gold paste worth Rs 1.8 crore seized | Chennai news' is an English title, not Tamil, and is not an error under the rules.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Urea fraud: 115 tonnes of subsidised ure': real photos switched off
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 59 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('கோடம்பாக்கம் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனா்..ல'); 45 ('கோடம்பாக்கம் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனா்..ல'); 48 ('இதில், சைக்கிளில் இருந்து கீழே விழுந்து பலத்த காயமடைந்த வேணு'); 68 ('இதில், சைக்கிளில் இருந்து கீழே விழுந்து பலத்த காயமடைந்த வேணு'); 29 ('அண்ணா நகா் போக்குவரத்து புலனாய்வு பிரிவு போலீஸாா் வழக்குப் ப'); 3 ('அண்ணா நகா் போக்குவரத்து புலனாய்வு பிரிவு போலீஸாா் வழக்குப் ப')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Urea fraud: 115 tonnes of subsidised ure'
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  The article says the 20,000 pills were seized in Chennai, but the reel_script and caption say the seizure took place in Thiruvallikeni; the article only says the pills were seized in Thiruvallikeni area in one sentence and in a headline sense the location is Chennai, so the place is partly unsupported. The slides_spec location tag also says Thiruvallikeni.
+  The reel_script says the 3 arrested were 'said to have planned to sell' the pills to students, but the article states this as the group's plan under the sale network description; the reel_script attributes the plan to 'இவற்றை விற்கத் திட்டமிட்டிருந்ததாக' which is roughly supported, but the caption says 'வழக்கில் ... 3 பேர் கைது' while the article says the group was arrested by Rayapettai unit - consistent.
+  The reel_script describes the seized pills' distribution network as 'பெரிய அளவில் நெட்வொர்க் அமைத்து மாத்திரைகளை விற்பனை செய்து வந்ததாக' - supported by the article.
+  The reel_script states Santosh is 'கண்ணகிநகரைச் சேர்ந்த' with age 26 - supported. However, the caption and reel_script omit that Sharan, Gokul and Leelavathi are associates of the group rather than arrested, which is stated correctly as 'தேடப்படுபவர்கள'.
+  The reel_script says 'மூவர் மீது 10-க்கும் மேற்பட்ட வழக்குகள் நிலுவை' which the article gives for the three together; fine.
+  The reel_script claims the three 'மும்பையில் இருந்து மாத்திரைகளைக் கடத்தி வந்ததாக போலீசார் தெரிவித்தனர்' - supported.
+  The caption's English line 'Chennai 20,000 drug pills seized, 3 arrested' is a translation, not a problem.
+claude rewrite 2 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: The article says the 20,000 pills were seized in Chennai, but the reel_script and caption say the seizure took place in Thiruvallikeni; the article only says the pills were seized in Thiruvallikeni area in one sentence and in a headline sense the location is Chennai, so the place is partly unsupported. The slides_spec location tag also says Thiruvallikeni.
+  fact-check: The reel_script says the 3 arrested were 'said to have planned to sell' the pills to students, but the article states this as the group's plan under the sale network description; the reel_script attributes the plan to 'இவற்றை விற்கத் திட்டமிட்டிருந்ததாக' which is roughly supported, but the caption says 'வழக்கில் ... 3 பேர் கைது' while the article says the group was arrested by Rayapettai unit - consistent.
+  fact-check: The reel_script describes the seized pills' distribution network as 'பெரிய அளவில் நெட்வொர்க் அமைத்து மாத்திரைகளை விற்பனை செய்து வந்ததாக' - supported by the article.
+  fact-check: The reel_script states Santosh is 'கண்ணகிநகரைச் சேர்ந்த' with age 26 - supported. However, the caption and reel_script omit that Sharan, Gokul and Leelavathi are associates of the group rather than arrested, which is stated correctly as 'தேடப்படுபவர்கள'.
+  fact-check: The reel_script says 'மூவர் மீது 10-க்கும் மேற்பட்ட வழக்குகள் நிலுவை' which the article gives for the three together; fine.
+  fact-check: The reel_script claims the three 'மும்பையில் இருந்து மாத்திரைகளைக் கடத்தி வந்ததாக போலீசார் தெரிவித்தனர்' - supported.
+  fact-check: The caption's English line 'Chennai 20,000 drug pills seized, 3 arrested' is a translation, not a problem.
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 65 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('கோடம்பாக்கம் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனா்..ல'); 45 ('கோடம்பாக்கம் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனா்..ல'); 48 ('இதில், சைக்கிளில் இருந்து கீழே விழுந்து பலத்த காயமடைந்த வேணு'); 68 ('இதில், சைக்கிளில் இருந்து கீழே விழுந்து பலத்த காயமடைந்த வேணு'); 29 ('அண்ணா நகா் போக்குவரத்து புலனாய்வு பிரிவு போலீஸாா் வழக்குப் ப'); 3 ('அண்ணா நகா் போக்குவரத்து புலனாய்வு பிரிவு போலீஸாா் வழக்குப் ப')
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0504","first":"RN-747"}
-posting job started at once
-real photo step skipped for 'Gold paste worth Rs 1.8 crore smuggled b': real photos switched off
-writing [N]: எண்ணூரில் இளைஞா் குத்திக் கொலை: கொலையாளி காவல் நிலையத்தில் ச
+  reel_script has 78 words; need 82-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script writes ages as newspaper shorthand (நிலத்திலும், 2,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 1 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 10 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந'); 66 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந'); 52 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந'); 505 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('ரூ.37 1/2 லட்சம் 2 கணக்குகளுக்கு மாற்றப்பட்ட விவகாரத்தில் தொ'); 2 ('ரூ.37 1/2 லட்சம் 2 கணக்குகளுக்கு மாற்றப்பட்ட விவகாரத்தில் தொ'); 1 ('.இந்த மோசடியில் ரூ.37 1/2 லட்சம் 2 கணக்குகளுக்கு மாற்றப்பட்ட'); 2 ('.இந்த மோசடியில் ரூ.37 1/2 லட்சம் 2 கணக்குகளுக்கு மாற்றப்பட்ட')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('அவர்கள் மும்பைக்கு விமானத்தில் சென்று, ரெயிலில் கடத்தி வந்த '); 12 ('ஏற்கனவே 12 லட்சத்திற்கு மேற்பட்ட போதை மாத்திரைகள் கடந்த 1 வர'); 1 ('ஏற்கனவே 12 லட்சத்திற்கு மேற்பட்ட போதை மாத்திரைகள் கடந்த 1 வர'); 2 ('சென்னையிலும் 2 லட்சத்திற்கும் மேற்பட்ட போதை மாத்திரைகள் அண்ம')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  slides must have 3 or 4 items
-  reel_script has 57 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('கோடம்பாக்கம் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனா்..ல'); 45 ('கோடம்பாக்கம் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனா்..ல'); 48 ('இதில், சைக்கிளில் இருந்து கீழே விழுந்து பலத்த காயமடைந்த வேணு'); 68 ('இதில், சைக்கிளில் இருந்து கீழே விழுந்து பலத்த காயமடைந்த வேணு'); 29 ('அண்ணா நகா் போக்குவரத்து புலனாய்வு பிரிவு போலீஸாா் வழக்குப் ப'); 3 ('அண்ணா நகா் போக்குவரத்து புலனாய்வு பிரிவு போலீஸாா் வழக்குப் ப')
+  numbers not found in the article: 2928398, 3079055, 4960202, 6652505
+  caption copies the article word for word (15 words in a row, 10% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 1 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 29 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 28 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 398 ('சென்னை, சென்னை பெருங்குடி குப்பை கொட்டும் வளாகம் மற்றும் அதன'); 10 ('இவ்வாறு மீட்டெடுக்கப்பட்ட நிலத்தில் முதற்கட்டமாக 10 ஆயிரம் ந')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script copies the article word for word (41 words in a row, 51% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (45 words in a row, 72% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  hl1 (the first headline on screen) must name the place 'புதுச்சேரி', e.g. 'புதுச்சேரி: ...' or 'புதுச்சேரி-இல் ...' - viewers share news of their own area
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Gold paste worth Rs 1.8 crore smuggled b'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0504","first":"RN-748"}
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Elderly woman alone at home in Kodambakk': real photos switched off
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for '20,000 drug pills seized in Chennai, 3 a': real photos switched off
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-images made: 2 for 'Elderly woman alone at home in Kodambakk'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0504","first":"RN-749"}
-real photo step skipped for 'Youth stabbed to death in Ennore tsunami': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '20,000 drug pills seized in Chennai, 3 a'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0903","first":"RN-751"}
+posting job started at once
+real photo step skipped for '5000 saplings planted at Perungudi waste': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Youth stabbed to death in Ennore tsunami'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0504","first":"RN-750"}
+images made: 2 for '5000 saplings planted at Perungudi waste'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0904","first":"RN-752"}
+real photo step skipped for 'Puducherry dental college Rs 8.84 crore ': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Puducherry dental college Rs 8.84 crore '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0904","first":"RN-753"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/18/%E0%AE%8E%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AF%82%E0%AE%B0%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%87%E0%AE%B3%E0%AF%88%E0%AE%9E%E0%AE%BE%E0%AF%8D-%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D-%E0%AE%95%E0%AF%8A%E0%AE%B2%E0%AF%88-%E0%AE%95%E0%AF%8A%E0%AE%B2%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B3%E0%AE%BF-%E0%AE%95%E0%AE%BE%E0%AE%B5%E0%AE%B2%E0%AF%8D-%E0%AE%A8%E0%AE%BF%E0%AE%B2%E0%AF%88%E0%AE%AF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%9A%E0%AE%B0%E0%AE%A3%E0%AF%8D
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/18/elderly-woman-home-alone-has-her-throat-slit-jewelry-stolen
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/urea-abuse-115-tons-seized/4407648
-manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/18/gold-paste-worth-rs-18-crore-smuggled-via-flight-seized
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/atm-robbery-attempt-asami-trapped-by-police-after-stealing-bike-running-out-of-petrol/4407427
-candidate filter: collected=5
-to write: 5 Chennai district candidates (max 5 stories)
-round: top 5 of 5 candidates
-candidates waiting: 5 Chennai; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
-NOT filed (N) ஏ.டி.எம்.,மில் கொள்ளை முயற்சி: பைக்கை திருடி பெட்ர: stale: price news from 18 Dec, not today
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
+manual link added: https://www.dailythanthi.com/news/tamilnadu/20000-narcotic-pills-seized-in-chennai-3-arrested
+manual link added: https://www.maalaimalar.com/news/puducherry/rs-8-84-crore-fraud-at-dental-college-bail-granted-to-film-producer-ravindran
+manual link added: https://www.dailythanthi.com/news/tamilnadu/5000-saplings-were-planted-at-the-perungudi-dump-site
+candidate filter: collected=3
+to write: 3 Chennai district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Chennai; time left 79 min
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/5000-saplings-we
+try (N) manual=True: https://www.maalaimalar.com/news/puducherry/rs-8-84-crore-fr
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/20000-narcotic-p
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-candidate loop ended: left 0, tried={'N': 5}, done={'N': 4}, time left 78 min
-filed: 4 Chennai district stories (target 5), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":0} 
-stories: 4
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
