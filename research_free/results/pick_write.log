@@ -1,14 +1,6 @@
-writing [N]: கஞ்சா வியாபாரியை கொலை செய்ய முயற்சி: ஐந்து பேர் கும்பலுக்கு 
-writing [N]: ரூ.10,000 கள்ள நோட்டுகளை மாற்ற முயன்ற பீஹார் வாலிபர்கள் கைது
+writing [N]: வடமாநில தொழிலாளர்கள் மீது தாக்குதல் கல்லூரி மாணவர்கள் இருவர்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -24,127 +16,128 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+writing [N]: 33 பேரிடம் ரூ.48.61 லட்சம் மோசடி: ஏலச்சீட்டு நடத்திய தம்பதி 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: முன்விரோத கொலை வழக்கில் மூவருக்கு ஆயுள் தண்டனை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has numbers without their meaning (200); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('தரமணி: தரமணியில், 10 ஆயிரம் ரூபாய் கள்ள நோட்டுகளை கொடுத்து, '); 10 ('இன்று காலை அவரது கடைக்கு வந்த இரண்டு பேர், 10 ஆயிரம் ரூபாய் '); 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4410448 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 18 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+  slide 3 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 318, ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 10 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 4410977 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 44 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 1 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc')
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('தரமணி: தரமணியில், 10 ஆயிரம் ரூபாய் கள்ள நோட்டுகளை கொடுத்து, '); 10 ('இன்று காலை அவரது கடைக்கு வந்த இரண்டு பேர், 10 ஆயிரம் ரூபாய் ')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35, ('சென்னை: முன்விரோதம் காரணமாக, ஓட்டேரி நபரை வெட்டிக் கொலை செய்'); 318, ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 10 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 4410977 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 44 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc')
 ok anthropic/claude-haiku-5-5
-claude answer not JSON (Expecting ',' delimiter: line 1 column 4129 (char 4128)); stop_reason=end_turn blocks=['text'] usage={'input_tokens': 2062, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 13632, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2932, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'} head='{"tamil_headline": "தரமணியில் ரூ.10,000 கள்ள நோட்டுகளுடன் இருவர் கைது", "english_headline": "Two Bihar men arrested in Taramani for trying to exchange Rs 10,000 in fake notes via GPay", "category": "C'
-claude rewrite failed: Expecting ',' delimiter: line 1 column 4129 (char 4128)
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has numbers without their meaning (17); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 43, ('மேற்கு வங்க மாநிலத்தைச் சேர்ந்தவர்கள் அப்துல் முஹின், 43, ஷா'); 48, ('மேற்கு வங்க மாநிலத்தைச் சேர்ந்தவர்கள் அப்துல் முஹின், 43, ஷா'); 26 ('மேற்கு வங்க மாநிலத்தைச் சேர்ந்தவர்கள் அப்துல் முஹின், 43, ஷா'); 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4410780 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 318, ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 10 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 4410977 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 44 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc'); 1 ('{'title': 'இதையும் படிங்க', 'maincat': 'மயிலாடுதுறை', 'mainc')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (4s)
-proofread rejected (4 problems)
-  reel_script has numbers without their meaning (200, (45, (33, (22); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption must contain the exact follow line
-  caption has no "📰 முழு விவரம்:" block - put the whole story (every fact) in the caption
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('தரமணி: தரமணியில், 10 ஆயிரம் ரூபாய் கள்ள நோட்டுகளை கொடுத்து, '); 10 ('இன்று காலை அவரது கடைக்கு வந்த இரண்டு பேர், 10 ஆயிரம் ரூபாய் ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok gemini/gemini-3.5-flash (50s)
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (2s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  The headline and caption claim the police cast a 'net' (வலை) over the gang, implying arrest or capture, but the article states the police are still searching for them (தேடி வருகின்றனர்).
-  The reel_script states the incident happened 'yesterday December 21' (நேற்று டிசம்பர் 21ஆம் தேதி), but the article's metadata indicates the publication date is December 20, 2026, making 'yesterday' factually incorrect relative to the article's date.
-attempt 2 groq/qwen/qwen3.8-27b: 2 problems
-  fact-check: The headline and caption claim the police cast a 'net' (வலை) over the gang, implying arrest or capture, but the article states the police are still searching for them (தேடி வருகின்றனர்).
-  fact-check: The reel_script states the incident happened 'yesterday December 21' (நேற்று டிசம்பர் 21ஆம் தேதி), but the article's metadata indicates the publication date is December 20, 2026, making 'yesterday' factually incorrect relative to the article's date.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Two Bihar youths arrested in Taramani fo': real photos switched off
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption copies the article word for word (19 words in a row, 25% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4410780 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Three sentenced to life imprisonment in ': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has numbers without their meaning (17); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 267, ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 4410780 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid''); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'சென்னை', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Three sentenced to life imprisonment in '
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261223-0104","first":"RN-815"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Two college students arrested for attack': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Two Bihar youths arrested in Taramani fo'
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  Reel script says the attack was on 'அவரைக் கொலை செய்ய முயன்றது' - fine, but the caption says 'நேற்று (டிச. 21)' while article says நேற்று (டிச.,21) - consistent; however the reel_script states 'தனது வீட்டின் அருகே நின்றிருந்தபோது' which matches; no issue there.
-  Reel script omits that the victim is an adult; slides and caption describe விஸ்வா as 'கஞ்சா வியாபாரி' (matches article). (Not a problem.)
-  Caption says 'பி.வி. நகரைச் சேர்ந்த' - matches article.
-  Caption describes the attack as 'அவரைத் தாக்க முயன்றது' (attack attempt), while the article says the gang tried to murder him; the reel_script says 'கொலை செய்ய முயன்றது' so the caption's wording 'தாக்க' is a meaning change from 'கொலை'.
-  Slide 'என்ன நடந்தது?' says 'தாக்க முயன்றது' rather than the article's murder attempt, changing the cause/nature of the incident.
-  Slide 'அவர் என்ன' gives victim's age as '23 வயது' under a label implying a different subject; the sentence mixes the arrest and age in a single line and is grammatically unclear ('விஸ்வா, 23 வயது, கஞ்சா விற்றதாக கைது செய்யப்பட்டார்' is acceptable but the slide omits that the arrest was by police in the earlier sentence, mixing two facts).
-  Reel script says 'ஐந்து பேரைப் பிடிக்க' and 'ஐந்து பேரையும் பிடிக்க' - article says they are being sought; no arrest mentioned, so this is consistent.
-  Caption includes an English line 'Chennai attempted murder Pazhavanthangal, five-member gang sought | Chennai news' which is not a Tamil claim but is a non-Tamil claim sentence; footer-like, so not counted.
-claude rewrite 1 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: Reel script says the attack was on 'அவரைக் கொலை செய்ய முயன்றது' - fine, but the caption says 'நேற்று (டிச. 21)' while article says நேற்று (டிச.,21) - consistent; however the reel_script states 'தனது வீட்டின் அருகே நின்றிருந்தபோது' which matches; no issue there.
-  fact-check: Reel script omits that the victim is an adult; slides and caption describe விஸ்வா as 'கஞ்சா வியாபாரி' (matches article). (Not a problem.)
-  fact-check: Caption says 'பி.வி. நகரைச் சேர்ந்த' - matches article.
-  fact-check: Caption describes the attack as 'அவரைத் தாக்க முயன்றது' (attack attempt), while the article says the gang tried to murder him; the reel_script says 'கொலை செய்ய முயன்றது' so the caption's wording 'தாக்க' is a meaning change from 'கொலை'.
-  fact-check: Slide 'என்ன நடந்தது?' says 'தாக்க முயன்றது' rather than the article's murder attempt, changing the cause/nature of the incident.
-  fact-check: Slide 'அவர் என்ன' gives victim's age as '23 வயது' under a label implying a different subject; the sentence mixes the arrest and age in a single line and is grammatically unclear ('விஸ்வா, 23 வயது, கஞ்சா விற்றதாக கைது செய்யப்பட்டார்' is acceptable but the slide omits that the arrest was by police in the earlier sentence, mixing two facts).
-  fact-check: Reel script says 'ஐந்து பேரைப் பிடிக்க' and 'ஐந்து பேரையும் பிடிக்க' - article says they are being sought; no arrest mentioned, so this is consistent.
-  fact-check: Caption includes an English line 'Chennai attempted murder Pazhavanthangal, five-member gang sought | Chennai news' which is not a Tamil claim but is a non-Tamil claim sentence; footer-like, so not counted.
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261222-2106","first":"RN-813"}
-posting job started at once
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The draft's reel_script says the 33 people paid Rs.48.61 lakh to the couple, but the article's complaint only states the couple owed back money; the phrasing 'ஏலச்சீட்டில் சேர்ந்த 33 பேரிடம் பெற்ற பணத்தை திருப்பித் தரவில்லை' is close enough, but the reel_script omits that the complainant herself paid Rs.2 lakh chit amount and the complaint's request to recover money for 33 people.
+  The reel_script and captions state the victim's age as 55 and the complainant Kanakavalli as a 'victim', but the article only identifies her as the complainant; the caption says the 33 people's money was taken 'இன்று' arrested, consistent with article, but the caption's 'பாதிக்கப்பட்டவர்கள் ... புகார் அளித்துள்ளனர்' claims all 33 victims filed complaints, which the article does not state (only one complaint by Kanakavalli).
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script copies the article word for word (15 words in a row, 25% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  fact-check: The draft's reel_script says the 33 people paid Rs.48.61 lakh to the couple, but the article's complaint only states the couple owed back money; the phrasing 'ஏலச்சீட்டில் சேர்ந்த 33 பேரிடம் பெற்ற பணத்தை திருப்பித் தரவில்லை' is close enough, but the reel_script omits that the complainant herself paid Rs.2 lakh chit amount and the complaint's request to recover money for 33 people.
+  fact-check: The reel_script and captions state the victim's age as 55 and the complainant Kanakavalli as a 'victim', but the article only identifies her as the complainant; the caption says the 33 people's money was taken 'இன்று' arrested, consistent with article, but the caption's 'பாதிக்கப்பட்டவர்கள் ... புகார் அளித்துள்ளனர்' claims all 33 victims filed complaints, which the article does not state (only one complaint by Kanakavalli).
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Two college students arrested for attack'
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Five-member gang attempted to murder can': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261223-0105","first":"RN-816"}
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Couple arrested for cheating 33 people o': real photos switched off
+image match: False The photo appears to be an AI-generated or stock illustration rather than a real news photograph of the specific arrest 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Five-member gang attempted to murder can'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261222-2107","first":"RN-814"}
+images made: 2 for 'Couple arrested for cheating 33 people o'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261223-0105","first":"RN-817"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/gang-busted-after-five-men-try-to-kill-ganja-dealer/4410510
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/rs-bihar-youths-trying-to-exchange-10000-counterfeit-notes-arrested/4410546
-candidate filter: collected=2
-to write: 2 Chennai district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Chennai; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/couple-rs-4861-lakh-fraudulently-bid-on-33-people-arrested/4410822
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/two-college-students-attacked-by-north-state-workers-arrested/4410966
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/three-sentenced-to-life-imprisonment-for-premeditated-murder/4410641
+candidate filter: collected=3
+to write: 3 Chennai district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Chennai; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
-filed: 2 Chennai district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
