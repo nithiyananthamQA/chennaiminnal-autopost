@@ -1,9 +1,9 @@
-09:05:27 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-09:05:28 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-09:05:32 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-09:05:36 1 held news to fix: ['RN-839']
+13:07:26 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+13:07:27 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+13:07:30 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+13:07:34 1 held news to fix: ['RN-841']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,23 +20,40 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'பட்டுக்கோட்டை', e.g. 'பட்டுக்கோட்டை: ...' or 'பட்டுக்கோட்டை-இல் ...' - viewers share news of their own area
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  stray Tamil sign 'ா' after 'ி' in «ந்த மிா்ஃப»
+  stray Tamil sign '்' after 'ா' in «்த மிா்ஃபெ»
+  stray Tamil sign 'ா' after 'ி' in « என மிா்ஃப»
+  stray Tamil sign '்' after 'ா' in «என மிா்ஃபெ»
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('4-ஆம் தேதிக்குள் ஆக்கிரமிப்புகளை அப்புறப்படுத்த வேண்டும் என ')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
 claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-09:06:25 RN-839 FIXED - posts with the corrected text: பட்டுக்கோட்டை அருகே விவசாயி தற்கொலை: இழப்பீடு வழங்க உதயநிதி ஸ்டாலின் வலியுறுத்தல
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the 248 families' houses are being stopped from demolition, but article says 248 families live on the land; minor framing but fine. Main issue: reel_script and slides say the High Court ordered removal 'தினமும் பணிகளை மேற்கொண்டு' and 'இதனால்' implies the appeal was caused by the removal work, which is a causal link not stated in the article
+  slides_spec 'எங்கே, யார்?' slide omits the mention that the land is claimed by Mirferos Ali in its own section, which is acceptable; however the slide states 'மறு உத்தரவு வரை எவ்வித நடவடிக்கையும் கூடாது' as an instruction that the article attributes to the judge, which is correct
+  reel_script and caption state the 2023 civil court ruling was 'உரிமையியல் நீதிமன்றம்' and that the High Court and Supreme Court 'உறுதி செய்தன' – article supports this, but the reel_script says 'இதையடுத்து, சென்னை உயர் நீதிமன்றம் தினமும் பணிகளை மேற்கொண்டு' which garbles the article's point that the High Court ordered daily work and removal by Jan 4 into one unclear sentence mixing two facts
+  reel_script says 'ஆக்கிரமிப்புகளை அப்புறப்படுத்த வேண்டும்' and the article's 'அதற்கு அங்கு வசிக்கும் மக்கள் எதிா்ப்புத் தெரிவித்தனா்' (residents protested the removal) is omitted from the reel_script, an important fact missing
+proofread rejected (4 problems)
+  fact-check: reel_script says the 248 families' houses are being stopped from demolition, but article says 248 families live on the land; minor framing but fine. Main issue: reel_script and slides say the High Court ordered removal 'தினமும் பணிகளை மேற்கொண்டு' and 'இதனால்' implies the appeal was caused by the removal work, which is a causal link not stated in the article
+  fact-check: slides_spec 'எங்கே, யார்?' slide omits the mention that the land is claimed by Mirferos Ali in its own section, which is acceptable; however the slide states 'மறு உத்தரவு வரை எவ்வித நடவடிக்கையும் கூடாது' as an instruction that the article attributes to the judge, which is correct
+  fact-check: reel_script and caption state the 2023 civil court ruling was 'உரிமையியல் நீதிமன்றம்' and that the High Court and Supreme Court 'உறுதி செய்தன' – article supports this, but the reel_script says 'இதையடுத்து, சென்னை உயர் நீதிமன்றம் தினமும் பணிகளை மேற்கொண்டு' which garbles the article's point that the High Court ordered daily work and removal by Jan 4 into one unclear sentence mixing two facts
+  fact-check: reel_script says 'ஆக்கிரமிப்புகளை அப்புறப்படுத்த வேண்டும்' and the article's 'அதற்கு அங்கு வசிக்கும் மக்கள் எதிா்ப்புத் தெரிவித்தனா்' (residents protested the removal) is omitted from the reel_script, an important fact missing
+13:08:32 RN-841 FIXED - posts with the corrected text: கொளத்தூர் ஆக்கிரமிப்பு வீடுகளை இடிக்க உச்ச நீதிமன்றம் இடைக்காலத் தடை
