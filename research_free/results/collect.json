@@ -3,21 +3,24 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.hindutamil.in/news/crime/chennai-robber-arrested-at-puducherry-who-involve-50-case-in-tamil-nadu",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/elderly-woman-dies-after-being-hit-by-vehicle/4413447",
-  "candidate filter: collected=2",
-  "to write: 2 Chennai district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Chennai; time left 79 min",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/youth-dies-of-dengue-private-hospital-under-siege/4413564",
+  "manual link added: https://www.dailythanthi.com/news/tamilnadu/christmas-celebrations-traditional-art-performances-bring-a-lively-atmosphere-to-marina-beach",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/bus-driver-killed-in-mishap/4413631",
+  "candidate filter: collected=3",
+  "to write: 3 Chennai district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Chennai; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
-  "try (N) manual=True: https://www.hindutamil.in/news/crime/chennai-robber-arrested",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/christmas-celebr",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
-  "filed: 2 Chennai district stories (target 2), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Chennai district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -27,167 +30,243 @@
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (9s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (10s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (11s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok gemini/gemini-3-flash-preview (18s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "ok groq/openai/gpt-oss-120b (4s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok groq/openai/gpt-oss-120b (2s)",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (0s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok gemini/gemini-3-flash-preview (9s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (3s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok groq/openai/gpt-oss-120b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (0s)",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "திருவல்லிக்கேணியில் அடையாளம் தெரியாத வாகனம் மோதி 80 வயது மூதாட்டி உயிரிழப்பு",
-   "english_headline": "80-year-old woman killed in hit-and-run accident near Triplicane Ice House",
-   "category": "Crime & Safety",
-   "location": "Triplicane, Chennai district",
+   "tamil_headline": "சென்னை கே.கே. நகரில் லாரி மோதி பேருந்து நடத்துநர் பலி",
+   "english_headline": "Bus conductor Vignesh, 30, dies after lorry hits his two-wheeler near Guindy-Velachery road",
+   "category": "Roads & Transport",
+   "location": "Guindy, Chennai district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "விபத்து",
-    "loc": "திருவல்லிக்கேணி, சென்னை",
-    "hl1": "திருவல்லிக்கேணியில் விபத்து: மூதாட்டி",
-    "hl2": "80 வயது மூதாட்டி உயிரிழப்பு",
-    "slides": [
-     {
-      "title": "திருவல்லிக்கேணி",
-      "lines": [
-       "அடையாளம் தெரியாத வாகனம் மோதி <b>80 வயது</b> மூதாட்டி பலி",
-       "நேற்று டிசம்பர் 24ஆம் தேதி காலை விபத்து நடந்தது",
-       "ஐஸ்ஹவுஸ் டாக்டர் பெசன்ட் சாலையில் சம்பவம்"
-      ]
-     },
-     {
-      "title": "யார் இவர்?",
-      "lines": [
-       "அரும்பாக்கம் விநாயகபுரத்தைச் சேர்ந்த <b>கோகிலா (80 வயது)</b>",
-       "பார்த்தசாரதி கோவிலில் தரிசனம் முடித்து திரும்பியுள்ளார்",
-       "வாகனம் மோதிவிட்டு நிற்காமல் தப்பிச் சென்றது"
-      ]
-     },
-     {
-      "title": "நடவடிக்கை",
-      "lines": [
-       "ராயப்பேட்டை அரசு மருத்துவமனையில் அனுமதி",
-       "இன்று மதியம் சிகிச்சை பலனின்றி உயிரிழப்பு",
-       "மயிலாப்பூர் போக்குவரத்து போலீசார் விசாரணை"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "திருவல்லிக்கேணியில் வாகனம் மோதிய விபத்தில் 80 வயது மூதாட்டி உயிரிழந்தார். சென்னை அரும்பாக்கம் விநாயகபுரம் இரண்டாவது தெருவைச் சேர்ந்தவர் 80 வயது கோகிலா. இவர் நேற்று டிசம்பர் 24ஆம் தேதி காலை திருவல்லிக்கேணி பார்த்தசாரதி கோவிலுக்குச் சென்றுள்ளார். தரிசனம் முடித்துவிட்டு ஐஸ்ஹவுஸ் டாக்டர் பெசன்ட் சாலை வழியாக நடந்து சென்றார். அப்போது அடையாளம் தெரியாத வாகனம் ஒன்று கோகிலா மீது மோதிவிட்டு நிற்காமல் சென்றது. இதில் படுகாயமடைந்த மூதாட்டி ராயப்பேட்டை அரசு மருத்துவமனையில் சிகிச்சைக்காக அனுமதிக்கப்பட்டார். அங்கு சிகிச்சை பலனின்றி இன்று டிசம்பர் 25ஆம் தேதி மதியம் அவர் உயிரிழந்தார். இந்த விபத்து குறித்து மயிலாப்பூர் போக்குவரத்து போலீசார் வழக்குப்பதிவு செய்து விசாரணை நடத்தி வருகின்றனர். விபத்தை ஏற்படுத்திவிட்டு தப்பிச் சென்ற வாகனத்தைத் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 திருவல்லிக்கேணியில் அடையாளம் தெரியாத வாகனம் மோதி 80 வயது மூதாட்டி உயிரிழப்பு\n\n📰 முழு விவரம்:\nசென்னை அரும்பாக்கத்தைச் சேர்ந்த கோகிலா (80 வயது) என்பவர் திருவல்லிக்கேணி பார்த்தசாரதி கோவிலில் தரிசனம் முடித்துவிட்டு திரும்பும்போது விபத்தில் சிக்கி உயிரிழந்தார். நேற்று (டிச. 24) காலை ஐஸ்ஹவுஸ் டாக்டர் பெசன்ட் சாலை வழியாக நடந்து சென்றபோது, அடையாளம் தெரியாத வாகனம் அவர் மீது மோதிவிட்டு நிற்காமல் சென்றது. படுகாயமடைந்த அவர் ராயப்பேட்டை அரசு மருத்துவமனையில் அனுமதிக்கப்பட்ட நிலையில், இன்று (டிச. 25) மதியம் சிகிச்சை பலனின்றி உயிரிழந்தார். மயிலாப்பூர் போக்குவரத்து போலீசார் இதுகுறித்து விசாரித்து வருகின்றனர்.\n\n📍 இடம்: டாக்டர் பெசன்ட் சாலை, ஐஸ்ஹவுஸ், திருவல்லிக்கேணி\n🗓️ நாள்: டிசம்பர் 24 (விபத்து), டிசம்பர் 25 (உயிரிழப்பு)\n👮 நடவடிக்கை: மயிலாப்பூர் போக்குவரத்து போலீசார் விசாரணை\n\nChennai Triplicane hit and run accident | 80 year old woman killed in Chennai road accident\n📍 திருவல்லிக்கேணி, சென்னை | 25 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Triplicane #ChennaiNews #சென்னை",
-   "prompts": "A traffic police officer in khaki stands beside an unidentified car that has just struck a pedestrian on the road near the Ice House in Triplicane. The scene is on a typical Chennai city street lined with low‑rise shops and a concrete sidewalk, the Ice House building visible in the background. From behind, a few police officers in khaki watch, one holding a clipboard, while a small crowd of onlookers in sarees and shirts stand at a distance. The vehicle is a dark sedan with its front bumper dented, parked at the curb; the road shows fresh tire marks. It is mid‑morning, bright daylight, clear sky. Shot from eye level with a 35 mm lens, wide enough to capture the street and the Ice House façade. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose‑up of the front bumper of the dark sedan that was involved in the hit‑and‑run, showing a crushed metal panel and a broken headlamp. The damaged area rests on the cracked asphalt of the Ice House road, with faint skid‑mark lines leading away. A yellow police tape is loosely draped over the impact zone, and a police officer’s gloved hand can be seen adjusting the tape. The background shows the textured pavement and a glimpse of the Ice House’s stone wall. The lighting is the same bright morning sun, casting sharp shadows. Camera positioned slightly high, 35 mm, focusing on the vehicle’s damage as the key detail. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/elderly-woman-dies-after-being-hit-by-vehicle/4413447",
-   "published": "2026-12-25T20:16:02+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/110f61d5f37b3ed2.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/c002ef8924aed6a5.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "50க்கும் மேற்பட்ட வழக்குகளில் தொடர்புடைய சென்னை கொள்ளையன் மின்னல் மணி புதுவை போலீசாரால் கைது",
-   "english_headline": "Puducherry police arrest Chennai thief Minnal Mani, linked to 50+ murder and robbery cases, for stealing 30 pavan gold from house",
-   "category": "Crime & Safety",
-   "location": "Mannivakkam, Chennai; Reddiyarpalayam, Puducherry",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "கொள்ளை கைது",
-    "loc": "மண்ணிவாக்கம், சென்னை",
-    "hl1": "மண்ணிவாக்கம் மின்னல் மணி கைது",
-    "hl2": "50 வழக்குகளுக்கு தொடர்பு",
+    "cat": "சாலை விபத்து",
+    "loc": "கிண்டி, சென்னை",
+    "hl1": "கிண்டியில் லாரி மோதி நடத்துநர் பலி",
+    "hl2": "விக்னேஷ், 30 வயது",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "புதுச்சேரி ரெட்டியார்பாளையத்தில் வீட்டில் <b>30 பவுன்</b>",
-       "நவ. 22ஆம் தேதி வீட்டினர் வெளியூர் சென்றிருந்தபோது நடந்தது",
-       "500க்கும் மேற்பட்ட CCTV காட்சிகளை ஆய்வு செய்தனர்"
+       "பின்னால் வந்த லாரி பைக்கில் மோதியது",
+       "பைக்கில் சென்ற விக்னேஷ் கீழே விழுந்தார்",
+       "சம்பவ இடத்திலேயே <b>விக்னேஷ்</b> உயிரிழந்தார்"
       ]
      },
      {
-      "title": "யார் கைது?",
+      "title": "யார் அவர்?",
       "lines": [
-       "சென்னை மண்ணிவாக்கத்தைச் சேர்ந்த மின்னல் மணி (மணிகண்டன்)",
-       "பேருந்தில் வந்து பகலில் வீட்டை நோட்டமிட்டார்",
-       "இரவில் வீட்டை உடைத்து நகை திருடினார்"
+       "கே.கே. நகரைச் சேர்ந்த <b>30 வயது</b> விக்னேஷ்",
+       "சென்னை மாநகர பேருந்து நடத்துநர்",
+       "பணி முடித்து வீட்டுக்கு சென்றபோது விபத்து"
       ]
      },
      {
-      "title": "பறிமுதல்",
+      "title": "போலீஸ் தேடல்",
       "lines": [
-       "<b>14 பவுன்</b> தங்க கட்டிகள் பறிமுதல்",
-       "<b>ரூ.1.2 லட்சம்</b> ரொக்கம் பறிமுதல்",
-       "தமிழக பகுதியில் சுமார் <b>50 கொலை, கொள்ளை</b> வழக்குகளில்"
+       "ஹால்டா வேளச்சேரி பிரதான சாலை அருகே நடந்தது",
+       "லாரி ஓட்டுநரை போலீசார் தேடி வருகின்றனர்",
+       "அடையாறு போக்குவரத்து புலனாய்வு போலீசார் விசாரணை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "மண்ணிவாக்கத்தைச் சேர்ந்த மின்னல் மணி என்ற மணிகண்டன் கைது. 48 வயது மணிகண்டன் 50க்கும் மேற்பட்ட கொலை, கொள்ளை வழக்குகளில் தொடர்புடையவர். புதுச்சேரி ரெட்டியார்பாளையத்தில் ஓய்வு பெற்ற மில் ஊழியர் வீர ராகவன் வீட்டில் 30 பவுன் நகை திருடப்பட்டது. வீர ராகவன், அவரது மனைவி மல்லிகா ஆகியோர் நவம்பர் 22ஆம் தேதி சென்னை விமான நிலையத்துக்குச் சென்றிருந்தனர். மறுநாள் காலை வீடு திரும்பியபோது கதவும் பீரோவும் உடைக்கப்பட்டிருந்தது தெரியவந்தது. ரெட்டியார்பாளையம் போலீசார் வழக்குப் பதிவு செய்து சிறப்புத் தனிப்படை அமைத்தனர். 500க்கும் மேற்பட்ட சிசிடிவி காட்சிகளை ஆய்வு செய்து மணிகண்டனை கைது செய்தனர். அவர் சென்னையில் இருந்து பேருந்தில் வந்து பகலில் வீட்டை நோட்டமிட்டு, இரவில் வீட்டை உடைத்து நகைகளைத் திருடியது விசாரணையில் தெரிய வந்தது. அவரிடமிருந்து 14 பவுன் தங்கக் கட்டிகளும் ரூ.1.2 லட்சம் ரொக்கமும் பறிமுதல் செய்யப்பட்டன. தமிழக பகுதியில் சுமார் 50 கொலை, கொள்ளை வழக்குகளில் அவர் ஈடுபட்டிருப்பது விசாரணையில் தெரியவந்துள்ளது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 மண்ணிவாக்கம், சென்னை: 50க்கும் மேற்பட்ட வழக்குகளில் தொடர்புடைய மின்னல் மணி கைது\n\n📰 முழு விவரம்:\nசென்னை மண்ணிவாக்கத்தைச் சேர்ந்த மின்னல் மணி என்ற மணிகண்டன் (48 வயது), புதுச்சேரி ரெட்டியார்பாளையத்தில் வீட்டில் 30 பவுன் நகை திருடிய வழக்கில் கைது செய்யப்பட்டார். ஓய்வு பெற்ற மில் ஊழியர் வீர ராகவன் (76 வயது) குடும்பத்தினர் கனடாவில் இருந்து வந்த விருந்தினரை வழியனுப்ப நவ. 22ஆம் தேதி சென்னை விமான நிலையம் சென்றிருந்தனர். மறுநாள் காலை வீடு திரும்பியபோது கதவும் பீரோவும் உடைக்கப்பட்டிருந்தது. 500க்கும் மேற்பட்ட சிசிடிவி காட்சிகளை ஆய்வு செய்து போலீசார் மணிகண்டனைப் பிடித்தனர். அவர் பகலில் வீட்டை நோட்டமிட்டு, இரவில் வீட்டை உடைத்து திருடியது தெரியவந்தது.\n📍 இடம்: ரெட்டியார்பாளையம், புதுச்சேரி (கைது: மண்ணிவாக்கம், சென்னை)\n👮 நடவடிக்கை: 14 பவுன் தங்கக் கட்டிகள், ரூ.1.2 லட்சம் ரொக்கம் பறிமுதல்\nℹ️ தமிழக பகுதியில் சுமார் 50 கொலை, கொள்ளை வழக்குகளில் ஈடுபட்டிருப்பதாக விசாரணையில் தெரியவந்துள்ளது.\n\nPuducherry police arrest Chennai thief linked to 50+ cases | Chennai news\n📍 மண்ணிவாக்கம், சென்னை | 25 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Mannivakkam #குற்றம் #ChennaiNews",
-   "prompts": "A Puducherry police team in khaki stands behind a wooden table in a police station room in Reddiyarpalayam, where 14 gold bars and bundles of Rs 500 notes lie on a white cloth, seized from a thief arrested in a house theft case. Shot from behind the officers, who are seen from the shoulders down, the gold bars glint under a tube light as an open cardboard evidence box sits beside them. The room has plain cream walls, a wall calendar, a fan and a tall steel almirah in the background, with a grey steel desk and a few files stacked at the edge. Daylight comes through a barred window, and a few policemen wear khaki shirts and trousers with caps on the table. Camera at eye level, 35 mm, wide enough to show the table, the officers and the room. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a steel almirah in a Puducherry residential house, its double door forced open and the lock hanging broken, with an empty wooden shelf and scattered folded clothes inside. Beside the open door, a bunch of ornate gold-toned jewellery trays lie empty on the floor, and a torn strip of cloth and a crowbar-like iron tool rest on the tiled floor. The wall is painted pale green with a faded floral border, and a small window with grey iron grills lets in soft morning light. The scene is quiet with no people visible, camera slightly high, 35 mm, focused on the broken almirah and the empty shelf. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.hindutamil.in/news/crime/chennai-robber-arrested-at-puducherry-who-involve-50-case-in-tamil-nadu",
-   "published": "2026-12-25T13:38:48Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "சென்னை கிண்டியில் லாரி மோதியதில் பேருந்து நடத்துநர் ஒருவர் உயிரிழந்தார். கே கே நகரைச் சேர்ந்த 30 வயது விக்னேஷ் சென்னை மாநகர பேருந்தில் நடத்துநராகப் பணியாற்றி வந்தார். டிசம்பர் 24ஆம் தேதி இரவு பணி முடித்துவிட்டு இருசக்கர வாகனத்தில் வீட்டுக்குச் சென்று கொண்டிருந்தார். கிண்டி, ஹால்டா வேளச்சேரி பிரதான சாலை அருகே பின்னால் வந்த லாரி அவர் மீது மோதியது. இதில் தடுமாறி கீழே விழுந்த விக்னேஷ் சம்பவ இடத்திலேயே உயிரிழந்தார். விபத்துக்குக் காரணமான லாரி ஓட்டுநரை அடையாறு போக்குவரத்து புலனாய்வு போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கிண்டியில் லாரி மோதி பேருந்து நடத்துநர் விக்னேஷ் பலி\n\n📰 முழு விவரம்:\nகே.கே. நகரைச் சேர்ந்த 30 வயது விக்னேஷ் சென்னை மாநகரப் பேருந்தில் நடத்துநராகப் பணியாற்றி வந்தார். டிசம்பர் 24ஆம் தேதி இரவு பணி முடித்து இருசக்கர வாகனத்தில் வீடு திரும்பிக் கொண்டிருந்தார். கிண்டி, ஹால்டா வேளச்சேரி பிரதான சாலை அருகே பின்னால் வந்த லாரி அவரது வாகனத்தின் மீது மோதியது. நிலைதடுமாறி கீழே விழுந்த அவர் சம்பவ இடத்திலேயே உயிரிழந்தார். லாரி ஓட்டுநரை அடையாறு போக்குவரத்து புலனாய்வு போலீசார் தேடி வருகின்றனர்.\n📍 இடம்: கிண்டி, ஹால்டா வேளச்சேரி பிரதான சாலை அருகே\n🗓️ நாள்: டிசம்பர் 24, 2026 (இரவு)\n👮 நடவடிக்கை: லாரி ஓட்டுநரை போலீசார் தேடி வருகின்றனர்\n\nChennai bus conductor killed by lorry Guindy | Chennai news\n📍 கிண்டி, சென்னை மாவட்டம் | 26 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Guindy #ChennaiNews #சென்னை",
+   "prompts": "A crashed two-wheeler lies on the tarmac of a busy Guindy main road in Chennai at night, its front wheel bent and fuel tank dented after a lorry collided with it from behind. Nearby, a large lorry stands stopped on the road with its hazard lights blinking, and two traffic police in khaki uniforms with a torch stand at a distance, marking the spot. Chennai city traffic is halted: a few two-wheelers, an autorickshaw and a town bus wait in the lane, their headlights glowing against the dark road. Several onlookers in shirts and trousers stand far back on the footpath, seen from behind. The scene is lit by orange sodium street lamps and vehicle headlights, under a dark night sky. Camera at eye level, 35 mm, wide enough to show the road, the lorry and the crashed two-wheeler together. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the damaged two-wheeler on the wet tarmac of the Guindy road at night, showing its bent front wheel, cracked headlight casing and scattered debris around it. A single black helmet lies on the road beside the bike. Behind, slightly out of focus, a police torch beam sweeps across the road and the rear of a stopped lorry. Orange street light falls on the asphalt, with the reflection of headlights on the road surface. Camera low and close, 50 mm, focusing on the bike and helmet, with the blurred police figures and lorry in the background. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/bus-driver-killed-in-mishap/4413631",
+   "published": "2026-12-25T23:16:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: Date mismatch: The article states the accident happened on 'the night before yesterday' (நேற்று முன்தினம்) relative to the publication date (Dec 24, 2026), which implies Dec 22, 2026. The draft incorrectly claims it happened on Dec 24, 2026.",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/e9db0472c310d3c0.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/7a5479d908d3daea.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/ca3e44db38d3bc4a.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/8d89599b3ff994cc.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "மெரினாவில் கிறிஸ்துமஸ் கலை நிகழ்ச்சிகள்: நாட்டுப்புறக் கலைஞர்கள் அசத்தல்",
+   "english_headline": "Traditional folk art performances light up Marina beach on Christmas",
+   "category": "Temples & Events",
+   "location": "Marina Blue Flag beach, Chennai city, Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கலை நிகழ்ச்சி",
+    "loc": "மெரினா, சென்னை",
+    "hl1": "மெரினாவில் கிறிஸ்துமஸ் கலை விழா",
+    "hl2": "பொதுமக்கள் ஆர்வமுடன் பார்வை",
+    "slides": [
+     {
+      "title": "எங்கே நடந்தது?",
+      "lines": [
+       "மெரினா நீலக்கொடி கடற்கரை பகுதி-2",
+       "விவேகானந்தர் இல்லம் எதிரில்",
+       "சென்னை மாநகராட்சி ஏற்பாடு"
+      ]
+     },
+     {
+      "title": "என்ன நிகழ்ச்சி?",
+      "lines": [
+       "நாட்டுப்புறப் பாடல், பறை இசை",
+       "மல்லர் கம்பம், கரகாட்டம், ஒயிலாட்டம்",
+       "பொய்க்கால் குதிரை, மயிலாட்டம்"
+      ]
+     },
+     {
+      "title": "பொதுமக்கள் பார்வை",
+      "lines": [
+       "ஏராளமான பொதுமக்கள் பார்வையிட்டனர்",
+       "ஒவ்வொரு ஞாயிற்றுக்கிழமையும் நிகழ்ச்சிகள் நடைபெறும்",
+       "தமிழ்நாட்டின் பல பகுதி கலைஞர்கள் பங்கேற்பு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "மெரினா கடற்கரையில் கிறிஸ்துமஸ் பண்டிகையை முன்னிட்டு பாரம்பரிய கலை நிகழ்ச்சிகள் நடைபெற்றன. சென்னை மாநகராட்சியின் சார்பில் மெரினா நீலக்கொடி கடற்கரை பகுதி-2 பகுதியில், விவேகானந்தர் இல்லம் எதிரில் இந்த நிகழ்ச்சிகள் நடத்தப்பட்டன. நாட்டுப்புறப் பாடல், பறை இசை, மல்லர் கம்பம், கரகாட்டம், ஒயிலாட்டம், பொய்க்கால் குதிரை ஆட்டம், மயிலாட்டம் உள்ளிட்ட கலைகள் அரங்கேறின. ஏராளமான பொதுமக்கள் நிகழ்ச்சிகளைப் பார்வையிட்டு ரசித்தனர். தமிழ்நாட்டின் பாரம்பரியக் கலைகளை மக்களிடம் கொண்டு செல்லும் நோக்கில் இந்த நிகழ்ச்சிகள் நடத்தப்படுகின்றன. கலைஞர்களுக்கு ஆதரவளித்து ஊக்கப்படுத்தும் வகையிலும் இவை ஏற்பாடு செய்யப்படுகின்றன. ஒவ்வொரு ஞாயிற்றுக்கிழமையும் இதுபோன்ற கலை நிகழ்ச்சிகள் சிறப்பாக நடத்தப்பட்டு வருகின்றன. தமிழ்நாட்டின் பல பகுதிகளைச் சேர்ந்த நாட்டுப்புறக் கலைஞர்கள் இதில் பங்கேற்கின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🎄 மெரினாவில் கிறிஸ்துமஸ் கலை விழா: பாரம்பரிய நிகழ்ச்சிகளை ரசித்த மக்கள்\n\n📰 முழு விவரம்:\nகிறிஸ்துமஸ் பண்டிகையை முன்னிட்டு, சென்னை மாநகராட்சியின் சார்பில் மெரினா நீலக்கொடி கடற்கரை பகுதி-2ல் (விவேகானந்தர் இல்லம் எதிரில்) பாரம்பரிய கலை நிகழ்ச்சிகள் நடைபெற்றன.\nநாட்டுப்புறப் பாடல், பறை இசை, மல்லர் கம்பம், கரகாட்டம், ஒயிலாட்டம், பொய்க்கால் குதிரை ஆட்டம், மயிலாட்டம் உள்ளிட்ட கலைகள் அரங்கேறின.\nஏராளமான பொதுமக்கள் நிகழ்ச்சிகளைப் பார்வையிட்டு ரசித்தனர்.\nஒவ்வொரு ஞாயிற்றுக்கிழமையும் இதுபோன்ற நிகழ்ச்சிகள் நடைபெற்று வருகின்றன.\n\n📍 இடம்: மெரினா நீலக்கொடி கடற்கரை பகுதி-2, விவேகானந்தர் இல்லம் எதிரில்\n🏛️ ஏற்பாடு: பெருநகர சென்னை மாநகராட்சி\n\nChennai Marina Christmas folk art show | Chennai news\n📍 மெரினா, சென்னை மாவட்டம்\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Marina #ChennaiNews #சென்னை",
+   "prompts": "A group of Tamil folk artists in colourful traditional costumes perform on the sand at Marina beach in Chennai, with a wide crowd of Christmas-day spectators sitting and standing in front of them. Behind the performers the Bay of Bengal stretches under a bright daytime sky. In the centre a dancer balances brass pots on his head during karagattam, while drummers beat large paarai drums and a man on a tall wooden pole performs mallar kambam acrobatics. Spectators are seen from behind, some with children on their shoulders, many holding phones. Shot at eye level, 35 mm, wide enough to show the sandy performance ring, the sea and the crowd. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a pair of traditional wooden poikkal kuthirai (horse-shaped frame) and a painted mayil (peacock) costume lying on the sand beside a row of brass pots and paarai drums at Marina beach in Chennai. Behind them, out of focus, spectators sit on the sand watching a folk performance in daylight. Sea breeze and bright sunlight, soft sand grain visible in the foreground. Shot at low angle, 50 mm, shallow depth of field to isolate the costumes and drums against the blurred crowd and the blue sea. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/tamilnadu/christmas-celebrations-traditional-art-performances-bring-a-lively-atmosphere-to-marina-beach",
+   "published": "2026-12-25T16:02:38Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/5e1ab69b7de9d0f4.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/fe83461244851aaa.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "டெங்கு காய்ச்சலால் 18 வயது வாலிபர் உயிரிழப்பு; தனியார் மருத்துவமனை முற்றுகை",
+   "english_headline": "18-year-old dies of dengue; family and relatives lay siege to private hospital in Thirumullaivoyal",
+   "category": "Health",
+   "location": "Thirumullaivoyal, Porur, Avadi, Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "டெங்கு",
+    "loc": "திருமுல்லைவாயல், சென்னை",
+    "hl1": "டெங்குவால் 18 வயது வாலிபர் உயிரிழப்பு",
+    "hl2": "தனியார் மருத்துவமனை முற்றுகை",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "டெங்கு காய்ச்சலுக்கு லோகேஷ், <b>18</b> வயது வாலிபர் உயிரிழந்தார்",
+       "ஆவடி அடுத்த பொத்தூரைச் சேர்ந்தவர் லோகேஷ்",
+       "திருமுல்லைவாயலில் உள்ள தனியார் மருத்துவமனையில் சிகிச்சை"
+      ]
+     },
+     {
+      "title": "எப்படி நடந்தது?",
+      "lines": [
+       "கடந்த <b>21</b>ஆம் தேதி மருத்துவமனையில் அனுமதி",
+       "சிகிச்சையில் உடல்நிலை முன்னேற்றம் இல்லை என கூறப்படுகிறது",
+       "போரூர் தனியார் மருத்துவமனைக்கு மாற்றம்"
+      ]
+     },
+     {
+      "title": "போராட்டம்",
+      "lines": [
+       "போரூரில் சில மணி நேரங்களில் லோகேஷ் உயிரிழப்பு",
+       "முறையான சிகிச்சை இல்லை என பெற்றோர், உறவினர்கள் குற்றச்சாட்டு",
+       "ஸ்டெட்போர்டு மருத்துவமனை முற்றுகை; போலீசார் பேச்சுவார்த்தை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "டெங்கு காய்ச்சலுக்கு 18 வயது வாலிபர் லோகேஷ் உயிரிழந்தார். ஆவடி அடுத்த பொத்தூரைச் சேர்ந்த லட்சுமணன், சரிதா தம்பதியின் மகன் லோகேஷ். கடந்த 21ஆம் தேதி திருமுல்லைவாயலில் உள்ள ஸ்டெட்போர்டு தனியார் மருத்துவமனையில் அனுமதிக்கப்பட்டார். அங்கு அளிக்கப்பட்ட சிகிச்சையில் உடல்நிலையில் முன்னேற்றம் இல்லை என கூறப்படுகிறது. இதையடுத்து போரூரில் உள்ள தனியார் மருத்துவமனைக்கு மாற்றப்பட்டார். அங்கு சென்ற சில மணி நேரங்களில் அவர் உயிரிழந்தார். முறையான சிகிச்சை அளிக்கப்படவில்லை என குற்றம் சாட்டி, பெற்றோர் மற்றும் உறவினர்கள் நேற்று ஸ்டெட்போர்டு மருத்துவமனையை முற்றுகையிட்டு போராட்டத்தில் ஈடுபட்டனர். தகவல் அறிந்து வந்த திருமுல்லைவாயல் போலீசார் அவர்களிடம் பேச்சுவார்த்தை நடத்தினர். உரிய நடவடிக்கை எடுப்பதாக போலீசார் உறுதியளித்ததையடுத்து, அவர்கள் கலைந்து சென்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 டெங்குவால் 18 வயது வாலிபர் உயிரிழப்பு; தனியார் மருத்துவமனை முற்றுகை\n\n📰 முழு விவரம்:\nடெங்கு காய்ச்சலால் பாதிக்கப்பட்ட பொத்தூரைச் சேர்ந்த லோகேஷ் (18 வயது), உயிரிழந்தார். கடந்த 21ஆம் தேதி திருமுல்லைவாயலில் உள்ள ஸ்டெட்போர்டு தனியார் மருத்துவமனையில் அனுமதிக்கப்பட்டார். சிகிச்சையில் முன்னேற்றம் இல்லாததால் போரூர் தனியார் மருத்துவமனைக்கு மாற்றப்பட்டார். அங்கு சில மணி நேரங்களில் உயிரிழந்தார்.\nமுறையான சிகிச்சை அளிக்கப்படவில்லை என குற்றம் சாட்டி பெற்றோர், உறவினர்கள் நேற்று ஸ்டெட்போர்டு மருத்துவமனையை முற்றுகையிட்டு போராட்டம் நடத்தினர். போலீசார் விசாரித்து உரிய நடவடிக்கை எடுப்பதாக உறுதியளித்ததையடுத்து அவர்கள் கலைந்து சென்றனர்.\n📍 இடம்: திருமுல்லைவாயல், சென்னை மாவட்டம்\n👮 நடவடிக்கை: திருமுல்லைவாயல் போலீசார் விசாரணை\n\nChennai dengue death, hospital protest | Chennai news\n📍 திருமுல்லைவாயல், சென்னை மாவட்டம் | 26 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Thirumullaivoyal #ChennaiNews #சென்னை",
+   "prompts": "A crowd of relatives and grieving parents gathers in front of a private hospital entrance in Thirumullaivoyal, Chennai, as a protest siege unfolds. Seen from a distance and slightly from behind, a group of about a dozen men and women in plain cotton shirts, sarees and salwar stand close together on the road outside the hospital gate, some with hands raised in protest and others with their heads bowed in grief. A few Tamil Nadu police constables in khaki uniform stand at the edge of the crowd, talking with the protesters. The hospital is a multi-storey concrete building with a plain glass entrance and a simple roadside boundary wall; a two-wheeler and a parked autorickshaw sit at the curb. The scene is set in the afternoon under bright daylight with a pale sky. Camera at eye level, 35 mm lens, wide enough to show the hospital facade, the gate and the crowd, with no readable signboards. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of the hospital gate and the roadside barrier where protesters have gathered, showing the lower part of a plain steel gate and a concrete boundary wall in Thirumullaivoyal, Chennai. A few pairs of feet in worn sandals and plain trousers stand on the tarmac, and a police constable's khaki-clad boots are visible at the edge of the frame. A small bundle of folded plastic chairs and a discarded cloth bag rest near the wall, suggesting the long wait of the family outside. The gate's paint is faded and there is a damp patch on the road from earlier rain. Daylight falls from the side, casting soft shadows across the pavement. Camera low and close, 50 mm lens, no faces shown and no readable text anywhere in the frame. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/youth-dies-of-dengue-private-hospital-under-siege/4413564",
+   "published": "2026-12-25T21:42:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'திருமுல்லைவாயல்', e.g. 'திருமுல்லைவாயல்: ...' or 'திருமுல்லைவாயல்-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/984d5161d9f92d40.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261225/d106e791337375a4.jpg"
    ]
   }
  ]
