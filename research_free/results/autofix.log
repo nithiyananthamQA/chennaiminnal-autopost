@@ -1,4 +1,74 @@
-21:07:23 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-21:07:24 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-21:07:27 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-21:07:32 0 held news to fix: []
+01:09:32 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+01:09:33 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+01:09:36 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+01:09:43 2 held news to fix: ['RN-901', 'RN-903']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  numbers not found in the article: 39575
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'விக்கிரவாண்டி' and the news itself, e.g. 'விக்கிரவாண்டி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4412804 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 441280420261226050933 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 08 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')
+  day word wrong: the draft says நாளை, written from the paper of 27 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  numbers not found in the article: 39575
+  caption copies the article word for word (15 words in a row, 15% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4412804 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 441280420261226050933 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 08 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  numbers not found in the article: 39575
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('கடந்த 25ம் தேதி முதல் நேற்று 27ம் தேதி வரை 3 நாட்கள் கிறிஸ்த'); 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4412804 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 441280420261226050933 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')
+  day word wrong: the draft says நாளை, written from the paper of 27 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (3s)
+proofread by groq/qwen/qwen3.8-27b: 2 problems
+01:10:19 RN-901 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - numbers not found in the article: 39575
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 9 problems
+  reel_script copies the article word for word (15 words in a row, 28% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  stray Tamil sign 'ா' after 'ு' in «கள் துா்கா»
+  stray Tamil sign '்' after 'ா' in «ள் துா்காப»
+  stray Tamil sign 'ா' after 'ு' in «கள் துா்கா»
+  stray Tamil sign '்' after 'ா' in «ள் துா்காப»
+  stray Tamil sign 'ா' after 'ு' in «டி: துா்கா»
+  stray Tamil sign '்' after 'ா' in «ி: துா்காப»
+  stray Tamil sign 'ா' after 'ு' in «ர்: துா்கா»
+  stray Tamil sign '்' after 'ா' in «்: துா்காப»
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script copies the article word for word (30 words in a row, 37% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (15 words in a row, 34% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script copies the article word for word (24 words in a row, 29% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+01:11:09 RN-903 FIXED - posts with the corrected text: அடையாறு மேம்பாலம் அருகே நாளை (டிசம்பர் 29) போக்குவரத்து மாற்றம்
