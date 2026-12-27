@@ -3,16 +3,16 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/red-warning-lines-on-the-tambaram-maduravoyal-bypass-road-do-you-know-why",
-  "manual link added: https://www.hindutamil.in/news/education/modern-digital-music-training-center-at-vivekananda-college-mylapore-ilaiyaraaja-to-inaugurate-it-on-jan-8th",
-  "manual link added: https://www.dinakaran.com/news/ravana_rule_head_jayakumar_attack/amp",
+  "manual link added: https://www.hindutamil.in/news/art/sandeep-narayan-showers-a-rain-of-melodies-music-concert",
+  "manual link added: https://www.maalaimalar.com/news/tamilnadu/court-orders-american-prisoner-to-be-lodged-in-puzhal-prison",
+  "manual link added: https://www.polimernews.com/districtnews/temporary-bridge-near-pandian-salai-in-neelankarai-chennai-12952957",
   "candidate filter: collected=3",
   "to write: 3 Chennai district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Chennai; time left 79 min",
-  "try (N) manual=True: https://www.dinakaran.com/news/ravana_rule_head_jayakumar_at",
-  "try (N) manual=True: https://www.hindutamil.in/news/education/modern-digital-musi",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/red-warning-line",
+  "try (N) manual=True: https://www.polimernews.com/districtnews/temporary-bridge-ne",
+  "try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/court-orders-amer",
+  "try (N) manual=True: https://www.hindutamil.in/news/art/sandeep-narayan-showers-a",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
@@ -25,14 +25,16 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -43,20 +45,26 @@
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok gemini/gemini-3-flash-preview (8s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -64,214 +72,205 @@
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "மயிலாப்பூர் விவேகானந்தா கல்லூரியில் நவீன டிஜிட்டல் இசை பயிற்சி மையம்: ஜன.8-ல் இளையராஜா தொடங்கி வைக்கிறார்",
-   "english_headline": "Modern digital music training centre opens at Vivekananda College, Mylapore; Ilaiyaraaja to inaugurate on 8 Jan",
-   "category": "Education",
-   "location": "Mylapore, Chennai district",
+   "tamil_headline": "சென்னை மியூசிக் அகாடமி இசைவிழாவில் சந்தீப் நாராயணனின் கச்சேரி",
+   "english_headline": "Sandeep Narayanan's concert at the 100th Chennai Music Academy festival",
+   "category": "Temples & Events",
+   "location": "Chennai Music Academy, Chennai city, Chennai district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "கல்வி",
-    "loc": "மயிலாப்பூர், சென்னை",
-    "hl1": "மயிலாப்பூரில் நவீன இசை பயிற்சி மையம்",
-    "hl2": "ஜன.8-ல் இளையராஜா தொடக்கம்",
+    "cat": "இசை நிகழ்ச்சி",
+    "loc": "சென்னை மியூசிக் அகாடமி",
+    "hl1": "சென்னை மியூசிக் அகாடமியில்",
+    "hl2": "100-வது இசைவிழா",
     "slides": [
      {
-      "title": "புதிய மையம்",
+      "title": "எங்கே, எப்போது?",
       "lines": [
-       "மயிலாப்பூர் விவேகானந்தா கல்லூரியில் புதிய இசை மையம்",
-       "<b>நரேந்திரா அகாடமி</b> (நாதம்) டிஜிட்டல் இசைப் பயிற்சி",
-       "ஒலிப்பதிவு, டால்பி அட்மோஸ் கற்றுத்தரப்படும்"
+       "சென்னை மியூசிக் அகாடமியின் <b>100-வது</b> இசைவிழாவில் நிகழ்ச்சி",
+       "பாடகர் சந்தீப் நாராயணனின் இசைக் கச்சேரி"
       ]
      },
      {
-      "title": "தொடக்க விழா",
+      "title": "யார் வாசித்தனர்?",
       "lines": [
-       "இசையமைப்பாளர் இளையராஜா <b>ஜன.8</b>-ல் தொடங்கி வைக்கிறார்",
-       "<b>ஜன.3, 4</b> தேதிகளில் ஸ்டுடியோவைப் பார்வையிடலாம்",
-       "பொதுமக்களுக்கு ஏற்பாடு செய்யப்பட்டுள்ளது"
+       "வயலின்: பி.அனந்தகிருஷ்ணன்",
+       "மிருதங்கம்: எஸ்.ஜே.அர்ஜுன் கணேஷ்",
+       "கஞ்சிரா: பி.சுனில்குமார்"
       ]
      },
      {
-      "title": "படிப்பு விவரம்",
+      "title": "எந்தப் பாடல்கள்?",
       "lines": [
-       "<b>10 மாத</b> சான்றிதழ் படிப்பு",
-       "ஒரு பிரிவுக்கு <b>15 பேர்</b>; காலை, மாலை என இரு பிரிவுகள்",
-       "வகுப்புகள் <b>பிப்ரவரி</b> மாதம் முதல் தொடங்கும்"
+       "ஆரபி ராகத்தில் பாலமுரளிகிருஷ்ணா இயற்றிய கீர்த்தனையுடன்",
+       "ஆண்டாள் திருப்பாவை, தியாகராஜர் கீர்த்தனைகள் பாடப்பட்டன"
       ]
      },
      {
-      "title": "கட்டணம்",
+      "title": "நிறைவு",
       "lines": [
-       "பார்வையற்ற மாணவர்களுக்குப் பயிற்சி முற்றிலும் இலவசம்",
-       "மற்ற மாணவர்களுக்கு <b>ரூ.1 லட்சத்துக்கும்</b> குறைவான கட்டணம்"
+       "தில்லானாவுடன் கச்சேரி நிறைவு",
+       "சந்தீப் நாராயணன் இந்தியா, வெளிநாடுகளிலும் கச்சேரி செய்கிறார்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "மயிலாப்பூரில் நவீன டிஜிட்டல் இசை பயிற்சி மையம் புதிதாகத் தொடங்கப்படுகிறது. இசையமைப்பாளர் இளையராஜா ஜனவரி 8ஆம் தேதி இம்மையத்தைத் தொடங்கி வைக்கிறார். ராமகிருஷ்ணா மிஷன் விவேகானந்தா கல்லூரியில் ‘நரேந்திரா அகாடமி ஆஃப் டிஜிட்டல் ஆடியோ அண்ட் மியூசிக்’ என்ற பெயரில் இம்மையம் அமைகிறது. இதற்கு முன், ஜனவரி 3, 4ஆம் தேதிகளில் பொதுமக்கள் ரெக்கார்டிங் ஸ்டுடியோவையும் ஆய்வகத்தையும் பார்வையிடலாம். இது 10 மாத சான்றிதழ் படிப்பு. டால்பி அட்மோஸ் போன்ற நவீன தொழில்நுட்பங்களை சாமானியர்களும் கற்கும் வகையில் இந்தப் பயிற்சி அமைந்துள்ளது. ஒரு பிரிவுக்கு 15 பேர் வீதம், காலை, மாலை என இரு பிரிவுகளாக வகுப்புகள் நடைபெறும். பார்வையற்ற மாணவர்களுக்கென ஒரு பிரிவு முழுமையாக ஒதுக்கப்பட்டு, அவர்களுக்குப் பயிற்சி முற்றிலும் இலவசம். மற்ற மாணவர்களுக்கு ரூ.1 லட்சத்துக்கும் குறைவான கட்டணம் நிர்ணயிக்கப்பட்டுள்ளது. வகுப்புகள் பிப்ரவரி மாதம் முதல் தொடங்கும். இறுதி 2 மாதங்களில் சிறப்புப் பயிற்சியும், வேலைவாய்ப்புக்கு உதவும் ஷோரீல் தயாரிப்பும் வழங்கப்படும். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🎵 மயிலாப்பூரில் நவீன டிஜிட்டல் இசை பயிற்சி மையம்: ஜன.8-ல் இளையராஜா தொடக்கம்\n\n📰 முழு விவரம்:\nமயிலாப்பூர் ராமகிருஷ்ணா மிஷன் விவேகானந்தா கல்லூரியில் ‘நரேந்திரா அகாடமி ஆஃப் டிஜிட்டல் ஆடியோ அண்ட் மியூசிக்’ (நாதம்) என்ற புதிய இசை, ஒலிப்பதிவுப் பயிற்சி மையம் தொடங்கப்படுகிறது.\nஇசையமைப்பாளர் இளையராஜா ஜனவரி 8ஆம் தேதி இம்மையத்தைத் தொடங்கி வைக்கிறார்.\nஜனவரி 3, 4 தேதிகளில் பொதுமக்கள் ரெக்கார்டிங் ஸ்டுடியோவையும் ஆய்வகத்தையும் பார்வையிடலாம்.\n10 மாத சான்றிதழ் படிப்பு; ஒரு பிரிவுக்கு 15 பேர் வீதம் காலை, மாலை என இரு பிரிவுகளாக வகுப்புகள் நடைபெறும்.\nபார்வையற்ற மாணவர்களுக்கென ஒரு பிரிவு முற்றிலும் இலவசம். மற்றவர்களுக்கு ரூ.1 லட்சத்துக்கும் குறைவான கட்டணம்.\nவகுப்புகள் பிப்ரவரி மாதம் முதல் தொடங்கும்.\n\nℹ️ மக்கள் கவனத்திற்கு: இறுதி 2 மாதங்களில் சிறப்புப் பயிற்சியும், வேலைவாய்ப்புக்கு உதவும் ஷோரீல் தயாரிப்பும் வழங்கப்படும்.\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nMylapore digital music training centre, Chennai | Chennai news\n📍 மயிலாப்பூர், சென்னை மாவட்டம் | 27 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Mylapore #ChennaiNews #சென்னை",
-   "prompts": "A group of visiting students and members of the public stand in a professional sound recording studio at Vivekananda College in Mylapore, Chennai, as a new digital audio training centre opens. Seen from behind at eye level, the room has acoustic foam panels on the walls, a large mixing console with rows of faders, studio monitor speakers on stands and a pair of microphones on boom arms. A few visitors in cotton shirts, salwar and sarees look toward the equipment while one young man in a shirt holds headphones, the bright daylight from a window falling across the wooden floor. A banner-free, calm atmosphere with a Tamil Nadu college corridor visible outside the door. Shot wide enough to show the room and the equipment, 35 mm, slightly high angle, natural daylight, early January morning. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a professional recording studio mixing console in a Mylapore college sound lab, its rows of faders, rotary knobs and small LED level meters lit softly in a dim studio room, with a pair of over-ear studio headphones resting on the desk beside a score sheet and a keyboard. In the blurred background, a student seen from behind sits at a chair near the glass window of the recording booth. Clean, focused, shallow depth of field, 35 mm macro-style shot, eye level, soft daylight mixed with studio lamp glow, a quiet and modern educational atmosphere. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.hindutamil.in/news/education/modern-digital-music-training-center-at-vivekananda-college-mylapore-ilaiyaraaja-to-inaugurate-it-on-jan-8th",
-   "published": "2026-12-27T03:10:48Z",
+   "reel_script": "சென்னை மியூசிக் அகாடமியின் 100-வது இசைவிழாவில் சந்தீப் நாராயணனின் இசை நிகழ்ச்சி நடைபெற்றது. அவருக்கு வயலினில் பி.அனந்தகிருஷ்ணன், மிருதங்கத்தில் எஸ் ஜே அர்ஜுன் கணேஷ், கஞ்சிராவில் பி.சுனில்குமார் பக்கபலமாக இருந்தனர். ஆரபி ராகத்தில் எம்.பாலமுரளிகிருஷ்ணா இயற்றிய கீர்த்தனையுடன் கச்சேரியைத் தொடங்கினார். முத்துசுவாமி தீட்சிதரின் குந்தளம் ராக க்ருதியையும், தோடி ராகத்தில் ஆண்டாள் திருப்பாவையையும் பாடினார். தியாகராஜ சுவாமியின் பிருந்தாவன சாரங்கா ராக கீர்த்தனை, நாடகுறிஞ்சி ராகத்தில் தியாகராஜர் கீர்த்தனை ஆகியவற்றையும் பாடினார். ராகம் தானம் பல்லவி சுபபந்துவராளி ராகத்தில் அமைந்தது. தனி ஆவர்த்தனத்தில் அர்ஜுன் கணேஷும், சுனில்குமாரும் கச்சேரிக்கு அழகு சேர்த்தனர். டி.பட்டம்மாளின் நாதநாமக்ரியா ராகப் பாடல், கமாஸ் ராக ஜாவளி, ஹம்சானந்தி ராக தில்லானாவுடன் கச்சேரி நிறைவு பெற்றது. தாயார் சுபா நாராயணன், வித்வான் கல்கத்தா கே எஸ் கிருஷ்ணமூர்த்தி, சங்கீதகலாநிதி சஞ்சய் சுப்பிரமணியம் ஆகியோரிடம் இசை பயின்ற சந்தீப், இந்தியா மட்டுமின்றி வெளிநாடுகளிலும் கச்சேரி செய்து வருகிறார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🎵 சென்னை மியூசிக் அகாடமியின் 100-வது இசைவிழாவில் சந்தீப் நாராயணனின் கச்சேரி\n\n📰 முழு விவரம்:\nசென்னை மியூசிக் அகாடமியின் 100-வது இசைவிழாவில் பாடகர் சந்தீப் நாராயணனின் இசை நிகழ்ச்சி நடைபெற்றது. வயலினில் பி.அனந்தகிருஷ்ணன், மிருதங்கத்தில் எஸ்.ஜே.அர்ஜுன் கணேஷ், கஞ்சிராவில் பி.சுனில்குமார் பக்கபலமாக இருந்தனர். ஆரபி ராகத்தில் எம்.பாலமுரளிகிருஷ்ணா இயற்றிய கீர்த்தனையுடன் தொடங்கினார். முத்துசுவாமி தீட்சிதரின் குந்தளம் ராகக் க்ருதி, ஆண்டாள் திருப்பாவை, தியாகராஜ சுவாமியின் பிருந்தாவன சாரங்கா ராகக் கீர்த்தனை, நாடகுறிஞ்சி ராகத்தில் தியாகராஜர் கீர்த்தனை ஆகியவற்றைப் பாடினார். ராகம் தானம் பல்லவி, ராகமாலிகை ஸ்வரங்கள் இடம்பெற்றன. டி.பட்டம்மாளின் நாதநாமக்ரியா ராகப் பாடல், கமாஸ் ராக ஜாவளி, ஹம்சானந்தி ராக தில்லானாவுடன் கச்சேரி நிறைவு பெற்றது. தாயார் சுபா நாராயணன், வித்வான் கல்கத்தா கே.எஸ்.கிருஷ்ணமூர்த்தி, சங்கீதகலாநிதி சஞ்சய் சுப்பிரமணியம் ஆகியோரிடம் இசை பயின்ற சந்தீப், இந்தியா மட்டுமின்றி வெளிநாடுகளிலும் கச்சேரி செய்து வருகிறார்.\n\nSandeep Narayanan concert Chennai Music Academy | Chennai news\n📍 சென்னை மியூசிக் அகாடமி, சென்னை மாவட்டம் | 27 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #சென்னை #இசை",
+   "prompts": "A Carnatic vocalist, Sandeep Narayanan, sits cross-legged on a stage at the 100th music festival of the Chennai Music Academy, singing with his eyes half closed while three accompanists sit beside him: a violinist, a mridangam player and a kanjira player. The place is the Chennai Music Academy auditorium in Chennai city, a plain, high-ceilinged concert hall with warm stage lights and rows of audience members seated in silhouette on wooden chairs. In the foreground, the back of an audience member is visible, and the stage shows a violin, a mridangam drum and a kanjira frame drum on a white floor cloth. The time is evening, lit by stage spotlights, and the atmosphere is calm and festive. Camera: eye level from the back of the hall, 35 mm, wide enough to show the stage, the accompanists and the seated audience. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a traditional mridangam drum and a kanjira drum resting on a white cloth on the concert stage at the Chennai Music Academy, with a violin and a tambura nearby. The warm stage lights fall on the drum skins and wooden shells, with the blurred shape of a seated musician's knees at the edge of the frame. Behind the instruments, the dark outline of the audience can be seen far away in the hall. The time is evening and the light is soft and warm from stage spotlights. Camera: slightly high angle, 35 mm, shallow depth of field focusing on the mridangam and kanjira. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.hindutamil.in/news/art/sandeep-narayan-showers-a-rain-of-melodies-music-concert",
+   "published": "2026-12-27T05:08:11Z",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/6342429b30460ced.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/cc2fb13d5efc8133.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/5544790b82b43626.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/f247a1eed3755ee5.jpg"
    ]
   },
   {
-   "tamil_headline": "தாம்பரம்-மதுரவாயல் பைபாஸ் சாலையில் சிவப்பு நிற எச்சரிக்கை கோடுகள்",
-   "english_headline": "Red warning stripes being painted on Tambaram-Maduravoyal bypass road to curb repeated accidents",
+   "tamil_headline": "சென்னை நீலாங்கரையில் பாண்டியன் சாலை அருகே தற்காலிகப் பாலம் பணி இன்று முடிகிறது",
+   "english_headline": "Temporary bridge near Pandian Road in Neelankarai, Chennai, to open today for two-wheelers and public",
    "category": "Roads & Transport",
-   "location": "Tambaram-Maduravoyal bypass road, Tambaram, Chennai district",
-   "importance": "Medium",
+   "location": "Neelankarai, Chennai, Chennai district",
+   "importance": "High",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலைப் பாதுகாப்பு",
-    "loc": "தாம்பரம், சென்னை",
-    "hl1": "தாம்பரம் பைபாஸ் சாலையில் சிவப்பு",
-    "hl2": "தொடர் விபத்துகளை தடுக்க",
+    "cat": "சாலை பணி",
+    "loc": "நீலாங்கரை, சென்னை",
+    "hl1": "நீலாங்கரையில் தற்காலிகப் பாலம் இன்று",
+    "hl2": "இருசக்கர வாகனங்களுக்கு",
     "slides": [
      {
-      "title": "என்ன நடக்கிறது?",
+      "title": "என்ன பணி?",
       "lines": [
-       "தாம்பரத்தில் இருந்து மதுரவாயல் நோக்கிச் செல்லும் பைபாஸ்",
-       "சாலையில் சிவப்பு நிற எச்சரிக்கை கோடுகள் வரையப்படுகின்றன",
-       "இவை 'ஆப்டிகல் ஸ்பீடு பார்' என அழைக்கப்படுகின்றன"
+       "நீலாங்கரை பாண்டியன் சாலை அருகே தற்காலிகப் பாலம்",
+       "ஓ.எம்.ஆர் மற்றும் ஈ.சி.ஆர் சாலைகளை இணைக்கிறது",
+       "சோழிங்கநல்லூர் எம்.எல்.ஏ. சரவணன் நேரில் ஆய்வு"
       ]
      },
      {
-      "title": "ஏன்",
+      "title": "எப்போது?",
       "lines": [
-       "இந்தச் சாலையில் தொடர்ந்து விபத்துகள் நடக்கின்றன",
-       "வாகனங்களின் வேகத்தைக் குறைக்க உதவும்",
-       "விபத்து அதிகம் உள்ள வளைவுகளில் முன்கூட்டியே எச்சரிக்கை தரும்"
+       "பணிகளை <b>இன்றே</b> முடித்து பயன்பாட்டுக்கு கொண்டுவர நடவடிக்கை",
+       "பயண நேரத்தைக் குறைக்கும் நோக்கம்",
+       "இருசக்கர வாகன ஓட்டிகள், பொதுமக்களுக்கு பயன்"
       ]
      },
      {
-      "title": "எதிர்பார்ப்பு",
+      "title": "அடுத்து என்ன?",
       "lines": [
-       "சாலைப் பாதுகாப்பு குறித்த விழிப்புணர்வு அதிகரிக்கும்",
-       "விபத்துகளின் எண்ணிக்கை குறையும் என எதிர்பார்க்கப்படுகிறது",
-       "வாகன ஓட்டிகள் முன்னெச்சரிக்கையுடன் இயக்குங்கள்"
+       "பணி முடிந்ததும் பாலம் பயன்பாட்டுக்கு வரும்",
+       "பொதுமக்கள் இதை பயன்படுத்தலாம்",
+       "மேலும் தகவல்களுக்கு பின்தொடருங்கள்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "தாம்பரம்-மதுரவாயல் பைபாஸ் சாலையில் சிவப்பு நிற எச்சரிக்கை கோடுகள் வரையும் பணிகள் தீவிரமாக நடைபெற்று வருகின்றன. இந்தச் சாலையில் தொடர்ந்து விபத்துகள் ஏற்பட்டு வருகின்றன. அவற்றைத் தடுக்கவும், வாகன ஓட்டிகளை எச்சரிக்கவும் இந்த நடவடிக்கை எடுக்கப்படுகிறது. சாலையில் வரையப்படும் இந்தச் சிவப்பு நிறப் பட்டைகள் 'ஆப்டிகல் ஸ்பீடு பார்' என அழைக்கப்படுகின்றன. இவை வாகன ஓட்டிகளின் கவனத்தை ஈர்த்து, வேகத்தைக் குறைக்க உதவும். விபத்து அபாயம் அதிகம் உள்ள சாலை வளைவுகள் மற்றும் அடிக்கடி விபத்துகள் நிகழும் பகுதிகளில் இந்தக் கோடுகள் வரையப்பட்டு வருகின்றன. இதன் மூலம் வாகன ஓட்டிகளிடையே சாலைப் பாதுகாப்பு குறித்த விழிப்புணர்வு ஏற்பட்டு, விபத்துகளின் எண்ணிக்கை குறையும் என எதிர்பார்க்கப்படுகிறது. இந்தப் பணிகள் நிறைவடைந்ததும் வாகன ஓட்டிகள் கவனமாகச் செல்லுமாறு கேட்டுக்கொள்ளப்படுகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 தாம்பரம்-மதுரவாயல் பைபாஸ் சாலையில் சிவப்பு நிற எச்சரிக்கை கோடுகள்\n\n📰 முழு விவரம்:\nதாம்பரத்தில் இருந்து மதுரவாயல் நோக்கிச் செல்லும் பைபாஸ் சாலையில் தொடர்ந்து விபத்துகள் நடைபெற்று வருகின்றன. இதைத் தடுக்க சாலையில் சிவப்பு நிற எச்சரிக்கை கோடுகள் வரையும் பணிகள் தீவிரமாக நடைபெற்று வருகின்றன.\nஇந்தக் கோடுகள் 'ஆப்டிகல் ஸ்பீடு பார்' என அழைக்கப்படுகின்றன. வாகன ஓட்டிகளின் கவனத்தை ஈர்த்து, வேகத்தைக் குறைக்க உதவும் வகையில் அமைக்கப்படுகின்றன.\nவிபத்து அபாயம் அதிகம் உள்ள சாலை வளைவுகள், அடிக்கடி விபத்துகள் நடக்கும் பகுதிகளில் இவை வரையப்படுகின்றன.\n📍 இடம்: தாம்பரம்-மதுரவாயல் பைபாஸ் சாலை, தாம்பரம், சென்னை மாவட்டம்\n🎯 நோக்கம்: தொடர் விபத்துகளைக் கட்டுப்படுத்துதல்; சாலைப் பாதுகாப்பு விழிப்புணர்வு\nஇந்த நடவடிக்கையால் விபத்துகள் குறையும் என எதிர்பார்க்கப்படுகிறது. வாகன ஓட்டிகள் கவனமாகச் செல்லுங்கள்.\n\nRed warning stripes on Tambaram-Maduravoyal bypass road | Chennai news\n📍 தாம்பரம், சென்னை மாவட்டம் | 27 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Tambaram #சாலைப்பாதுகாப்பு #ChennaiNews",
-   "prompts": "Road workers in work clothes paint bold red warning stripes across the tarmac of a busy bypass road in Tambaram, Chennai, as the work to curb repeated accidents continues. The scene is a multi-lane urban bypass with a central divider, grey asphalt, white lane markings and a curve ahead where the freshly painted red bars stretch across the lanes. Two or three workers in shirts and trousers crouch and walk along the road, seen from behind and at a distance, one pushing a paint roller or brush, with a bucket of red paint nearby. A few two-wheelers, a car and a town bus pass slowly over the new red stripes, their riders seen small and far away. Daylight, clear sky, late morning. Camera at eye level or slightly high, 35 mm lens, wide enough to show the full stretch of road and the curve. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of freshly painted red optical speed bars on the grey tarmac of a Chennai bypass road, the wet paint glossy and the bold parallel red stripes running across the lane toward a curve. A paint roller tray and a tin of red paint sit at the edge of the road, with a worker's sandaled foot visible at the frame edge, seen from behind. In the background, a two-wheeler slows down as it approaches the striped section, its rider blurred and far away. Edge of the road has a kerb and a little dust. Daylight, bright and clear. Camera low and close, 35 mm lens, shallow depth of field keeping the red stripes sharp and the background soft. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/red-warning-lines-on-the-tambaram-maduravoyal-bypass-road-do-you-know-why",
-   "published": "2026-12-27T00:36:13Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "reel_script": "நீலாங்கரையில் தற்காலிகப் பாலம் இன்று பயன்பாட்டுக்கு வருகிறது. சென்னை நீலாங்கரை பாண்டியன் சாலை அருகே ஓ எம் ஆர் மற்றும் ஈ சி ஆர் சாலைகளை இணைக்கும் தற்காலிகப் பாலம் அமைக்கும் பணிகள் நடைபெறுகின்றன. சோழிங்கநல்லூர் சட்டமன்ற உறுப்பினர் சரவணன் நேரில் சென்று இப்பணிகளை பார்வையிட்டு ஆய்வு மேற்கொண்டார். பொதுமக்களின் பயண நேரத்தைக் குறைக்கும் வகையில் இப்பணிகளை இன்றே முடிக்க நடவடிக்கை எடுக்கப்பட்டுள்ளதாக அவர் கூறினார். பணிகள் முடிந்ததும் இருசக்கர வாகன ஓட்டிகளும் பொதுமக்களும் இந்தப் பாலத்தைப் பயன்படுத்தலாம். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚧 நீலாங்கரையில் தற்காலிகப் பாலம் இன்றே பயன்பாட்டுக்கு வருகிறது\n\n📰 முழு விவரம்:\nசென்னை நீலாங்கரை பாண்டியன் சாலை அருகே ஓ.எம்.ஆர் மற்றும் ஈ.சி.ஆர் சாலைகளை இணைக்கும் தற்காலிகப் பாலம் அமைக்கப்படுகிறது. சோழிங்கநல்லூர் எம்.எல்.ஏ. சரவணன் நேரில் சென்று பணிகளை ஆய்வு செய்தார். பொதுமக்களின் பயண நேரத்தைக் குறைக்க, பணிகளை இன்றே முடித்து இருசக்கர வாகன ஓட்டிகளும் பொதுமக்களும் பயன்படுத்தும் வகையில் கொண்டுவர நடவடிக்கை எடுக்கப்பட்டுள்ளதாக அவர் தெரிவித்தார்.\n\n📍 இடம்: நீலாங்கரை, பாண்டியன் சாலை அருகே, சென்னை\n📅 நாள்: டிசம்பர் 27 (ஞாயிற்றுக்கிழமை)\n👤 யார்: சோழிங்கநல்லூர் எம்.எல்.ஏ. சரவணன்\nℹ️ மக்கள் கவனத்திற்கு: பணி முடிந்ததும் இருசக்கர வாகன ஓட்டிகள் இந்தப் பாலத்தைப் பயன்படுத்தலாம்.\n\nTemporary bridge Neelankarai Chennai, two-wheelers | Chennai news\n📍 நீலாங்கரை, சென்னை | 27 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Neelankarai #ChennaiNews #சென்னை",
+   "prompts": "A temporary bridge is nearing completion over a drain at a junction near Pandian Road in Neelankarai, Chennai, where a short connecting link between the OMR and East Coast Road is being finished for two-wheelers and public use. Seen from a slightly high vantage point, the new bridge deck of fresh concrete and steel railings spans the waterway, with road-work barricades and orange-and-white cones lining the approach. Near the far end, a few workers in shirts and trousers, seen from behind and far away, are adjusting the railing, while a local official in a white shirt stands at a distance inspecting the work. The surrounding roads are typical Chennai coastal-suburb streets with low-rise houses, palm trees and a few parked two-wheelers. It is bright daylight with soft sunlight. Camera at eye level, 35 mm lens, wide enough to show the bridge and the road junction. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of the newly laid temporary bridge at Neelankarai, Chennai, showing the fresh concrete slab and the steel railing edge meeting the existing tarred road surface. Fresh cement and gravel marks show recent completion, with a few unpainted metal barricades and a stack of construction bricks placed beside the approach. In the blurred background, a two-wheeler is parked at the edge of the road, and a worker in a shirt stands far away, seen from behind. The light is clear daytime sunshine. Camera slightly low, 50 mm lens, shallow focus on the bridge deck and railing edge to highlight the new passage for two-wheelers. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.polimernews.com/districtnews/temporary-bridge-near-pandian-salai-in-neelankarai-chennai-12952957",
+   "published": "2026-12-27T12:15:17+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script copies the article word for word (17 words in a row, 31% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence; caption copies the article word for word (16 words in a row, 30% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/a820531347a4502a.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/dd3b55535b2550c0.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "உளுந்தூர்பேட்டை: அமெரிக்க கைதியை புழல் ஜெயிலில் அடைக்க கோர்ட்டு உத்தரவு",
+   "english_headline": "Ulundurpettai: court orders US prisoner to be lodged in Puzhal jail until 30th",
+   "category": "Crime & Safety",
+   "location": "Ulundurpettai, Kallakurichi district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கைதி தப்பியோட்டம்",
+    "loc": "உளுந்தூர்பேட்டை",
+    "hl1": "உளுந்தூர்பேட்டை: அமெரிக்க கைதி மீண்டும்",
+    "hl2": "புழல் ஜெயிலில் அடைக்க",
+    "slides": [
+     {
+      "title": "தப்பியோட்டம்",
+      "lines": [
+       "செய்யாறில் இருந்து ராமேஸ்வரம் அழைத்துச் சென்ற வழியில்",
+       "உளுந்தூர்பேட்டை அருகே பெட்ரோல் பங்கில் சுற்றுச்சுவரை",
+       "போலீசார் வருவதற்குள் அவர் தப்பியோடிவிட்டார்"
+      ]
+     },
+     {
+      "title": "மீண்டும் கைது",
+      "lines": [
+       "கடலூர் மங்கலம்பேட்டை காட்டுபரூரில் இருப்பதாக மக்கள் தகவல்",
+       "எடைக்கல், தனுஷ்கோடி போலீசார் பொதுமக்கள் உதவியுடன் பிடித்தனர்",
+       "நாலு தனிப்படைகள் அமைக்கப்பட்டு தேடுதல் நடந்தது"
+      ]
+     },
+     {
+      "title": "கோர்ட் உத்தரவு",
+      "lines": [
+       "நீதிபதி <b>30ஆம் தேதி</b> வரை நீதிமன்றக் காவலில் புழல்",
+       "உடல்நலக் குறைவு என்பதால் சிகிச்சைக்குப் பின் அடைக்க உத்தரவு",
+       "சென்னை ஸ்டான்லி அரசு மருத்துவமனையில் மருத்துவ பரிசோதனை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "உளுந்தூர்பேட்டை அருகே பெட்ரோல் பங்கில் இருந்து தப்பிய அமெரிக்க கைதி மீண்டும் பிடிபட்டார். அமெரிக்காவின் நியூஹாம்ப்ஷயர் மாநிலத்தைச் சேர்ந்த லூசிபர் மெரிலவ், 45 வயது. போலி பாஸ்போர்ட் வழக்கில் கடந்த ஆண்டு தனுஷ்கோடி போலீசார் அவரை கைது செய்தனர். வழக்கு விசாரணைக்காக நேற்று செய்யாறில் இருந்து ராமேஸ்வரத்துக்கு போலீஸ் வேனில் அழைத்துச் சென்றனர். உளுந்தூர்பேட்டை அருகே ஷேக் உசேன்பேட்டையில் பெட்ரோல் பங்கில் வாகனத்தை நிறுத்தியபோது, சிறுநீர் கழிக்கச் செல்வதாகக் கூறி அவர் தப்பியோடினார். போலீசார் வருவதற்குள் அவர் சுற்றுச்சுவரை தாண்டி ஓடிவிட்டார். நான்கு தனிப்படைகள் அமைக்கப்பட்டு தேடப்பட்டார். கடலூர் மாவட்டம் மங்கலம்பேட்டை காட்டுபரூரில் இருப்பதாக மக்கள் தகவல் தெரிவித்தனர். அங்கு சென்ற போலீசார் அவரை மீண்டும் கைது செய்தனர். உளுந்தூர்பேட்டை ஜே.எம்.1 கோர்ட்டில் ஆஜர்படுத்தப்பட்டார். நீதிபதி அவரை வரும் 30ஆம் தேதி வரை நீதிமன்றக் காவலில் புழல் ஜெயிலில் அடைக்க உத்தரவிட்டார். உடல்நலக் குறைவு இருப்பதாகக் கூறியதால், முதலில் சிகிச்சை அளிக்க நீதிபதி உத்தரவிட்டார். சென்னை ஸ்டான்லி அரசு மருத்துவமனையில் பரிசோதனை செய்த பின் புழல் ஜெயிலில் அடைக்கப்படுவார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 உளுந்தூர்பேட்டை அருகே தப்பிய அமெரிக்க கைதி மீண்டும் பிடிபட்டார்\n\n📰 முழு விவரம்:\nஅமெரிக்காவைச் சேர்ந்த லூசிபர் மெரிலவ் (45 வயது), போலி பாஸ்போர்ட் வழக்கில் கைது செய்யப்பட்டவர். செய்யாறில் இருந்து ராமேஸ்வரத்துக்கு அழைத்துச் சென்றபோது, உளுந்தூர்பேட்டை அருகே பெட்ரோல் பங்கில் தப்பியோடினார். நான்கு தனிப்படைகள் தேடிய நிலையில், கடலூர் மாவட்டம் மங்கலம்பேட்டை காட்டுபரூரில் அவர் பிடிபட்டார். உளுந்தூர்பேட்டை ஜே.எம்.1 கோர்ட் அவரை வரும் 30ஆம் தேதி வரை புழல் ஜெயிலில் அடைக்க உத்தரவிட்டது.\n📍 இடம்: ஷேக் உசேன்பேட்டை, உளுந்தூர்பேட்டை (தப்பியோட்டம்); மங்கலம்பேட்டை காட்டுபரூர், கடலூர் மாவட்டம் (பிடிபட்ட இடம்)\n👮 நடவடிக்கை: எடைக்கல், தனுஷ்கோடி போலீசார் பொதுமக்கள் உதவியுடன் மீண்டும் கைது செய்தனர்; கள்ளக்குறிச்சி போலீஸ் சூப்பிரண்டு ஷக்னாஸ் விசாரணை நடத்தினார்\n⚖️ கோர்ட் உத்தரவு: வரும் 30ஆம் தேதி வரை நீதிமன்றக் காவலில் புழல் ஜெயிலில் அடைப்பு\n\nUlundurpettai US prisoner escape recaptured | Chennai news\n📍 உளுந்தூர்பேட்டை, கள்ளக்குறிச்சி மாவட்டம் | 27 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Ulundurpettai #ChennaiNews #சென்னை",
+   "prompts": "A khaki-uniformed police van with its doors open stands at a busy petrol bunk on the highway near Ulundurpettai in Kallakurichi district, while a few policemen in khaki stand beside it, one holding a file. A foreign-looking man in plain clothes sits in the back of the van, seen from behind and partly in shadow, under a bright daylight sky. Beyond the bunk, two-wheelers, a town bus and a lorry move along the national highway. Fuel pump islands with red-and-white dispensers and a low compound wall line the scene. Behind the wall, a few onlookers, shopkeepers and petrol bunk workers in shirts and lungis stand at a distance watching. The scene feels tense and rushed, the late-morning sun casting short shadows. Shot at eye level on a 35 mm lens from the roadside, wide enough to show the bunk, the van and the highway traffic. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the top of a low, plastered compound wall at a petrol bunk, with a few loose bricks and dusty footprints on the ground beside it, and a police van's rear door and its steel grille blurred in the background. Near the wall, a pair of khaki-trousered police legs and boots stand still, seen from behind and cut off at the knees. A row of fuel nozzles and a red-and-white pump is visible at the edge of the frame. Daylight, dusty roadside, a faint haze of passing traffic. Shot at slightly high eye level on a 35 mm lens, shallow depth of field, focusing on the wall and the dusty ground where the escape happened. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.maalaimalar.com/news/tamilnadu/court-orders-american-prisoner-to-be-lodged-in-puzhal-prison",
+   "published": "2026-12-27T05:02:33Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('அசோகன் தலைமையில் 4 தனிப்படை அமைக்கப்பட்டு கைதியை தேடும் பணி ')",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/83817ce2d00ef883.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/b7a981c78bbc07b0.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "பத்து தல ராவணன் ஆட்சியில் தலையை தேடும் நிலை: முன்னாள் அமைச்சர் ஜெயக்குமார் கடும் தாக்கு",
-   "english_headline": "Former Minister Jayakumar slams government over law and order and water rights issues in Chennai interview",
-   "category": "Government & Services",
-   "location": "Chennai town, Chennai district",
-   "importance": "Medium",
-   "scope": "district",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "அரசியல்",
-    "loc": "சென்னை",
-    "hl1": "சென்னை: தமிழக அரசைச் சாடிய ஜெயக்குமார்",
-    "hl2": "சட்டம் ஒழுங்கு குறித்து",
-    "slides": [
-     {
-      "title": "கடும் விமர்சனம்",
-      "lines": [
-       "தமிழகத்தில் சட்டம் ஒழுங்கு சீர்குலைந்துள்ளதாக",
-       "சென்னையில் நேற்று செய்தியாளர்களுக்குப் பேட்டி",
-       "பத்து தல ராவணன் ஆட்சி என விமர்சனம்"
-      ]
-     },
-     {
-      "title": "சட்டம் ஒழுங்கு",
-      "lines": [
-       "லாக் அப் மரணங்கள், கைதிகள் தப்பியோட்டம் அதிகரிப்பு",
-       "கோவையில் பெண்ணின் தலையைத் தேடும் அவல நிலை",
-       "காவல்துறை செயல்பாடு குறித்து அதிருப்தி"
-      ]
-     },
-     {
-      "title": "நீர் உரிமை",
-      "lines": [
-       "மேகதாது அணை விவகாரத்தில் தமிழக அரசு தோல்வி",
-       "கர்நாடக முதல்வருக்கு வரவேற்பு அளித்ததற்கு எதிர்ப்பு",
-       "தமிழகத்தின் உரிமையைக் கேட்கத் தயங்குவதாகப் புகார்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "தமிழகத்தில் சட்டம் ஒழுங்கு சீர்குலைந்துள்ளதாக முன்னாள் அமைச்சர் ஜெயக்குமார் சென்னையில் நேற்று பேட்டியளித்தார். அ தி மு க ஆட்சியில் காவல்துறை மிடுக்காக இருந்ததாகவும், தற்போது அந்த நிலை இல்லை என்றும் அவர் கூறினார். லாக் அப் மரணங்கள், கஸ்டடி மரணங்கள் மற்றும் கைதிகள் தப்பியோடும் சம்பவங்கள் சாதாரணமாகிவிட்டதாகக் குற்றம் சாட்டினார். கோவையில் கொலை செய்யப்பட்ட பெண்ணின் தலையைத் தேடும் அவல நிலை ஏற்பட்டுள்ளதாக அவர் சுட்டிக்காட்டினார். தற்போதைய ஆட்சியைப் பத்து தலை ராவணன் ஆட்சி என விமர்சித்த அவர், இது தலையில்லாத ஆட்சி என்று சாடினார். மேலும், மேகதாதுவில் அணை கட்டியே தீருவோம் என்று கூறும் கர்நாடக முதல்வருக்குச் சிவப்பு கம்பள வரவேற்பு அளித்ததைக் கண்டித்தார். தமிழகத்தின் நீர் உரிமையைக் கேட்பதில் அரசு அனைத்து நிலைகளிலும் தோல்வியடைந்துள்ளதாக அவர் தெரிவித்தார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 \"பத்து தல ராவணன் ஆட்சியில் தலையை தேடும் நிலை\" - தமிழக அரசைச் சாடிய முன்னாள் அமைச்சர் ஜெயக்குமார்.\n\n📰 முழு விவரம்:\nதமிழகத்தில் சட்டம் ஒழுங்கு மற்றும் நீர் உரிமை விவகாரங்கள் குறித்து முன்னாள் அமைச்சர் ஜெயக்குமார் சென்னையில் நேற்று செய்தியாளர்களுக்குப் பேட்டியளித்தார். அதிமுக ஆட்சியில் காவல்துறை ஸ்காட்லாந்து யார்டுக்கு இணையாக இருந்ததாகவும், தற்போது லாக் அப் மரணங்கள் மற்றும் கைதிகள் தப்பியோடும் சம்பவங்கள் அதிகரித்துள்ளதாகவும் அவர் குற்றம் சாட்டினார். கோவையில் கொலை செய்யப்பட்ட பெண்ணின் தலையைத் தேடும் நிலை ஏற்பட்டுள்ளதைச் சுட்டிக்காட்டிய அவர், தற்போதைய ஆட்சியைப் பத்து தலை ராவணன் ஆட்சி என விமர்சித்தார். மேலும், மேகதாது அணை விவகாரத்தில் கர்நாடக முதல்வருக்கு வரவேற்பு அளித்ததைக் கண்டித்ததோடு, தமிழகத்தின் நீர் உரிமையைப் பாதுகாப்பதில் அரசு தோல்வியடைந்துள்ளதாகத் தெரிவித்தார்.\n\n📍 இடம்: சென்னை\n🗓️ நாள்: 26 டிசம்பர் 2026\n👮 நடவடிக்கை: தமிழக அரசுக்கு எதிராகக் கடும் விமர்சனம்\n\nFormer Minister Jayakumar slams TN government over law and order | Chennai news\n📍 Chennai town, Chennai | 27 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Jayakumar #ADMK #ChennaiNews",
-   "prompts": "A press conference in a Chennai government-style hall where a former AIADMK minister in a white shirt and veshti sits behind a row of microphones while Tamil journalists with notepads and camera tripods lean forward to record him. Behind the table a few policemen in khaki stand near the wall, suggesting the law and order theme of the interview. The room is a plain office hall with tube lights, a wooden table covered with a cloth, and a stack of paper files. Daylight comes through tall windows, giving an even, neutral look. The people are seen from behind or far away, and no faces are clearly shown. Camera at eye level, 35 mm, wide enough to show the table, the journalists and the police in the background. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a row of press microphones and recorders on a wooden table at a Chennai press meet, with a steel water tumbler and a clay pot placed in front of them to hint at the Cauvery water rights issue. Blurred journalists' hands hold notepads at the edge of the frame. The background is a government hall wall with a slightly out-of-focus police officer in khaki standing far back. Daylight from the window falls across the table, giving a calm, serious mood. No faces, no readable text on any object. Camera slightly high, 35 mm, shallow depth of field keeping the microphones sharp. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/ravana_rule_head_jayakumar_attack/amp",
-   "published": "2026-12-27T02:41:38+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('10 தலை ராவணன் ஆட்சியில் ஒட்டு மொத்தமாக 11வது தலை தேடுகிறார்க'); 11 ('10 தலை ராவணன் ஆட்சியில் ஒட்டு மொத்தமாக 11வது தலை தேடுகிறார்க')",
-   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/de7591f8a3b5069a.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/9c627bc8ee907727.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/0e0f521fd67bc847.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261227/cdb1065e73c462b7.jpg"
    ]
   }
  ]
