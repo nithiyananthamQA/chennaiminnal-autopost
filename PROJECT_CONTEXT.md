@@ -82,6 +82,29 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `96a5755` | Crime news: accused, not guilty, before a verdict; acts told as the police's word |
+| 2026-12-29 | `d805610` | Power-cut test: no fixed filing day (it failed only because the day got old) |
+| 2026-12-29 | `4e760fb` | facebook RN-935 |
+| 2026-12-29 | `0ab67e9` | facebook RN-936 |
+| 2026-12-29 | `33493b8` | pick: written and posted |
+| 2026-12-29 | `560e12c` | pick: picked news saved |
+| 2026-12-29 | `d0e5acb` | pick: picked news saved |
+| 2026-12-29 | `d26821a` | pick: list sent |
+| 2026-12-29 | `b913a75` | powercut: notices written |
+| 2026-12-29 | `ca4dcb8` | powercut: notices written |
+| 2026-12-29 | `344aa47` | facebook RN-933 |
+| 2026-12-29 | `b739bea` | facebook RN-934 |
+| 2026-12-29 | `6184507` | facebook RN-932 |
+| 2026-12-29 | `5be724b` | powercut: notices written |
+| 2026-12-29 | `c11289e` | powercut: notices written |
+| 2026-12-29 | `723492b` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-29 | `117b3d4` | pick: written and posted |
+| 2026-12-29 | `f3881d0` | pick: picked news saved |
+| 2026-12-29 | `2a7251e` | pick: picked news saved |
+| 2026-12-29 | `bc76253` | pick: list sent |
+| 2026-12-29 | `dbb36bf` | powercut: notices written |
+| 2026-12-29 | `20251a5` | powercut: notices written |
+| 2026-12-29 | `0f37552` | powercut: notices written |
 | 2026-12-29 | `a1f491d` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
 | 2026-12-29 | `b8f8ee4` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
 | 2026-12-29 | `3d82aea` | comments: normal comments recorded (not e-mailed) |
@@ -89,27 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `a9164e8` | powercut: notices written |
 | 2026-12-29 | `97f59ba` | goldrate posted |
 | 2026-12-29 | `b3373d1` | facebook RN-930 |
-| 2026-12-29 | `ff08118` | facebook RN-931 |
-| 2026-12-29 | `6b769c1` | facebook RN-929 |
-| 2026-12-29 | `ba1df3c` | pick: written and posted |
-| 2026-12-29 | `712b59b` | pick: picked news saved |
-| 2026-12-29 | `a26d7a5` | pick: picked news saved |
-| 2026-12-29 | `21e4656` | pick: list sent |
-| 2026-12-29 | `1a842de` | powercut: notices written |
-| 2026-12-29 | `00d700b` | facebook RN-926 |
-| 2026-12-29 | `c4789d5` | powercut: notices written |
-| 2026-12-29 | `eb7b835` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-29 | `d54fc26` | facebook RN-927 |
-| 2026-12-29 | `8accb2e` | facebook RN-921 |
-| 2026-12-29 | `a4f3574` | powercut: notices written |
-| 2026-12-29 | `2383cd5` | facebook RN-922 |
-| 2026-12-29 | `cf1a519` | facebook RN-923 |
-| 2026-12-29 | `9fd1ba2` | facebook RN-925 |
-| 2026-12-29 | `4f4b9d8` | facebook RN-928 |
-| 2026-12-29 | `4e7179b` | facebook RN-924 |
-| 2026-12-29 | `e74da58` | powercut: notices written |
-| 2026-12-29 | `93534b0` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-28 | `934b82f` | pick: written and posted |
-| 2026-12-28 | `dd91ecf` | pick: picked news saved |
-| 2026-12-28 | `ba45098` | pick: picked news saved |
 <!-- recent-changes:end -->
