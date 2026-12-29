@@ -82,6 +82,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `97731b9` | Short power-cut reel on: the caption's full area list on the screen, about 45 s; full reel when the list is not read safely |
 | 2026-12-29 | `75f9c23` | Reel: labels only for real money, time and head counts; the second headline line is never cut |
 | 2026-12-29 | `14ff8ca` | powercut: notices written |
 | 2026-12-29 | `9fd9389` | facebook RN-937 |
@@ -111,5 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `a1f491d` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
 | 2026-12-29 | `b8f8ee4` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
 | 2026-12-29 | `3d82aea` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-29 | `8827ea4` | powercut: notices written |
 <!-- recent-changes:end -->
