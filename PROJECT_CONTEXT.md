@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-04 | `4d42e70` | Same code as Kovai Minnal be96f1edd Merge branch 'main' of https://github.com/nithiyananthamQA/kovaiminnal-autopost |
-| 2026-12-04 | `c9e24b0` | powercut: notices written |
-| 2026-12-04 | `1f84957` | Same code as Kovai Minnal db835e7c9 Merge branch 'main' of https://github.com/nithiyananthamQA/kovaiminnal-autopost |
-| 2026-12-04 | `1f6d1fe` | facebook RN-500 |
-| 2026-12-04 | `ec111cc` | facebook RN-502 |
-| 2026-12-04 | `ba3cef7` | facebook RN-501 |
-| 2026-12-04 | `39dae62` | powercut: notices written |
-| 2026-12-04 | `52a107c` | powercut: notices written |
-| 2026-12-04 | `61ca6c2` | pick: written and posted |
-| 2026-12-04 | `422c14f` | pick: picked news saved |
-| 2026-12-04 | `0d0590b` | pick: picked news saved |
-| 2026-12-04 | `9f47cb3` | pick: picked news saved |
-| 2026-12-04 | `9ac11c4` | pick: list sent |
-| 2026-12-04 | `833fcf6` | powercut: notices written |
-| 2026-12-04 | `50fab23` | powercut: notices written |
-| 2026-12-04 | `9dbe273` | powercut: notices written |
-| 2026-12-04 | `9c2651d` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-04 | `4c8f8a8` | powercut: notices written |
-| 2026-12-04 | `245b7f1` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-04 | `b712465` | goldrate posted |
-| 2026-12-04 | `8c67a3a` | facebook RN-497 |
-| 2026-12-04 | `a7dde75` | facebook RN-499 |
-| 2026-12-04 | `19139b7` | facebook RN-498 |
-| 2026-12-04 | `73d626e` | pick: written and posted |
-| 2026-12-04 | `49ba6aa` | pick: picked news saved |
-| 2026-12-04 | `c6bdcfe` | pick: picked news saved |
-| 2026-12-04 | `b55d2b3` | pick: list sent |
-| 2026-12-04 | `50cb52d` | powercut: notices written |
-| 2026-12-04 | `cc7e0bd` | powercut: notices written |
-| 2026-12-04 | `2c1be15` | facebook RN-496 |
+| 2026-12-29 | `a1f491d` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
+| 2026-12-29 | `b8f8ee4` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
+| 2026-12-29 | `3d82aea` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-29 | `8827ea4` | powercut: notices written |
+| 2026-12-29 | `a9164e8` | powercut: notices written |
+| 2026-12-29 | `97f59ba` | goldrate posted |
+| 2026-12-29 | `b3373d1` | facebook RN-930 |
+| 2026-12-29 | `ff08118` | facebook RN-931 |
+| 2026-12-29 | `6b769c1` | facebook RN-929 |
+| 2026-12-29 | `ba1df3c` | pick: written and posted |
+| 2026-12-29 | `712b59b` | pick: picked news saved |
+| 2026-12-29 | `a26d7a5` | pick: picked news saved |
+| 2026-12-29 | `21e4656` | pick: list sent |
+| 2026-12-29 | `1a842de` | powercut: notices written |
+| 2026-12-29 | `00d700b` | facebook RN-926 |
+| 2026-12-29 | `c4789d5` | powercut: notices written |
+| 2026-12-29 | `eb7b835` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-29 | `d54fc26` | facebook RN-927 |
+| 2026-12-29 | `8accb2e` | facebook RN-921 |
+| 2026-12-29 | `a4f3574` | powercut: notices written |
+| 2026-12-29 | `2383cd5` | facebook RN-922 |
+| 2026-12-29 | `cf1a519` | facebook RN-923 |
+| 2026-12-29 | `9fd1ba2` | facebook RN-925 |
+| 2026-12-29 | `4f4b9d8` | facebook RN-928 |
+| 2026-12-29 | `4e7179b` | facebook RN-924 |
+| 2026-12-29 | `e74da58` | powercut: notices written |
+| 2026-12-29 | `93534b0` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-28 | `934b82f` | pick: written and posted |
+| 2026-12-28 | `dd91ecf` | pick: picked news saved |
+| 2026-12-28 | `ba45098` | pick: picked news saved |
 <!-- recent-changes:end -->
