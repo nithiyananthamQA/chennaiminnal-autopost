@@ -17,16 +17,19 @@ sys.path.insert(0, str(HERE))
 import allnews      # noqa: E402
 
 # ---- the only part that differs between the Chennai and the Namakkal copy of this file
-QUERIES = ["சென்னை மின்தடை", "சென்னை மின்தடை", "நாளைய மின்தடை சென்னை", "சென்னை மின்தடை", "சென்னை மின்தடை",
-           "சூலூர் மின்தடை", "அன்னூர் மின்தடை", "சென்னை மின் நிறுத்தம்"]
+QUERIES = ["சென்னை மின்தடை", "நாளைய மின்தடை சென்னை", "சென்னை மின் நிறுத்தம்", "ஆவடி மின்தடை", "தாம்பரம் மின்தடை",
+           "பூந்தமல்லி மின்தடை", "அம்பத்தூர் மின்தடை"]      # owner 30 Dec: Chennai places (two Kovai towns and three repeats were left from the copy)
 SITES = ("dinamani.com", "dinamalar.com")      # order = preference when two papers print the same cut
+# owner 30 Dec: two more papers (GitHub is refused by News18, 403: its notices could never be opened - Iyyappanthangal, 30 Dec, was missed)
+EXTRA_SITES = ("dailythanthi.com", "maalaimalar.com")
+EXTRA_QUERIES = ["சென்னை மின்தடை", "சென்னை நாளை மின்தடை"]
 DISTRICT_URL = ("district-news-chennai", "edition-chennai")      # a link of the district's own page
 PAGE_KEY = "chennai"      # the Instagram page these cuts post on
 # ----
 # owner 13 Nov: the daily STATE-WIDE lists name every district's areas - a cut is often printed only there. Only OUR district's part
 # is used (allnews.district_section); a list without a Chennai part is refused as 'not this district'.
-STATE_SITES = ("tamil.news18.com", "tamil.abplive.com", "tamil.samayam.com")
-STATE_QUERIES = ["தமிழகத்தில் நாளை மின்தடை", "தமிழ்நாட்டில் நாளை மின்தடை பகுதிகள்"]
+STATE_SITES = ("tamil.abplive.com", "tamil.samayam.com")
+STATE_QUERIES = ["தமிழகத்தில் நாளை மின்தடை", "தமிழ்நாட்டில் நாளை மின்தடை பகுதிகள்", "சென்னை மின்தடை"]
 
 STATE = HERE / "archive" / "powercut_state.json"
 URLS = HERE / "results" / "powercut_urls.txt"
@@ -122,8 +125,8 @@ def links():
     except Exception as e:
         log(f"Dinamani list failed: {str(e)[:120]}")
     F = fr()
-    for q in QUERIES:
-        for dom in SITES:
+    for sites, queries in ((SITES, QUERIES), (EXTRA_SITES, EXTRA_QUERIES)):
+        for q, dom in ((q, d) for q in queries for d in sites):
             for fn in (allnews.from_google, allnews.from_bing):
                 try:
                     items += [x for x in fn(f"{q} site:{dom}") if dom in (x.get("site", "") + x.get("url", "")) and F.is_power_cut(x.get("title", ""))]
@@ -150,7 +153,7 @@ def links():
             if not any(d in u for d in STATE_SITES):
                 continue
             u += allnews.SECTION_MARK      # read as: intro + our district's part only
-        elif not any(d in u for d in SITES):
+        elif not any(d in u for d in SITES + EXTRA_SITES):
             continue
         if u in seen:
             continue
@@ -259,6 +262,7 @@ def cmd_find():
         n, why = check(it, today, now)
         if why.startswith("could not open"):      # owner 2 Nov (review): a 502 is not 'not a power cut' - opened again next run
             reasons[why[:14]] = reasons.get(why[:14], 0) + 1
+            log(f"  {why}: {it.get('title', '')[:70]} <{u[:120]}>")
             continue
         st["seen"][u] = {"at": now.isoformat(), "power_cut": bool(n) or why.startswith(("cut day", "power cut ends")), "why": why,
                          "title": it.get("_title", it.get("title", ""))}
