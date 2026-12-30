@@ -3,257 +3,369 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/crime-and-bike-thefts-in-ambattur-korattur-in-a-row/4417936",
-  "manual link added: https://www.dinakaran.com/news/safe-drinking-water-chennai-testing-drinking-water-samples/amp",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/the-advertiser-of-the-stolen-bike-arrested/4417937",
-  "candidate filter: collected=3",
-  "to write: 3 Chennai district candidates (max 3 stories)",
-  "round: top 3 of 3 candidates",
-  "candidates waiting: 3 Chennai; time left 79 min",
+  "manual link added: https://www.dinakaran.com/district/thiruvallur/tiruvallur-311226-3/amp",
+  "manual link added: https://www.dinakaran.com/district/catchment_area_rainfall_puzhal_lake/amp",
+  "manual link added: https://www.dinakaran.com/news/scrap_metal_export_businessman_fraud_arrest/amp",
+  "manual link added: https://www.dinakaran.com/district/newyear_marina_kamarajarroad_beach/amp",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/drug-hoarding-police-raid-hotels-hostels/4417842",
+  "candidate filter: collected=5",
+  "to write: 5 Chennai district candidates (max 5 stories)",
+  "round: top 5 of 5 candidates",
+  "candidates waiting: 5 Chennai; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
-  "try (N) manual=True: https://www.dinakaran.com/news/safe-drinking-water-chennai-t",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
+  "try (N) manual=True: https://www.dinakaran.com/district/newyear_marina_kamarajarr",
+  "try (N) manual=True: https://www.dinakaran.com/news/scrap_metal_export_businessma",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
-  "filed: 3 Chennai district stories (target 3), reels only",
+  "try (N) manual=True: https://www.dinakaran.com/district/catchment_area_rainfall_p",
+  "NOT filed (N) இரும்பு கழிவு ஏற்றுமதியில் 200% லாபம் சம்பாதிக்கலா: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)",
+  "try (N) manual=True: https://www.dinakaran.com/district/thiruvallur/tiruvallur-31",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})",
+  "candidate loop ended: left 0, tried={'N': 5}, done={'N': 4}, time left 77 min",
+  "filed: 4 Chennai district stories (target 5), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":5,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
+  "ok groq/openai/gpt-oss-120b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (0s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (1s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "படப்பையில் திருட்டு பைக்கை பேஸ்புக்கில் விற்க விளம்பரம்: அரவிந்தராஜ் கைது",
-   "english_headline": "Man arrested in Padappai for advertising a stolen bike for sale on Facebook",
-   "category": "Crime & Safety",
-   "location": "Padappai, Chennai district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குற்றம்",
-    "loc": "படப்பை, சென்னை மாவட்டம்",
-    "hl1": "படப்பையில் திருட்டு பைக் விளம்பரம்",
-    "hl2": "3 இருசக்கர வாகனங்கள்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "அம்பத்தூரைச் சேர்ந்த <b>அரவிந்தராஜ் (30 வயது),</b> அஜித்தின்",
-       "திருடிய பைக்கைப் பேஸ்புக்கில் விற்பனைக்கு விளம்பரம் செய்தார்",
-       "படப்பை பகுதியில் நடந்த சம்பவம்"
-      ]
-     },
-     {
-      "title": "எப்படி சிக்கினார்?",
-      "lines": [
-       "அதிர்ச்சியடைந்த அஜித் படப்பை காவல் நிலையத்தில் புகார்",
-       "புகார்படி வழக்குப்பதிவு செய்து போலீசார் விசாரணை நடத்தினர்",
-       "டிச.30 (<b>டிச. 30</b>) அரவிந்தராஜ் கைது செய்யப்பட்டார்"
-      ]
-     },
-     {
-      "title": "பறிமுதல் விவரம்",
-      "lines": [
-       "திருடப்பட்ட வாகனம் உட்பட <b>3 இருசக்கர வாகனங்கள்</b> பறிமுதல்",
-       "சம்பவம் குறித்து தொடர் விசாரணை நடைபெறுகிறது"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "படப்பையில் திருட்டு பைக்கை பேஸ்புக்கில் விற்பனைக்கு விளம்பரம் செய்தவர் கைது செய்யப்பட்டார். அம்பத்தூரைச் சேர்ந்த அரவிந்தராஜ் (30 வயது), படப்பையைச் சேர்ந்த அஜித்தின் இருசக்கர வாகனத்தைத் திருடியதாக போலீசார் தெரிவித்தனர். பின்னர் அந்த வாகனத்தைப் பேஸ்புக்கில் விற்பனைக்கு விளம்பரம் செய்தார். இதனால் அதிர்ச்சியடைந்த அஜித், படப்பை காவல் நிலையத்தில் புகார் அளித்தார். புகாரின்படி வழக்குப்பதிவு செய்த போலீசார் விசாரணை நடத்தினர். டிச. 30 அன்று அரவிந்தராஜை போலீசார் கைது செய்தனர். அவரிடமிருந்து திருடப்பட்ட வாகனம் உட்பட 3 இருசக்கர வாகனங்கள் பறிமுதல் செய்யப்பட்டன. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 படப்பையில் திருட்டு பைக்கை பேஸ்புக்கில் விற்க விளம்பரம்: ஒருவர் கைது\n\n📰 முழு விவரம்:\nஅம்பத்தூரைச் சேர்ந்த அரவிந்தராஜ் (30 வயது), படப்பையைச் சேர்ந்த அஜித்தின் இருசக்கர வாகனத்தைத் திருடியதாக போலீசார் தெரிவித்தனர். அதை பேஸ்புக்கில் விற்பனைக்கு விளம்பரம் செய்தார். அதிர்ச்சியடைந்த அஜித் படப்பை காவல் நிலையத்தில் புகார் அளித்தார். புகாரின்படி வழக்குப்பதிவு செய்து விசாரணை நடத்திய போலீசார், டிச. 30 அன்று அரவிந்தராஜை கைது செய்தனர். அவரிடமிருந்து திருடப்பட்ட வாகனம் உட்பட 3 இருசக்கர வாகனங்கள் பறிமுதல் செய்யப்பட்டன.\n\n📍 இடம்: படப்பை, சென்னை மாவட்டம்\n🗓️ நாள்: டிச. 30\n👮 நடவடிக்கை: அரவிந்தராஜ் கைது; 3 இருசக்கர வாகனங்கள் பறிமுதல்\n\nStolen bike advertised on Facebook, man arrested in Padappai | Chennai news\n📍 படப்பை, சென்னை மாவட்டம் | 30 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Padappai #ChennaiNews #சென்னை",
-   "prompts": "A police officer in khaki uniform escorts a man in a white shirt and trousers away from a police station gate. The setting is the exterior of the Padappai police station in Chennai district, featuring a plain concrete building with a metal gate and a small paved forecourt. The arrested man is seen from behind, walking with his hands behind his back, while two other police officers stand nearby observing. Three two-wheelers are parked in a row on the pavement in the foreground, representing the seized vehicles. The scene is captured in daylight with clear visibility. The camera is at eye level, using a 35 mm lens to frame the police station entrance and the group of people, ensuring the context of the arrest is clear without showing faces. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of three two-wheelers parked side-by-side on a concrete pavement in front of a police station. The motorcycles are of different models, with one appearing to be a standard commuter bike, likely the stolen vehicle mentioned in the report. The wheels, handlebars, and body panels are clearly visible, showing no damage. In the blurred background, the khaki-clad legs of police officers can be seen standing near the vehicles. The lighting is bright daylight, casting sharp shadows of the bikes on the ground. The camera is slightly high, looking down at the vehicles to emphasize them as the seized property. This detail shot focuses on the objects central to the crime story, avoiding any readable text or logos on the bikes. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/the-advertiser-of-the-stolen-bike-arrested/4417937",
-   "published": "2026-12-30T22:59:02+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (30); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/5a9f5c01fe9e7728.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/8a44f1f7616b7417.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "சென்னையில் தினமும் 900 குடிநீர் மாதிரிகள் சோதனை: 163 மோட்டார்கள் பறிமுதல்",
-   "english_headline": "900 drinking water samples tested daily in Chennai; 163 illegal motors seized for sucking water",
-   "category": "Civic Issues",
-   "location": "Chennai city, Chennai district",
+   "tamil_headline": "புத்தாண்டு: மெரினா காமராஜர் சாலை, எலியட்ஸ் கடற்கரையில் இன்று இரவு முதல் போக்குவரத்து மாற்றம்",
+   "english_headline": "New Year traffic changes at Marina Kamarajar Salai and Elliot's Beach from tonight 7-8 PM to tomorrow 6 AM",
+   "category": "Roads & Transport",
+   "location": "Marina Kamarajar Salai and Elliot's Beach, Chennai city, Chennai district",
    "importance": "High",
-   "scope": "district",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குடிநீர் பாதுகாப்பு",
-    "loc": "சென்னை நகரம்",
-    "hl1": "சென்னையில் தினமும் 900 குடிநீர் சோதனை",
-    "hl2": "163 சட்டவிரோத மோட்டார்கள்",
-    "slides": [
-     {
-      "title": "தினசரி சோதனை",
-      "lines": [
-       "சென்னை குடிநீர் வாரியம் தினமும் <b>900</b> குடிநீர்",
-       "சென்னையின் <b>15</b> மண்டலங்களில் இருந்து மாதிரிகள்",
-       "குளோரின் அளவு, டிடிஎஸ் ஆகியவை ஆய்வு செய்யப்படுகின்றன"
-      ]
-     },
-     {
-      "title": "குளோரின்",
-      "lines": [
-       "குளோரின் அளவு <b>0.2 பிபிஎம்</b>க்குக் குறைந்தால்",
-       "இதற்கு ‘சூப்பர் குளோரினேஷன்’ என்று பெயர்",
-       "பாக்டீரியா, நுண்ணுயிரிகளை அழிக்க குளோரின்"
-      ]
-     },
-     {
-      "title": "சட்டவிரோத",
-      "lines": [
-       "டிசம்பர் <b>11</b>ஆம் தேதி முதல் <b>163</b> மோட்டார்கள் பறிமுதல்",
-       "திங்கள்கிழமை திருவொற்றியூர், தேனாம்பேட்டையில் <b>15</b>",
-       "மோட்டார் மூலம் தண்ணீர் உறிஞ்சினால் மற்ற வீடுகளுக்கு"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "சென்னையில் நாள்தோறும் 900 குடிநீர் மாதிரிகள் பரிசோதிக்கப்படுகின்றன. சென்னை குடிநீர் வாரியம், அதாவது மெட்ரோ வாட்டர், இந்தப் பணியைச் செய்கிறது. நகரின் 15 மண்டலங்களில் இருந்து மாதிரிகள் சேகரிக்கப்படுகின்றன. ஒவ்வொரு மாதிரியிலும் குளோரின் அளவும், கரைந்த திடப்பொருட்களின் அளவும், அதாவது டிடிஎஸ், ஆய்வு செய்யப்படுகின்றன. குளோரின் அளவு லிட்டருக்கு 0.2 பிபிஎம்க்குக் குறைவாக இருந்தால், கூடுதல் குளோரின் சேர்க்கப்படும். இதற்கு சூப்பர் குளோரினேஷன் என்று பெயர். கீழ்ப்பாக்கம், புழல், செம்பரம்பாக்கம், வடகுத்து சுத்திகரிப்பு நிலையங்களிலும் நெம்மேலி கடல்நீர் நிலையத்திலும் குளோரின் சேர்க்கப்படுகிறது. நோய் பரப்பும் கிருமிகளை அழிக்க திரவ குளோரின், சோடியம் ஹைப்போகுளோரைட், பிளீச்சிங் பவுடர் பயன்படுத்தப்படுகின்றன. இதோடு, மாதந்தோறும் சுமார் 2,500 மாதிரிகள் பாக்டீரியா பரிசோதனைக்கும் அனுப்பப்படுகின்றன. இதற்கிடையே, குடிநீர் விநியோக நேரத்தில் சட்டவிரோதமாக மோட்டார் பொருத்தி தண்ணீர் உறிஞ்சுவோர் மீது வாரியம் நடவடிக்கை எடுத்து வருகிறது. டிசம்பர் 11ஆம் தேதி முதல் நகரம் முழுவதும் 163 மோட்டார்கள் பறிமுதல் செய்யப்பட்டுள்ளன. திங்கள்கிழமை திருவொற்றியூர், தேனாம்பேட்டை மண்டலங்களில் மட்டும் 15 மோட்டார்கள் பிடிபட்டன. மோட்டார் மூலம் தண்ணீர் உறிஞ்சப்படுவதால், மற்ற குடியிருப்புகளுக்கு விநியோகம் பாதிக்கப்படுவதாக வாரிய அதிகாரிகள் தெரிவித்துள்ளனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚰 சென்னையில் தினமும் 900 குடிநீர் மாதிரிகள் சோதனை: 163 மோட்டார்கள் பறிமுதல்\n\n📰 முழு விவரம்:\nசென்னை குடிநீர் வாரியம் நாள்தோறும் சுமார் 900 குடிநீர் மாதிரிகளைச் சேகரித்துப் பரிசோதிக்கிறது. நகரின் 15 மண்டலங்களிலும் மாதிரிகள் எடுக்கப்பட்டு, குளோரின் அளவும் டிடிஎஸ் அளவும் ஆய்வு செய்யப்படுகின்றன. குளோரின் அளவு லிட்டருக்கு 0.2 பிபிஎம்க்குக் கீழே குறைந்தால், கூடுதல் குளோரின் சேர்த்துச் சரிசெய்யப்படும். இதற்கு ‘சூப்பர் குளோரினேஷன்’ என்று பெயர்.\nகீழ்ப்பாக்கம், புழல், செம்பரம்பாக்கம், வடகுத்து சுத்திகரிப்பு நிலையங்கள், நெம்மேலி கடல்நீர் நிலையம், நகரின் நீர்த்தேக்கங்கள் ஆகியவற்றில் குளோரின் சேர்க்கப்படுகிறது. மாதந்தோறும் சுமார் 2,500 மாதிரிகள் பாக்டீரியா பரிசோதனைக்கும் அனுப்பப்படுகின்றன.\nகுடிநீர் விநியோக நேரத்தில் சட்டவிரோதமாக மோட்டார் பொருத்தித் தண்ணீர் உறிஞ்சுவோர் மீது நடவடிக்கை தொடர்கிறது. டிசம்பர் 11ஆம் தேதி முதல் 163 மோட்டார்கள் பறிமுதல். திங்கள்கிழமை திருவொற்றியூர், தேனாம்பேட்டை மண்டலங்களில் மட்டும் 15 மோட்டார்கள் பிடிபட்டன. இதனால் மற்ற குடியிருப்புகளுக்குக் குடிநீர் விநியோகம் பாதிக்கப்படுகிறது.\n\nChennai drinking water tests, illegal motors seized | Chennai news\n📍 சென்னை நகரம், சென்னை மாவட்டம் | 31 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #குடிநீர் #சென்னை",
-   "prompts": "A Chennai Metro Water lab technician in a white apron and gloves holds a row of labelled water sample bottles up to the light at a city water testing point, with several more filled sample bottles arranged on a steel tray beside him. Behind him is a plain concrete wall and a stainless-steel tank, with a second staff member in a uniform shirt writing on a clipboard. The setting shows a clean utility lab area in a Chennai city water works, with a blue plastic water drum and white chlorine containers stacked along the wall. Daylight from a window falls across the bench. Shot at eye level, 35 mm, wide enough to show the lab, the samples and the staff, with the faces of people turned away or out of focus. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of several illegal electric motors seized from a house connection in a Chennai residential street, lying on a concrete floor beside coiled black cables and a bundle of cut-off PVC pipes. Behind them a yellow-green overhead water tank stands on a rooftop edge, and a small heap of drinking water pots sits by a public tap in the background. Two Metro Water officials in uniform shirts stand far back at the edge of the frame, seen from behind. Bright daytime light with soft shadows, shot from slightly high, 35 mm, detail-focused on the motors and pipes with the street around them blurred. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/safe-drinking-water-chennai-testing-drinking-water-samples/amp",
-   "published": "2026-12-30T21:51:42+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 122 ('குடிநீரில் உள்ள நோய்களைப் பரப்பக்கூடிய பாக்டீரியா மற்றும் நு'); 132 ('குடிநீரில் உள்ள நோய்களைப் பரப்பக்கூடிய பாக்டீரியா மற்றும் நு'); 54 ('குடிநீரில் உள்ள நோய்களைப் பரப்பக்கூடிய பாக்டீரியா மற்றும் நு'); 43 ('மையங்கள், 43 லாரி குடிநீர் நிரப்பும் நிலையங்கள், பொது குடிநீ')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/f8d3544b3cf16b27.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/b8f111aa13f6dac2.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "அம்பத்தூர், கொரட்டூரில் அடுத்தடுத்து இரண்டு பைக்குகள் திருட்டு",
-   "english_headline": "Two bikes stolen one after another in Ambattur and Koratur",
-   "category": "Crime & Safety",
-   "location": "Ambattur, Koratur, Chennai district",
-   "importance": "Medium",
    "scope": "local",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "பைக் திருட்டு",
-    "loc": "அம்பத்தூர், கொரட்டூர்",
-    "hl1": "அம்பத்தூர், கொரட்டூரில் அடுத்தடுத்து",
-    "hl2": "இரண்டு பைக்குகள் திருட்டு",
+    "cat": "போக்குவரத்து மாற்றம்",
+    "loc": "சென்னை, மெரினா",
+    "hl1": "மெரினா, எலியட்ஸ் கடற்கரையில்",
+    "hl2": "டிச.31 இரவு முதல் ஜன.1 காலை",
     "slides": [
      {
-      "title": "முதல் சம்பவம்",
+      "title": "எப்போது?",
       "lines": [
-       "அம்பத்தூர், சூரப்பட்டு பாரதிதாசன் நகரில் பைக் திருட்டு",
-       "தர்மன், 30 வயது, வீட்டு வாசலில் நிறுத்திய பைக் திருடுபோனது",
-       "சி.சி.டி.வி.யில் மர்மநபர் திருடிச் செல்வது பதிவாகியுள்ளது"
+       "டிச.31 இரவு <b>7 மணி</b> முதல் ஜன.1 காலை <b>6 மணி</b> வரை",
+       "காமராஜர் சாலை: இரவு <b>8 மணி</b> முதல் நாளை (ஜன.1) காலை <b>6",
+       "எலியட்ஸ் கடற்கரை: இரவு <b>8 மணி</b> முதல் நாளை காலை <b>6 மணி</b> வரை"
       ]
      },
      {
-      "title": "இரண்டாம் சம்பவம்",
+      "title": "எந்தச் சாலைகள்?",
       "lines": [
-       "கொரட்டூரில் தங்கி மளிகைப் பொருட்கள் டெலிவரி செய்யும்",
-       "அவர் பணிபுரியும் நிறுவனத்தின் வெளியே நிறுத்திய பைக் திருட்டு",
-       "டிச.29 அளித்த புகாரின்படி வழக்குப் பதிவு"
+       "காமராஜர் சாலை: போர் நினைவிடம் முதல் கலங்கரை விளக்கம் வரை",
+       "கடற்கரை உட்புற சாலையில் இரவு 7 மணி முதல் வாகனங்கள் நிறுத்த",
+       "வெளியேற கலங்கரை விளக்கம் சந்திப்பு வழியாக மட்டுமே அனுமதி"
       ]
      },
      {
-      "title": "போலீஸ் நடவடிக்கை",
+      "title": "மாற்றுப் பாதைகள்",
       "lines": [
-       "புதூர் போலீசார் முதல் திருட்டு குறித்து விசாரணை",
-       "கொரட்டூர் போலீசார் இரண்டாம் திருட்டு குறித்து விசாரணை",
-       "இரண்டு வழக்குகளிலும் விசாரணை தொடர்கிறது"
+       "அடையாறில் இருந்து வரும் வாகனங்கள் கிரீன்வேஸ் சாலை",
+       "டாக்டர் ஆர்.கே. சாலையில் இருந்து வருவோர் வி.எம். தெரு",
+       "பாரிஸ் சந்திப்பில் இருந்து வருவோர் ரிசர்வ் வங்கி"
+      ]
+     },
+     {
+      "title": "கவனிக்க வேண்டியவை",
+      "lines": [
+       "குடிபோதை, அதிவேகம், தலைக்கவசம் இல்லாமல் ஓட்டுவோர் மீது",
+       "ANPR, CCTV கேமராக்கள் மூலம் தொடர் கண்காணிப்பு",
+       "வாகனங்களை நிறுத்த பெசன்ட் நகர் சாலைகளில் ஏற்பாடு"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "அம்பத்தூர், கொரட்டூர் பகுதிகளில் அடுத்தடுத்து இரண்டு பைக்குகள் திருடப்பட்டுள்ளன. அம்பத்தூர், சூரப்பட்டு பாரதிதாசன் நகர் இரண்டாவது தெருவைச் சேர்ந்த தர்மன், 30 வயது. அவர் நேற்று முன்தினம் இரவு தனது பைக்கை வீட்டு வாசலில் நிறுத்தியிருந்தார். காலையில் பார்த்தபோது பைக் திருடுபோயிருந்தது. அப்பகுதி சி சி டி வி யில் ஒரு மர்மநபர் பைக்கைத் திருடிச் செல்வது பதிவாகியுள்ளது. புதூர் போலீசார் விசாரணை நடத்தி வருகின்றனர். இதேபோல், திருவண்ணாமலை மாவட்டத்தைச் சேர்ந்த வேலுச்சாமி, 24 வயது, கொரட்டூரில் தங்கி மளிகைப் பொருட்களை டெலிவரி செய்கிறார். அவர் பணிபுரியும் நிறுவனத்தின் வெளியே நிறுத்தியிருந்த அவரது பைக்கையும் மர்மநபர்கள் திருடிச் சென்றனர். டிசம்பர் 29 அன்று அவர் அளித்த புகாரின்படி, கொரட்டூர் போலீசார் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 அம்பத்தூர், கொரட்டூரில் அடுத்தடுத்து பைக் திருட்டு\n\n📰 முழு விவரம்:\nஅம்பத்தூர், கொரட்டூர் பகுதிகளில் நிறுத்தப்பட்டிருந்த இரண்டு பைக்குகளை மர்மநபர்கள் திருடிச் சென்றனர்.\nஅம்பத்தூர், சூரப்பட்டு பாரதிதாசன் நகர் இரண்டாவது தெருவைச் சேர்ந்த தர்மன், 30 வயது, நேற்று முன்தினம் இரவு வீட்டு வாசலில் பைக்கை நிறுத்தியிருந்தார். காலையில் பைக் திருடுபோனது தெரியவந்தது. அப்பகுதி சி.சி.டி.வி.யில் ஒரு மர்மநபர் பைக்கைத் திருடிச் செல்வது பதிவாகியுள்ளது.\nதிருவண்ணாமலை மாவட்டத்தைச் சேர்ந்த வேலுச்சாமி, 24 வயது, கொரட்டூரில் தங்கி மளிகைப் பொருட்கள் டெலிவரி செய்கிறார். அவர் பணிபுரியும் நிறுவனத்தின் வெளியே நிறுத்தியிருந்த அவரது பைக்கையும் மர்மநபர்கள் திருடிச் சென்றனர்.\n👮 நடவடிக்கை: தர்மன் பைக் திருட்டு குறித்து புதூர் போலீசார் விசாரித்து வருகின்றனர். வேலுச்சாமி அளித்த புகாரின்படி கொரட்டூர் போலீசார் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர்.\n\nTwo bike thefts in Ambattur and Koratur | Chennai news\n📍 அம்பத்தூர், கொரட்டூர், சென்னை மாவட்டம் | 30 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Ambattur #ChennaiNews #சென்னை",
-   "prompts": "Two empty two-wheelers stand parked on a narrow Chennai residential street in Ambattur at dawn, their kickstands down and no one beside them, while a lone figure seen from behind in a shirt and trousers stands near a plain house gate looking at the empty spot where a bike used to be. Behind them are small concrete houses with iron grills, a tangle of electric wires on a pole, and a few parked bicycles along the roadside, with a faint grey morning light and no traffic on the lane. Wider view on the street, the figure small in the frame, the rest of the lane fading into soft haze. Shot at eye level on a 35 mm lens, daylight, calm and quiet, the mood of a theft discovered in the morning. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a CCTV camera mounted high on the wall of a house or office in Chennai, its black lens pointed down toward an empty patch of parking area where a two-wheeler's kickstand mark and a few dry leaves are visible on the cement floor. Beside it, the edge of a motorbike's footrest and a bit of its rear tyre are seen at the frame's edge, showing where the vehicle used to stand. The wall is painted in faded cream with damp patches and a rusted iron bracket, and the soft early-morning light from the side picks out the texture of the concrete. Shot slightly from below at a tight angle on a 50 mm lens, shallow depth of field, no readable text or logos. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/crime-and-bike-thefts-in-ambattur-korattur-in-a-row/4417936",
-   "published": "2026-12-30T23:40:03+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script copies the article word for word (15 words in a row, 18% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence; caption copies the article word for word (15 words in a row, 31% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
+   "reel_script": "மெரினா காமராஜர் சாலையும் எலியட்ஸ் கடற்கரையும் டிசம்பர் 31 இரவு முதல் நாளை, ஜனவரி 1ஆம் தேதி, காலை வரை மூடப்படும். புத்தாண்டு கொண்டாட்டத்துக்காக ஏராளமானோர் கூடுவார்கள் என எதிர்பார்க்கப்படுவதால் சென்னை போக்குவரத்து காவல்துறை இந்த மாற்றங்களை அறிவித்துள்ளது. டிசம்பர் 31 இரவு 7 மணி முதல் நாளை, ஜனவரி 1ஆம் தேதி, காலை 6 மணி வரை கடற்கரை உட்புற சாலை போக்குவரத்துக்கு மூடப்படும். அதே நேரத்தில் இரவு 8 மணி முதல் நாளை, ஜனவரி 1ஆம் தேதி, காலை 6 மணி வரை காமராஜர் சாலை போர் நினைவிடம் முதல் கலங்கரை விளக்கம் வரை மூடப்படும். அடையாறில் இருந்து வரும் வாகனங்கள் கிரீன்வேஸ் சாலை வழியாக மாற்றுப் பாதையில் செல்லலாம். பாரிஸ் சந்திப்பில் இருந்து வருவோர் ரிசர்வ் வங்கி சுரங்கப்பாதை வழியாகச் செல்லலாம். வாகனங்கள் நிறுத்த பெசன்ட் நகர் சாலைகளில் ஏற்பாடு செய்யப்பட்டுள்ளது. குடிபோதை, அதிவேகம், தலைக்கவசம் இல்லாமல் வாகனம் ஓட்டுவோர் மீது வழக்குப் பதிவு செய்யப்படும். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚦 புத்தாண்டு இரவு மெரினாவில் போக்குவரத்து மாற்றம்: டிசம்பர் 31 இரவு 7 மணி முதல் நாளை (ஜனவரி 1) காலை 6 மணி வரை\n\n📰 முழு விவரம்:\nபுத்தாண்டு கொண்டாட்டத்துக்காக மெரினா, எலியட்ஸ் கடற்கரைக்கு ஏராளமானோர் வருவார்கள் என எதிர்பார்க்கப்படுவதால் சென்னை போக்குவரத்து காவல்துறை சில மாற்றங்களை அறிவித்துள்ளது. டிசம்பர் 31 இரவு 7 மணி முதல் நாளை (ஜனவரி 1) காலை 6 மணி வரை கடற்கரை உட்புற சாலை மூடப்படும்; அந்நேரத்தில் வாகனங்கள் நிறுத்த அனுமதி இல்லை. வெளியேற கலங்கரை விளக்கம் சந்திப்பு வழியாக மட்டுமே அனுமதிக்கப்படும். இரவு 8 மணி முதல் நாளை (ஜனவரி 1) காலை 6 மணி வரை காமராஜர் சாலை போர் நினைவிடம் முதல் கலங்கரை விளக்கம் வரை மூடப்படும். அடையாறு பகுதியில் இருந்து காமராஜர் சாலைக்குச் செல்லும் வாகனங்கள் கிரீன்வேஸ் சாலை, தெற்கு கால்வாய் சந்திப்பில் திருப்பிவிடப்பட்டு மந்தைவெளி, ஆர்.ஏ.புரம் 2வது மெயின் ரோடு, ஆர்.கே. மட் ரோடு, லஸ், மயிலாப்பூர் வழியாகச் செல்லலாம். டாக்டர் ஆர்.கே. சாலையில் இருந்து வருவோர் வி.எம். தெரு சந்திப்பில் திருப்பிவிடப்படுவர். பாரிஸ் சந்திப்பில் இருந்து வருவோர் ரிசர்வ் வங்கி சுரங்கப்பாதை வழியாக வாலாஜா பாயின்ட், அண்ணா சாலை வழியாகச் செல்லலாம். வாலாஜா சந்திப்பிலிருந்து காமராஜர் சாலை நோக்கி வாகனங்கள் அனுமதிக்கப்படாது. கொடி மரச் சாலையில் இரவு 8 மணி முதல் வாலாஜா பாயின்ட்டில் இருந்து போர் நினைவுச்சின்னம் நோக்கி வாகனங்கள் அனுமதி இல்லை. எலியட்ஸ் கடற்கரை பகுதியில் இரவு 8 மணி முதல் நாளை (ஜனவரி 1) காலை 6 மணி வரை 6வது அவென்யூ நோக்கி வாகனங்கள் அனுமதிக்கப்படாது. வாகனங்களை நிறுத்த பெசன்ட் நகர் 2, 3, 4, 5வது அவென்யூ மற்றும் 3, 4வது மெயின் ரோடுகளில் ஒற்றை வரிசை ஏற்பாடு செய்யப்பட்டுள்ளது. குடிபோதை, அதிவேகம், தலைக்கவசம் அணியாமல் வாகனம் ஓட்டுவோர் மீது வழக்குப் பதிவு செய்யப்படும். ANPR, CCTV கேமராக்கள், Vehicle Interceptor வாகனங்கள் மூலம் கண்காணிப்பு தொடரும்.\n\n📍 மெரினா, எலியட்ஸ் கடற்கரை, சென்னை மாவட்டம் | 31 டிசம்பர் 2026\n\nNew Year traffic changes Marina Beach Chennai | Chennai news\n\nமாற்றுப் பாதையை முன்கூட்டியே பார்த்துப் பயணம் செய்யுங்கள். தேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Marina #ChennaiNews #சென்னை",
+   "prompts": "Police in khaki stand behind white-and-red barricades across a wide, empty Kamarajar Salai at night as the Marina beach road is closed for New Year celebrations. Sea-facing side is the Marina beach with dark waves and a faint line of lights; the road is lined with tall street lamps and the grey stone of the War Memorial area in the distance. A few two-wheelers and an autorickshaw stop short of the barricade, their riders in shirts and trousers seen from behind, and a town bus waits at a distance with its headlights on. Crowds of men and women, some in sarees and salwar, walk toward the beach in small groups, filmed from behind. Night time, lit only by street lamps and vehicle headlights, clear sky. Camera at eye level, 35 mm, wide enough to show the closed road, barricades and the beach ahead, no readable signboards. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a row of orange-and-white traffic cones and a folded metal police barricade placed across the middle of a dark asphalt road at night, with a diversion arrow board turned away from the lens so its text is not visible. Behind the barricade, the blurred shapes of police in khaki stand watch, and a few two-wheelers wait at the edge of the frame. Streetlamp glow reflects on the wet road surface. Night time, cool light, camera low and close at 35 mm focusing on the barricade and cones with the empty closed road stretching into the background. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinakaran.com/district/newyear_marina_kamarajarroad_beach/amp",
+   "published": "2026-12-31T01:26:22+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption copies the article word for word (21 words in a row, 18% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/34d2ec1a3beb9b8e.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/7a8ea7549d1c45bb.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/178850a6c8b496fc.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/2e0ffa24c6b913d5.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "சென்னை ஹோட்டல், விடுதிகளில் போலீஸ் அதிரடி சோதனை: போதை பொருள் பதுக்கல் தொடர்பாக",
+   "english_headline": "Chennai police raid hotels and private lodges over drug stockpiling ahead of New Year celebrations",
+   "category": "Crime & Safety",
+   "location": "Chennai, Chennai district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "போதை பொருள் சோதனை",
+    "loc": "சென்னை",
+    "hl1": "சென்னை ஹோட்டல், விடுதிகளில் போலீஸ் சோதனை",
+    "hl2": "போதை பொருள் பதுக்கல் தகவல்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "போதை பொருள் பதுக்கல் தொடர்பாக போலீசார் சோதனை",
+       "ஹோட்டல்கள், தனியார் தங்கும் விடுதிகளில் சோதனை",
+       "டிச.29 ஒரே நேரத்தில் சோதனை நடத்தப்பட்டது"
+      ]
+     },
+     {
+      "title": "ஏன் சோதனை?",
+      "lines": [
+       "நாளை (ஜன.1) <b>ஆங்கில புத்தாண்டு</b> பிறக்க உள்ளது",
+       "போதை கொண்டாட்டத்துக்காக பொருட்கள் பதுக்கல் என தகவல்",
+       "ஏ.என்.டி.எப். போலீசாருக்கு தகவல் கிடைத்தது"
+      ]
+     },
+     {
+      "title": "நடவடிக்கை",
+      "lines": [
+       "சந்தேக நபர்கள் பிடிக்கப்பட்டு விசாரணை நடக்கிறது",
+       "சில தினங்களுக்கு முன் மெரினா உள்ளிட்ட கடற்கரைகளில் சோதனை",
+       "தமிழக காவல் துறையில் ஏ.என்.டி.எப். படை உருவாக்கப்பட்டுள்ளது"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சென்னையில் ஹோட்டல்கள் மற்றும் தனியார் தங்கும் விடுதிகளில் போலீசார் அதிரடி சோதனை நடத்தினர். போதை பொருள் பதுக்கல் தொடர்பாக டிசம்பர் 29 அன்று ஒரே நேரத்தில் இந்தச் சோதனை நடந்தது. நாளை, ஜனவரி 1ஆம் தேதி, ஆங்கில புத்தாண்டு பிறக்க உள்ளதால், போதை கொண்டாட்டத்திற்காக பொருட்கள் பதுக்கி வைக்கப்பட்டிருப்பதாக ஏ என் டி எப் போலீசாருக்கு தகவல் கிடைத்தது. இதையடுத்து இந்தச் சோதனை நடத்தப்பட்டது. போதை பொருள் பதுக்கல் தொடர்பாக சந்தேக நபர்கள் பிடிக்கப்பட்டு விசாரிக்கப்பட்டு வருகின்றனர். இதற்கு முன், சில தினங்களுக்கு முன், இரவு 10 மணி முதல் காலை 6 மணி வரை மெரினா உள்ளிட்ட கடற்கரைகளிலும் சோதனை நடத்தப்பட்டது. தமிழக காவல் துறையில் போதை பொருள் ஒழிப்புக்காக ஏ என் டி எப் படை உருவாக்கப்பட்டுள்ளது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சென்னையில் ஹோட்டல், தனியார் விடுதிகளில் போலீஸ் அதிரடி சோதனை\n\n📰 முழு விவரம்:\nபோதை பொருள் பதுக்கல் தொடர்பாக, சென்னையில் உள்ள ஹோட்டல்கள் மற்றும் தனியார் தங்கும் விடுதிகளில் டிசம்பர் 29 அன்று ஒரே நேரத்தில் போலீசார் சோதனை நடத்தினர்.\nநாளை (ஜனவரி 1) ஆங்கில புத்தாண்டு பிறக்க உள்ளதால், போதை கொண்டாட்டத்திற்காக மர்ம நபர்கள் போதை பொருட்களை பதுக்கி வைத்திருப்பதாக ஏ.என்.டி.எப். போலீசாருக்கு தகவல் கிடைத்தது. அதன் அடிப்படையில் இந்தச் சோதனை நடத்தப்பட்டது.\nபோதை பொருள் பதுக்கல் தொடர்பாக சந்தேக நபர்கள் பிடிக்கப்பட்டு விசாரிக்கப்பட்டு வருவதாக போலீசார் தெரிவித்தனர்.\nசில தினங்களுக்கு முன், இரவு 10 மணி முதல் காலை 6 மணி வரை மெரினா உள்ளிட்ட கடற்கரைகளிலும் போலீசார் சோதனை நடத்தினர்.\nதமிழக காவல் துறையில் போதை பொருள் ஒழிப்புக்காக ஏ.என்.டி.எப். படை உருவாக்கப்பட்டுள்ளது.\n\nChennai police raid hotels over drug stockpiling before New Year | Chennai news\n📍 சென்னை, சென்னை மாவட்டம் | 31 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #சென்னை #போதைப்பொருள்",
+   "prompts": "A line of Tamil Nadu police in khaki uniforms walks into the lobby of a multi-storey hotel in Chennai city at night, with a white police jeep parked at the entrance under the yellow glow of street lights. Plainclothes ANTF officers follow behind, seen from the back and far away, while a hotel receptionist stands behind a wooden counter in the lit lobby. The scene reflects a pre-New Year raid, with the mood tense but orderly. Two detained suspects, seen only from behind and slightly blurred, stand near the lift with their hands in front. Shot at eye level on a 35 mm lens, wide enough to show the full lobby, the entrance and the parked jeep, with a dark evening sky visible through the glass doors. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a wooden table in a small private lodge room in Chennai, where several small sealed packets and plastic pouches of seized narcotic contraband lie in a neat row beside a few empty plastic bags. Behind the table, a khaki-clad police officer's sleeve and hand are visible, slightly out of focus, placing an evidence tray on the surface. A plain cotton bedspread and a standard fan are visible in the background of the dim room. Harsh tube light from above casts a cold, clinical glow on the objects. Shot at eye level, 35 mm, medium-close framing so the seized goods are the clear focus, with no readable labels or text visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/drug-hoarding-police-raid-hotels-hostels/4417842",
+   "published": "2026-12-30T22:01:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: day word wrong: the draft says நாளை, written from the paper of 30 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/70cc417d1dcd405a.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/cafeb2cb225f9266.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "நீர்பிடிப்பு பகுதியில் மழை: புழல் ஏரிக்கு ஒரு மாதத்திற்குப் பிறகு நீர்வரத்து",
+   "english_headline": "Rain in catchment areas brings inflow to Puzhal lake after a month",
+   "category": "Weather & Agriculture",
+   "location": "Puzhal, Chennai district",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மழை & குடிநீர்",
+    "loc": "புழல், சென்னை",
+    "hl1": "புழல் ஏரிக்கு மீண்டும் நீர்வரத்து",
+    "hl2": "160 கன அடி வரத்து",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "நீர்பிடிப்பு பகுதிகளில் பெய்த மழையால் புழல் ஏரிக்கு <b>160",
+       "ஒரு மாதத்திற்குப் பிறகு நீர்வரத்து தொடங்கியது",
+       "செங்குன்றம், புழல் சுற்றுவட்டாரப் பகுதிகளில் மழை"
+      ]
+     },
+     {
+      "title": "மழை அளவு",
+      "lines": [
+       "நேற்று முன்தினம் பரவலாக மிதமான மழை",
+       "அதிகபட்சமாக சோழவரத்தில் <b>3 செமீ</b> மழை",
+       "செங்குன்றத்தில் <b>2 செமீ</b> மழை பதிவு"
+      ]
+     },
+     {
+      "title": "ஏரி நிலவரம்",
+      "lines": [
+       "புழல் ஏரி கொள்ளளவு <b>3300 மில்லியன் கன அடி</b>",
+       "தற்போது <b>1841 மில்லியன் கன அடி</b> நீர் இருப்பு",
+       "நீர் இருப்பு <b>55.79 சதவீதம்</b>"
+      ]
+     },
+     {
+      "title": "குடிநீர் நிலவரம்",
+      "lines": [
+       "சென்னை குடிநீருக்காக <b>137 கன அடி</b> நீர் திறப்பு",
+       "பருவமழை குறைவால் நீர்நிலைகள் வறண்டன",
+       "கோடையில் குடிநீர் தட்டுப்பாடு அபாயம்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "புழல் ஏரிக்கு ஒரு மாதத்திற்குப் பிறகு மீண்டும் நீர்வரத்து தொடங்கியுள்ளது. நீர்பிடிப்பு பகுதிகளில் பெய்த மழையால் வினாடிக்கு 160 கன அடி தண்ணீர் ஏரிக்கு வருகிறது. நேற்று முன்தினம் செங்குன்றம், புழல் சுற்றுவட்டாரப் பகுதிகளில் பரவலாக மிதமான மழை பெய்தது. அதிகபட்சமாக சோழவரத்தில் 3 செமீ மழையும், செங்குன்றத்தில் 2 செமீ மழையும் பதிவாகியுள்ளது. 3300 மில்லியன் கன அடி கொள்ளளவு கொண்ட புழல் ஏரியில் தற்போது 1841 மில்லியன் கன அடி நீர் இருப்பு உள்ளது. இது 55.79 சதவீதம் ஆகும். ஏரியின் நீர்மட்டம் 21.2 அடி உயரத்தில் 13.79 அடியாக உள்ளது. சென்னை குடிநீருக்காக புழல் ஏரியிலிருந்து 137 கன அடி தண்ணீர் திறக்கப்பட்டு வருகிறது. இந்த ஆண்டு பருவமழை இயல்பை விட மிகவும் குறைவாகப் பதிவானதால், சென்னை மற்றும் புறநகர் நீர்நிலைகள் வறண்டு காணப்படுகின்றன. கோடையில் குடிநீர் தட்டுப்பாடு ஏற்படும் அபாயம் உள்ளது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌧️ புழல் ஏரிக்கு மீண்டும் நீர்வரத்து: 160 கன அடி தண்ணீர் வருகிறது\n\n📰 முழு விவரம்:\nநீர்பிடிப்பு பகுதிகளில் பெய்த மழையால் ஒரு மாதத்திற்குப் பிறகு புழல் ஏரிக்கு மீண்டும் நீர்வரத்து தொடங்கியுள்ளது. வினாடிக்கு 160 கன அடி தண்ணீர் ஏரிக்கு வருகிறது.\nநேற்று முன்தினம் செங்குன்றம், புழல் சுற்றுவட்டாரப் பகுதிகளில் பரவலாக மிதமான மழை பெய்தது. அதிகபட்சமாக சோழவரத்தில் 3 செமீ, செங்குன்றத்தில் 2 செமீ மழை பதிவானது.\nபுழல் ஏரியின் கொள்ளளவு 3300 மில்லியன் கன அடி. தற்போது 1841 மில்லியன் கன அடி நீர் இருப்பு உள்ளது; இது 55.79 சதவீதம். ஏரி நீர்மட்டம் 21.2 அடி உயரத்தில் 13.79 அடியாக உள்ளது.\nசென்னை குடிநீருக்காக புழல் ஏரியிலிருந்து 137 கன அடி தண்ணீர் திறக்கப்பட்டு வருகிறது.\nஇந்த ஆண்டு பருவமழை இயல்பை விட மிகவும் குறைவாகப் பதிவானதால் தமிழ்நாட்டில் லட்சக்கணக்கான ஏக்கர் பயிர்கள் காய்ந்து வருகின்றன. சென்னை மற்றும் புறநகர் நீர்நிலைகளும் வறண்டுள்ளதால் கோடையில் குடிநீர் தட்டுப்பாடு ஏற்படும் அபாயம் உள்ளது.\n\nPuzhal lake inflow resumes after rain | Chennai news\n📍 புழல், சென்னை மாவட்டம் | 31 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Puzhal #ChennaiRain #ChennaiNews",
+   "prompts": "A wide view across the Puzhal lake reservoir on the outskirts of Chennai, its water surface still low, with the grey-green banks and a dry margin of cracked mud showing around the edges. Thin streams of fresh rainwater flow in from the catchment slopes and fields at the far side, visible as glistening channels running toward the lake after a recent light shower. The sky is overcast and freshly washed, with soft light on the water and a few rain clouds drifting. Near the bank, a small group of workers in shirts and veshti stand far off, seen from behind, watching the water. Patches of dry grass and a few tall trees frame the scene. Camera at eye level, 35 mm, wide enough to show the lake, the banks and the incoming water together. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the water inflow at the lake edge, where rainwater trickles over wet, cracked earth and gathers into a shallow flow entering the reservoir. Small ripples spread across the still surface, and the dry mud banks show the recent drop in the water level. A few stones and dry reeds are half submerged in the newly arriving water. Soft overcast light gives the water a muted grey sheen, and the background is a blurred edge of the lake with distant grey clouds. No people are in focus; the focus is on the thin stream meeting the lake. Camera low and close, 50 mm, shallow depth of field. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinakaran.com/district/catchment_area_rainfall_puzhal_lake/amp",
+   "published": "2026-12-31T01:27:06+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('செங்குன்றம், புழல் சுற்றுவட்டார பகுதிகளில் நேற்று முன்தினம் ')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/437a036423975648.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/55a57ba487c15a92.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "செங்குன்றம் அருகே மெடிக்கல் ஷாப் பூட்டை உடைத்து ரூ.20 ஆயிரம் கொள்ளை: 3 பேர் கைது",
+   "english_headline": "Three arrested for breaking the shutter of a medical shop near Sengundram and stealing Rs.20,000",
+   "category": "Crime & Safety",
+   "location": "Thirthankarai Yumpattu Sothupakkam Road, Sengundram, Chennai district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கொள்ளை வழக்கு",
+    "loc": "செங்குன்றம், சென்னை",
+    "hl1": "செங்குன்றம் அருகே கடையில் கொள்ளை: 3",
+    "hl2": "ரூ.20 ஆயிரம் திருட்டு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "செங்குன்றம் அருகே தனியார் மெடிக்கல் ஷாப் பூட்டு",
+       "ரூ.<b>20 ஆயிரம்</b> கொள்ளையடிக்கப்பட்டது",
+       "கடை நடத்துபவர் ஆனந்தன் (45 வயது) புகார் கொடுத்தார்"
+      ]
+     },
+     {
+      "title": "கைதானவர்கள்",
+      "lines": [
+       "சக்தி (23 வயது), பிரேம்குமார் (22 வயது), சஞ்சய் (21 வயது)",
+       "மூவரும் சென்னை புளியந்தோப்பு நேரு நகரைச் சேர்ந்தவர்கள்",
+       "கண்காணிப்பு கேமரா ஆய்வுக்குப் பின் கைது"
+      ]
+     },
+     {
+      "title": "நடவடிக்கை",
+      "lines": [
+       "பயன்படுத்திய <b>2 மோட்டார் சைக்கிள்கள்</b> பறிமுதல்",
+       "பொன்னேரி நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டனர்",
+       "புழல் சிறையில் அடைக்கப்பட்டனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "செங்குன்றம் அருகே மெடிக்கல் ஷாப் பூட்டை உடைத்து ரூ.20 ஆயிரம் கொள்ளையடிக்கப்பட்டது. தீர்த்தங்கரையும்பட்டு சோத்துப்பாக்கம் சாலையில் உள்ள தனியார் மெடிக்கல் ஷாப்பை ஆனந்தன் (45 வயது) நடத்தி வருகிறார். அவர் கடையை சம்பவத்தன்று இரவு பூட்டிவிட்டுச் சென்றார். நேற்று முன்தினம் காலை கடையைத் திறக்க வந்தபோது ஷட்டரின் பூட்டு உடைக்கப்பட்டிருந்தது. உள்ளே சென்று பார்த்தபோது ரூ.20 ஆயிரம் கொள்ளையடிக்கப்பட்டிருந்தது. ஆனந்தன் செங்குன்றம் காவல் நிலையத்தில் புகார் கொடுத்தார். செங்குன்றம் குற்றப்பிரிவு போலீசார் வழக்குப் பதிவு செய்தனர். அந்தப் பகுதியில் உள்ள கண்காணிப்பு கேமராக்களை ஆய்வு செய்து கொள்ளையர்களைத் தேடினர். சென்னை புளியந்தோப்பு நேரு நகர் 4வது தெருவைச் சேர்ந்த சக்தி (23 வயது), பிரேம்குமார் (22 வயது), சஞ்சய் என்கிற ஸ்வீட் சஞ்சய் (21 வயது) ஆகிய மூவரும் கைது செய்யப்பட்டனர். அவர்கள் பயன்படுத்திய இரண்டு மோட்டார் சைக்கிள்கள் பறிமுதல் செய்யப்பட்டன. மூவரும் பொன்னேரி நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டு புழல் சிறையில் அடைக்கப்பட்டனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 செங்குன்றம் அருகே மெடிக்கல் ஷாப் பூட்டை உடைத்து ரூ.20 ஆயிரம் கொள்ளை: 3 பேர் கைது\n\n📰 முழு விவரம்:\nசெங்குன்றம் அடுத்த தீர்த்தங்கரையும்பட்டு சோத்துப்பாக்கம் சாலையில் உள்ள தனியார் மெடிக்கல் ஷாப்பை ஆனந்தன் (45 வயது) நடத்தி வருகிறார். சம்பவத்தன்று இரவு கடையைப் பூட்டிச் சென்றார். நேற்று முன்தினம் காலை கடையைத் திறக்க வந்தபோது ஷட்டரின் பூட்டு உடைக்கப்பட்டிருந்தது. உள்ளே ரூ.20 ஆயிரம் கொள்ளையடிக்கப்பட்டிருந்தது. செங்குன்றம் காவல் நிலையத்தில் புகார் அளிக்கப்பட்டது. செங்குன்றம் குற்றப்பிரிவு போலீசார் வழக்குப் பதிவு செய்து கண்காணிப்பு கேமராக்களை ஆய்வு செய்தனர். இதில் சக்தி (23 வயது), பிரேம்குமார் (22 வயது), சஞ்சய் என்கிற ஸ்வீட் சஞ்சய் (21 வயது) ஆகிய மூவரும் கைது செய்யப்பட்டனர்.\n📍 இடம்: தீர்த்தங்கரையும்பட்டு சோத்துப்பாக்கம் சாலை, செங்குன்றம்\n🗓️ நாள்: டிசம்பர் 31, 2026\n👮 நடவடிக்கை: மூவரும் கைது; பயன்படுத்திய 2 மோட்டார் சைக்கிள்கள் பறிமுதல்; பொன்னேரி நீதிமன்றத்தில் ஆஜர்படுத்தி புழல் சிறையில் அடைப்பு\n\nSengundram medical shop robbed, 3 arrested | Chennai news\n📍 செங்குன்றம், சென்னை மாவட்டம் | 31 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Sengundram #ChennaiNews #சென்னை",
+   "prompts": "Two police constables in khaki uniform stand beside a seized two-wheeler motorcycle parked on a Tamil Nadu roadside in Sengundram, Chennai, in front of a small private medical shop with a closed metal roll-down shutter. A third seized motorcycle stands nearby. Three young men with their hands tied, seen from behind and at a distance, stand near the police jeep. The street has typical Chennai look with a concrete building, a tiled-roof row of shops, a few passing two-wheelers and an autorickshaw in the background. Morning daylight, soft and clear. Camera at eye level, 35 mm lens, wide enough to show the shop and the road. The shop shutter is visibly dented and the lock area is broken, with no readable signboard, text or logo visible. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a metal roll-down shutter of a small medical shop on a roadside in Sengundram, Chennai, with its lock clearly broken and hanging loose from the bottom rail. A pair of gloved hands in khaki police sleeve gently touches the damaged lock, seen partially and from behind. Beside it, a seized motorcycle's front wheel and handlebar are visible, blurred slightly in the background. Dust and a few scattered leaves lie on the pavement at the base of the shutter. Morning daylight from the side, with soft shadows. Camera close, slightly low, 50 mm lens, shallow depth of field focusing on the broken lock. No readable text, labels or signboards anywhere in frame. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinakaran.com/district/thiruvallur/tiruvallur-311226-3/amp",
+   "published": "2026-12-31T04:18:20+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('அதன்பேரில், செங்குன்றம் குற்றப்பிரிவு போலீசார் வழக்கு பதிவு ')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/18e233d5259ba1c7.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/fe5b2d5a3b132a15.jpg"
    ]
   }
  ]
