@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-29 | `97731b9` | Short power-cut reel on: the caption's full area list on the screen, about 45 s; full reel when the list is not read safely |
-| 2026-12-29 | `75f9c23` | Reel: labels only for real money, time and head counts; the second headline line is never cut |
-| 2026-12-29 | `14ff8ca` | powercut: notices written |
-| 2026-12-29 | `9fd9389` | facebook RN-937 |
-| 2026-12-29 | `96a5755` | Crime news: accused, not guilty, before a verdict; acts told as the police's word |
-| 2026-12-29 | `d805610` | Power-cut test: no fixed filing day (it failed only because the day got old) |
-| 2026-12-29 | `4e760fb` | facebook RN-935 |
-| 2026-12-29 | `0ab67e9` | facebook RN-936 |
-| 2026-12-29 | `33493b8` | pick: written and posted |
-| 2026-12-29 | `560e12c` | pick: picked news saved |
-| 2026-12-29 | `d0e5acb` | pick: picked news saved |
-| 2026-12-29 | `d26821a` | pick: list sent |
-| 2026-12-29 | `b913a75` | powercut: notices written |
-| 2026-12-29 | `ca4dcb8` | powercut: notices written |
-| 2026-12-29 | `344aa47` | facebook RN-933 |
-| 2026-12-29 | `b739bea` | facebook RN-934 |
-| 2026-12-29 | `6184507` | facebook RN-932 |
-| 2026-12-29 | `5be724b` | powercut: notices written |
-| 2026-12-29 | `c11289e` | powercut: notices written |
-| 2026-12-29 | `723492b` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-29 | `117b3d4` | pick: written and posted |
-| 2026-12-29 | `f3881d0` | pick: picked news saved |
-| 2026-12-29 | `2a7251e` | pick: picked news saved |
-| 2026-12-29 | `bc76253` | pick: list sent |
-| 2026-12-29 | `dbb36bf` | powercut: notices written |
-| 2026-12-29 | `20251a5` | powercut: notices written |
-| 2026-12-29 | `0f37552` | powercut: notices written |
-| 2026-12-29 | `a1f491d` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
-| 2026-12-29 | `b8f8ee4` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
-| 2026-12-29 | `3d82aea` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-30 | `a9aed39` | Real photos from our own library where they fit the news exactly (as on the Kovai page), AI pictures otherwise |
+| 2026-12-30 | `d2549b9` | powercut: notices written |
+| 2026-12-30 | `c01e288` | goldrate posted |
+| 2026-12-30 | `7c72c27` | facebook RN-948 |
+| 2026-12-30 | `0bb99c0` | facebook RN-949 |
+| 2026-12-30 | `75eb092` | pick: written and posted |
+| 2026-12-30 | `b646f53` | pick: picked news saved |
+| 2026-12-30 | `b5aa86d` | pick: picked news saved |
+| 2026-12-30 | `fc839a5` | pick: list sent |
+| 2026-12-30 | `027bf4d` | powercut: notices written |
+| 2026-12-30 | `8d14da2` | powercut: notices written |
+| 2026-12-30 | `1f3c52d` | facebook RN-946 |
+| 2026-12-30 | `429cfb3` | facebook RN-944 |
+| 2026-12-30 | `cd8f5b3` | facebook RN-941 |
+| 2026-12-30 | `d9b29c8` | powercut: notices written |
+| 2026-12-30 | `383fd1a` | facebook RN-939 |
+| 2026-12-30 | `e3f3c76` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-30 | `ec3185a` | facebook RN-945 |
+| 2026-12-30 | `24b19af` | facebook RN-942 |
+| 2026-12-30 | `eb4c66f` | facebook RN-943 |
+| 2026-12-30 | `72636cc` | facebook RN-940 |
+| 2026-12-30 | `b25813c` | facebook RN-938 |
+| 2026-12-30 | `c629af8` | powercut: notices written |
+| 2026-12-29 | `7ec9506` | pick: written and posted |
+| 2026-12-29 | `d15f938` | pick: picked news saved |
+| 2026-12-29 | `c26cf5b` | pick: picked news saved |
+| 2026-12-29 | `ce55583` | pick: picked news saved |
+| 2026-12-29 | `9609af7` | pick: list sent |
+| 2026-12-29 | `b748850` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-29 | `7000c30` | powercut: notices written |
 <!-- recent-changes:end -->
