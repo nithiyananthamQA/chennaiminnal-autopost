@@ -3,21 +3,21 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/lakes-supplying-drinking-water-chennai-increased-20-million-cubic-feet/amp",
-  "manual link added: https://www.dinakaran.com/news/madhurantakam-bus-collision-accident-5-students-injured/amp",
-  "manual link added: https://www.dinamani.com/half-century-ago/2026/Dec/29/another-cyclonic-system-formed-in-the-bay-of-bengal",
+  "manual link added: https://www.polimernews.com/tamilnadunews/artificial-rainfall-initiatives-needed-during-droughts-mayilsamy-annadurai-12964509",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/driver-killed-in-bus-scooter-collision/4417235",
+  "manual link added: https://www.dailythanthi.com/news/tamilnadu/tvk-government-celebrates-victory-while-forgetting-the-plight-of-farmers-thangam-thennarasus-accusation",
   "candidate filter: collected=3",
   "to write: 3 Chennai district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Chennai; time left 79 min",
-  "try (N) manual=True: https://www.dinamani.com/half-century-ago/2026/Dec/29/anothe",
-  "try (N) manual=True: https://www.dinakaran.com/news/madhurantakam-bus-collision-a",
-  "try (N) manual=True: https://www.dinakaran.com/news/lakes-supplying-drinking-wate",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/tvk-government-c",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen",
+  "try (N) manual=True: https://www.polimernews.com/tamilnadunews/artificial-rainfal",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 71 min",
   "filed: 3 Chennai district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,248 +25,292 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.6-flash for 10 min",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "ok gemini/gemini-3.6-flash (38s)",
+  "ok gemini/gemini-3.6-flash (36s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
+  "ok gemini/gemini-3.5-flash (52s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.5-flash for 10 min",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (9s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (21s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "வங்கக் கடலில் மற்றொரு புயல் சின்னம் உருவாகியுள்ளது",
-   "english_headline": "Another cyclonic system forms in the Bay of Bengal; heavy rain likely in Chennai on Thursday",
+   "tamil_headline": "வறட்சி நிவாரணம் போதாது: ஏக்கருக்கு ரூ.35,000 வேண்டும் என தங்கம் தென்னரசு குற்றச்சாட்டு",
+   "english_headline": "Thangam Thennarasu says drought relief is inadequate, demands Rs 35,000 per acre for affected farmers",
    "category": "Weather & Agriculture",
-   "location": "Chennai city, Chennai district",
+   "location": "Chennai, Chennai district",
    "importance": "High",
    "scope": "district",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "வானிலை",
+    "cat": "வறட்சி நிவாரணம்",
     "loc": "சென்னை",
-    "hl1": "சென்னை: வங்கக் கடலில் புயல் சின்னம்",
-    "hl2": "வியாழக்கிழமை மழை அதிகரிப்பு",
+    "hl1": "சென்னை: வறட்சி நிவாரணம் போதாது",
+    "hl2": "ஏக்கருக்கு ரூ.35,000",
     "slides": [
      {
-      "title": "புயல் சின்னம்",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "வங்கக் கடலில் மற்றொரு புயல் சின்னம் உருவாகியுள்ளது",
-       "டிச.30 காலை 8-30 மணிக்கு சென்னைக்கு 1150 கி.மீ. தென்",
-       "தீவிரமடைந்து வட மேற்குத் திசையில் செல்லக்கூடும்"
+       "சென்னை அண்ணா அறிவாலயத்தில் தங்கம் தென்னரசு பேட்டி",
+       "அரசின் வறட்சி நிவாரணம் போதுமானதல்ல என குற்றச்சாட்டு",
+       "பாதிக்கப்பட்ட விவசாயிகளுக்கு <b>ஏக்கருக்கு ரூ.35,000</b> வேண்டும்"
       ]
      },
      {
-      "title": "மழை எச்சரிக்கை",
+      "title": "நிதி விவரம்",
       "lines": [
-       "அடுத்த <b>24 மணி நேரத்தில்</b> புதுச்சேரி, தமிழ்நாடு",
-       "சென்னை நகரில் வியாழக்கிழமை மழை அதிகரிக்கக் கூடும்"
+       "அரசு மொத்தம் <b>ரூ.6,000 கோடி</b> ஒதுக்கியுள்ளது",
+       "24 மாவட்டங்கள், பின்னர் 14 மாவட்டங்கள் சேர்ப்பு",
+       "டெல்டா மாவட்டங்களுக்கு மட்டும் ரூ.4,000 கோடி தேவை"
       ]
      },
      {
-      "title": "மக்கள் கவனத்திற்கு",
+      "title": "அரசின் பதில்",
       "lines": [
-       "வானிலை அறிக்கையை தொடர்ந்து கவனியுங்கள்",
-       "வெளியிடப்பட்ட விசேஷ வானிலை அறிக்கையின்படி நிலவரம் மாறலாம்"
+       "விவசாயிகள் போராட்டத்துக்குப் பின்னரே அறிவிப்பு",
+       "நீதிமன்ற வழக்கு விசாரணைக்கு முன் அறிவிப்பு என குற்றச்சாட்டு",
+       "எந்த அடிப்படையில் நிதி என அரசு விளக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சென்னை வங்கக் கடலில் மற்றொரு புயல் சின்னம் உருவாகியுள்ளது. அது டிசம்பர் 30 காலை 8 மணி 30 நிமிடத்துக்கு சென்னைக்கு 1150 கிலோமீட்டர் தென் கிழக்கில் மையம் கொண்டிருந்தது. இது தீவிரமடைந்து வட மேற்குத் திசையில் செல்லக்கூடும் என்று டிசம்பர் 30 பிற்பகல் வெளியிடப்பட்ட விசேஷ வானிலை அறிக்கை கூறியது. அடுத்த 24 மணி நேரத்தில் புதுச்சேரியிலும், தமிழ்நாடு கடற்கரை மாவட்டங்களிலும் ஆங்காங்கு மழை பெய்யக்கூடும். சென்னை நகரில் வியாழக்கிழமை மழை அதிகரிக்கக் கூடும் என்றும் வானிலை அறிக்கை தெரிவித்துள்ளது. வானிலை நிலவரத்தை தொடர்ந்து கவனியுங்கள். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌀 சென்னை: வங்கக் கடலில் மற்றொரு புயல் சின்னம், வியாழக்கிழமை மழை அதிகரிக்கக் கூடும்\n\n📰 முழு விவரம்:\nவங்கக் கடலில் மற்றொரு புயல் சின்னம் உருவாகியுள்ளது. அது டிசம்பர் 30 காலை 8-30 மணிக்கு சென்னைக்கு 1150 கி.மீ. தென் கிழக்கில் மையம் கொண்டிருந்தது. தீவிரமடைந்து வட மேற்குத் திசையில் செல்லக்கூடும் என்று டிசம்பர் 30 பிற்பகல் வெளியிடப்பட்ட விசேஷ வானிலை அறிக்கை கூறியது.\nஅடுத்த 24 மணி நேரத்தில் புதுச்சேரியிலும், தமிழ்நாடு கடற்கரை மாவட்டங்களிலும் ஆங்காங்கு மழை பெய்யக்கூடும். சென்னை நகரில் வியாழக்கிழமை மழை அதிகரிக்கக் கூடும் என்றும் வானிலை அறிக்கை கூறியது.\n\n📍 இடம்: சென்னை நகரம், சென்னை மாவட்டம்\n🗓️ நாள்: டிசம்பர் 29 (செய்தி) - 30.12.1976 அன்று அறிக்கை\nℹ️ மக்கள் கவனத்திற்கு: வானிலை அறிக்கையை தொடர்ந்து கவனியுங்கள்.\n\nChennai cyclonic system Bay of Bengal, heavy rain Thursday | Chennai news\n📍 சென்னை, சென்னை மாவட்டம் | 30 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiRain #மழை #ChennaiNews",
-   "prompts": "Heavy grey monsoon clouds hang low over the Chennai coastline at the Marina beach area, the Bay of Bengal stretching grey and choppy to the horizon under a darkening sky. Waves roll in toward the sand and the promenade, and a few people in shirts and trousers, and a woman in a saree, stand far off under umbrellas, seen from behind. Along the road, two-wheelers and an MTC town bus wait with headlights on as the first drops of rain begin to streak through the air. The time appears to be late afternoon with dim, diffused light and a sense of an approaching storm. Shot at eye level from the sea wall, 35 mm, wide enough to show the sky, sea and the city edge. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of wet, rain-streaked tarmac on a Chennai city road with a shallow sheet of rainwater pooling near the kerb, reflecting the grey, heavy sky. A drain grate is partly overflowing with muddy water, and a row of two-wheelers stands parked along the edge, their seats beaded with raindrops. In the blurred background, a corporation worker in a plain shirt walks away from the camera with a broom over his shoulder. Late afternoon, overcast light, no sun visible. Shot at a low angle, 35 mm, focusing on the water and the drain to show the coming rain and waterlogging. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/half-century-ago/2026/Dec/29/another-cyclonic-system-formed-in-the-bay-of-bengal",
-   "published": "2026-12-30T05:26:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 66 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); reel_script copies the article word for word (15 words in a row, 41% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence; caption copies the article word for word (17 words in a row, 66% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 3 validator problem(s)",
+   "reel_script": "சென்னையில் வறட்சி நிவாரணம் போதாது என முன்னாள் அமைச்சர் தங்கம் தென்னரசு குற்றம்சாட்டியுள்ளார். பாதிக்கப்பட்ட விவசாயிகளுக்கு ஏக்கருக்கு ரூ.35,000 வழங்க வேண்டும் என அவர் கோரியுள்ளார். சென்னை அண்ணா அறிவாலயத்தில் செய்தியாளர்களைச் சந்தித்துப் பேசிய அவர், தமிழ்நாடு வரலாறு காணாத வறட்சியில் சிக்கியுள்ளதாகக் கூறினார். டெல்டா மாவட்டங்களில் நெற்பயிர்கள் சேதமடைந்துள்ளதாகவும் தெரிவித்தார். முன்னதாக 24 மாவட்டங்களை வறட்சி மாவட்டங்களாக அரசு அறிவித்து, 1,000 கோடி ரூபாய் ஒதுக்கியது. பின்னர் 14 மாவட்டங்களைச் சேர்த்து, 6,000 கோடி ரூபாய் நிதி ஒதுக்கப்படுவதாக அரசு அறிவித்தது. மக்கள் போராட்டங்களுக்குப் பிறகே இந்த அறிவிப்பு வந்ததாக அவர் குற்றம்சாட்டினார். விவசாயிகளின் தற்கொலை தொடர்பான வழக்கு நீதிமன்றத்தில் விசாரணைக்கு வருவதற்கு முன்னரே அறிவிப்பு வெளியானதாகவும் அவர் கூறினார். டெல்டா மாவட்டங்களுக்கு மட்டும் சுமார் 4,000 கோடி ரூபாய் தேவைப்படும் என்றும் அவர் சுட்டிக்காட்டினார். ஒதுக்கப்பட்ட நிதியில் எவ்வளவு பயிர்ச் சேதத்துக்கு என்பதை அரசு தெளிவாக அறிவிக்க வேண்டும் என அவர் கேட்டுள்ளார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சென்னை: வறட்சி நிவாரணம் போதாது; ஏக்கருக்கு ரூ.35,000 வேண்டும் என தங்கம் தென்னரசு குற்றச்சாட்டு\n\n📰 முழு விவரம்:\nவறட்சியில் பாதிக்கப்பட்ட விவசாயிகளுக்கு அரசு அறிவித்துள்ள நிவாரணம் போதுமானதல்ல என முன்னாள் அமைச்சர் தங்கம் தென்னரசு குற்றம்சாட்டினார். பாதிக்கப்பட்ட விவசாயிகளுக்கு ஏக்கருக்கு ரூ.35,000 வழங்க வேண்டும் என அவர் கோரினார். சென்னை அண்ணா அறிவாலயத்தில் செய்தியாளர்களைச் சந்தித்துப் பேசிய அவர், தமிழ்நாடு வரலாறு காணாத வறட்சியில் சிக்கியுள்ளதாகக் கூறினார். டெல்டா மாவட்டங்கள் உள்ளிட்ட பல பகுதிகளில் பயிர்கள் சேதமடைந்துள்ளன.\n🌾 அரசு முதலில் 24 மாவட்டங்களை வறட்சி மாவட்டங்களாக அறிவித்து 1,000 கோடி ரூபாய் ஒதுக்கியது. பின்னர் 14 மாவட்டங்களைச் சேர்த்து 6,000 கோடி ரூபாய் ஒதுக்குவதாக அறிவித்தது.\n💰 டெல்டா மாவட்டங்களுக்கு மட்டும் சுமார் 4,000 கோடி ரூபாய் தேவைப்படும் என்று அவர் கூறினார்.\n⚖️ விவசாயிகளின் தற்கொலை தொடர்பான வழக்கு விசாரணைக்கு வருவதற்கு முன்னரே இந்த அறிவிப்பு வெளியானதாகவும் குற்றம்சாட்டினார்.\nஒதுக்கப்பட்ட நிதியில் பயிர்ச் சேதம், குடிநீர், கால்நடைத் தீவனம் போன்றவற்றுக்கு எவ்வளவு என்பதை அரசு தெளிவாக அறிவிக்க வேண்டும் என அவர் கேட்டுள்ளார்.\n\nTN drought relief inadequate, demands Rs 35,000 per acre | Chennai news\n📍 சென்னை, சென்னை மாவட்டம் | 30 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #ChennaiNews #வறட்சி #சென்னை",
+   "prompts": "A former minister in a white veshti and shirt speaks at a press meet inside a hall at Anna Arivalayam in Chennai, with a cluster of reporters holding microphones and recorders on a long table in front of him, seen from the back of the room. The hall has a plain backdrop with no readable text, ceiling fans and tube lights, and the room is filled with journalists in shirts and trousers, some women in sarees, all seen from behind or far away. A stack of files and papers lies on the table, and a few water bottles stand near the microphones. The speaker gestures with one hand as he talks about farmers' relief. It is daytime under even indoor light, the view is at eye level from the back of the room, shot on a 35 mm lens wide enough to show the full press meet and the whole table. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of dry, cracked earth between rows of withered paddy stalks in a Delta field of Tamil Nadu, the golden-brown leaves drooping and the soil split into dry plates under a hot, hazy daytime sky. In the background, a few farmers in veshti and shirts stand at a distance at the edge of the field, seen from behind, and a farmer's wooden bund and a dry irrigation channel run through the middle of the frame. A small pile of harvested straw sits at one corner of the field. Harsh daylight, dusty air, a flat dry landscape, shot at low eye level on a 35 mm lens to show the damaged crop and the cracked ground in sharp focus. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/tamilnadu/tvk-government-celebrates-victory-while-forgetting-the-plight-of-farmers-thangam-thennarasus-accusation",
+   "published": "2026-12-30T09:36:54Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script writes ages as newspaper shorthand (அறிவித்து, 1,, சேர்த்து, 6,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'; caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('பாதிக்கப்பட்ட விவசாயிகளுக்கு ஏக்கருக்கு ரூ.35 ஆயிரம் வழங்க வ')",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 11 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/fb6ce13134c591a0.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/2417ec6641806389.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/6cef01a1f3e1db01.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/14a0630dbcfcfc75.jpg"
    ]
   },
   {
-   "tamil_headline": "சென்னை ஏரிகளில் நீர் இருப்பு ஒரே நாளில் 20 மில்லியன் கன அடி அதிகரிப்பு",
-   "english_headline": "Chennai's drinking water lakes gain 20 million cubic feet in one day after yesterday's rain",
+   "tamil_headline": "வறட்சியில் செயற்கை மழை முயற்சி தேவை: மயில்சாமி அண்ணாதுரை",
+   "english_headline": "Artificial rain needed in drought: former ISRO director Mayilsamy Annadurai",
    "category": "Weather & Agriculture",
-   "location": "Chennai district lakes supplying Chennai city drinking water (Poondi, Puzhal, Chembarambakkam, Cholavaram, Kannankottai-Thervoy Kandigai), Thiruvallur district and Chennai",
-   "importance": "High",
+   "location": "Kallapperampur village, Thanjavur district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Chennai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "வானிலை",
+    "loc": "கள்ளப் பெரம்பூர், தஞ்சாவூர்",
+    "hl1": "வறட்சியில் செயற்கை மழை முயற்சி தேவை",
+    "hl2": "ஆனால் வெற்றி பெரிதாக இல்லை",
+    "slides": [
+     {
+      "title": "அவரின் கருத்து",
+      "lines": [
+       "பருவமழை பெய்யாத வறட்சி காலத்தில் செயற்கை மழை முயற்சி தேவை",
+       "ஆனால் உலக அளவில் அதன் வெற்றி பெரிய அளவில் இல்லை",
+       "இஸ்ரோ முன்னாள் இயக்குநர் மயில்சாமி அண்ணாதுரை தெரிவித்தார்"
+      ]
+     },
+     {
+      "title": "எங்கே பேசினார்?",
+      "lines": [
+       "தஞ்சாவூர் மாவட்டம் கள்ளப் பெரம்பூர் கிராமத்தில் ஏரியை",
+       "செங்கழுர் ஏரியைப் பார்வையிட்ட பின் செய்தியாளர்களை"
+      ]
+     },
+     {
+      "title": "புதிய முயற்சி",
+      "lines": [
+       "இப்போது விமானத்தைத் தாண்டி டிரோன் மூலம் மழை பெய்விக்க",
+       "இந்த ஆராய்ச்சிகள் தற்போது மேற்கொள்ளப்படுகின்றன"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "வறட்சி காலத்தில் செயற்கை மழை முயற்சி தேவை என்கிறார் மயில்சாமி அண்ணாதுரை. இஸ்ரோ முன்னாள் இயக்குநரான அவர் இக்கருத்தைத் தெரிவித்துள்ளார். பருவமழை பெய்யாமல் வறட்சி ஏற்படும் காலங்களில் இம்முயற்சி செய்ய வேண்டியது என அவர் கூறியுள்ளார். ஆனால் உலக அளவில் இதன் வெற்றி பெரிய அளவில் இல்லை என்றும் அவர் தெரிவித்துள்ளார். தஞ்சாவூர் மாவட்டம் கள்ளப் பெரம்பூர் கிராமத்தில் உள்ள செங்கழுர் ஏரியை அவர் பார்வையிட்டார். ஏரியைப் பார்வையிட்ட பின் அவர் செய்தியாளர்களைச் சந்தித்தார். இப்போது விமானத்தைத் தாண்டி, டிரோன் மூலம் மழை பெய்விக்க ஆராய்ச்சிகள் மேற்கொள்ளப்படுவதாகவும் அவர் தெரிவித்துள்ளார். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌧️ வறட்சியில் செயற்கை மழை முயற்சி தேவை: மயில்சாமி அண்ணாதுரை\n\n📰 முழு விவரம்:\nபருவமழை பெய்யாமல் வறட்சி ஏற்படும் காலங்களில் செயற்கை மழை முயற்சி செய்ய வேண்டியது என இஸ்ரோ முன்னாள் இயக்குநர் மயில்சாமி அண்ணாதுரை தெரிவித்துள்ளார்.\nஆனால் உலக அளவில் அதன் வெற்றி பெரிய அளவில் இல்லை என அவர் கூறியுள்ளார்.\nதஞ்சாவூர் மாவட்டம் கள்ளப் பெரம்பூர் கிராமத்தில் உள்ள செங்கழுர் ஏரியை அவர் பார்வையிட்டார்.\nபின்னர் செய்தியாளர்களைச் சந்தித்து இக்கருத்துகளைத் தெரிவித்தார்.\nஇப்போது விமானத்தைத் தாண்டி டிரோன் மூலம் மழை பெய்விக்க ஆராய்ச்சிகள் மேற்கொள்ளப்படுகின்றன.\n\n📍 இடம்: கள்ளப் பெரம்பூர் கிராமம், தஞ்சாவூர் மாவட்டம்\n\nTanjore artificial rain drone research | Chennai news\n📍 தஞ்சாவூர் மாவட்டம் | 30 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Thanjavur #ChennaiNews #சென்னை",
+   "prompts": "A small drone hovers over the dry, cracked bed of a village lake in Kallapperampur, Thanjavur district, as a group of men in shirts and trousers stand on the earthen embankment watching it. The Sengazhur-style village tank (eri) is low, with parched mud and patches of dry grass, and beyond the bund lie flat paddy fields of the Thanjavur delta with a line of palm trees on the horizon. Among the group, a former scientist in a plain white shirt stands slightly apart, while two or three reporters hold microphones and cameras a few steps behind, seen from behind and far away. A few villagers in lungi and sarees stand at the edge of the bund in the distance. It is late morning under a bright, hazy sky with dry heat and no clouds. Shot at eye level on a 35 mm lens, wide enough to show the drone, the dry lake and the fields together. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a drone with its rotor arms spread, resting or hovering above cracked, dry mud at the bottom of a village lake in Thanjavur district, with a few dry reeds and a thin strip of murky water in the hollow. The soil forms a tight network of deep cracks, showing prolonged drought. In the soft-focus background, the edge of the earthen embankment and the blurred figures of men standing with their backs to the camera. Morning sunlight from the side creates long shadows and warm dust tones. No readable text on the drone; the shot is a tight, low-angle detail of machine and parched ground, taken on a 50 mm lens with a shallow depth of field. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.polimernews.com/tamilnadunews/artificial-rainfall-initiatives-needed-during-droughts-mayilsamy-annadurai-12964509",
+   "published": "2026-12-30T16:43:17+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'கள்ளப் பெரம்பூர்', e.g. 'கள்ளப் பெரம்பூர்: ...' or 'கள்ளப் பெரம்பூர்-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/e8d4032af555f7dc.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/669c1c74c59e2701.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "வண்ணாரப்பேட்டையில் பேருந்து மோதி ஸ்கூட்டர் ஓட்டுநர் உயிரிழப்பு",
+   "english_headline": "Car driver Venkatesh dies after city bus hits his scooter at Vannarapettai; bus driver arrested",
+   "category": "Roads & Transport",
+   "location": "Vannarapettai, Basin Road - Chennai district",
+   "importance": "Medium",
    "scope": "",
    "post_to": "Chennai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "குடிநீர் நிலவரம்",
-    "loc": "திருவள்ளூர், சென்னை",
-    "hl1": "சென்னை ஏரிகளில் நீர் இருப்பு உயர்வு",
-    "hl2": "ஒரே நாளில் 20 மில்லியன் கன",
-    "slides": [
-     {
-      "title": "மொத்த நீர் இருப்பு",
-      "lines": [
-       "நேற்றைய மழையால் 5 முக்கிய ஏரிகளில் நீர் இருப்பு உயர்வு",
-       "மொத்த நீர் இருப்பு <b>3,545 மில்லியன் கன அடி</b>",
-       "மொத்த கொள்ளளவில் <b>30.15%</b> நீர் இருப்பு"
-      ]
-     },
-     {
-      "title": "பூண்டி, புழல்",
-      "lines": [
-       "பூண்டி நீர்த்தேக்கம்: <b>3.74%</b> நீர் இருப்பு",
-       "புழல் நீர்த்தேக்கம்: <b>60.75%</b> நீர் இருப்பு",
-       "புழலில் இருந்து வினாடிக்கு <b>137 கன அடி</b> நீர் அனுப்பப்படுகிறது"
-      ]
-     },
-     {
-      "title": "செம்பரம்பாக்கம்",
-      "lines": [
-       "செம்பரம்பாக்கத்தில் <b>44.10%</b> நீர் இருப்பு",
-       "வினாடிக்கு <b>350 கன அடி</b> நீர்வரத்து",
-       "சென்னைக்கு வினாடிக்கு <b>31 கன அடி</b> நீர் அனுப்பப்படுகிறது"
-      ]
-     },
-     {
-      "title": "சோழவரம்",
-      "lines": [
-       "சோழவரத்தில் <b>1.97%</b> நீர் இருப்பு",
-       "கண்ணன்கோட்டை - தேர்வாய் கண்டிகையில் <b>0.975%</b> நீர் இருப்பு",
-       "சென்னைக்கு வினாடிக்கு <b>3 கன அடி</b> நீர் அனுப்பப்படுகிறது"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "சென்னை குடிநீர் ஏரிகளில் ஒரே நாளில் நீர் இருப்பு உயர்ந்தது. டிசம்பர் 29 அன்று பரவலாகப் பெய்த மழையால் 20 மில்லியன் கன அடி அதிகரித்துள்ளது. முக்கிய 5 ஏரிகளின் மொத்த நீர் இருப்பு 3,545 மில்லியன் கன அடியாக உயர்ந்துள்ளது. இது மொத்தக் கொள்ளளவான 11,757 மில்லியன் கன அடியில் 30.15% ஆகும். டிசம்பர் 29 1,187 மில்லியன் கன அடியாக இருந்த நீர் இருப்பு, மழையால் 1,210 மில்லியன் கன அடியாக அதிகரித்ததாக நீர்வளத்துறை அதிகாரிகள் தெரிவித்துள்ளனர். திருவள்ளூர் மாவட்டத்திலிருந்து சென்னைக்குக் குடிநீர் வழங்கும் முக்கிய நீர்நிலைகள் இவை. பூண்டி நீர்த்தேக்கத்தில் 3.74% நீர் இருப்பு உள்ளது. அங்கிருந்து பேபி கால்வாய் வழியாக வினாடிக்கு 88 கன அடி நீர் அனுப்பப்படுகிறது. புழல் நீர்த்தேக்கத்தில் 60.75% நீர் இருப்பு உள்ளது. அங்கிருந்து வினாடிக்கு 137 கன அடி நீர் அனுப்பப்படுகிறது. செம்பரம்பாக்கத்தில் 44.10% நீர் இருப்பு உள்ளது. அங்கு வினாடிக்கு 350 கன அடி நீர்வரத்து உள்ளது. சென்னைக்கு வினாடிக்கு 31 கன அடி நீர் அனுப்பப்படுகிறது. சோழவரத்தில் 1.97% நீர் இருப்பு உள்ளது. கண்ணன்கோட்டை - தேர்வாய் கண்டிகையில் 0.975% நீர் இருப்பு உள்ளது. அங்கிருந்து வினாடிக்கு 3 கன அடி நீர் அனுப்பப்படுகிறது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "💧 சென்னை ஏரிகளில் ஒரே நாளில் 20 மில்லியன் கன அடி நீர் உயர்வு\n\n📰 முழு விவரம்:\nடிசம்பர் 29 அன்று பெய்த மழையால் சென்னைக்கு குடிநீர் வழங்கும் ஏரிகளில் ஒரே நாளில் நீர் இருப்பு 20 மில்லியன் கன அடியாக அதிகரித்துள்ளது. நீர்வளத்துறை அதிகாரிகள் இத்தகவலை வெளியிட்டுள்ளனர்.\nமுக்கிய 5 ஏரிகளின் மொத்த நீர் இருப்பு 3,545 மில்லியன் கன அடியாக உயர்ந்துள்ளது. மொத்தக் கொள்ளளவான 11,757 மில்லியன் கன அடியில் இது 30.15% ஆகும். டிசம்பர் 29 1,187 மில்லியன் கன அடியாக இருந்த நீர் இருப்பு 1,210 மில்லியன் கன அடியாக உயர்ந்துள்ளது.\nசென்னையில் டிசம்பர் 29 அன்று பரவலாகப் பெய்த மழையால் நீர்நிலைகளில் நீரின் அளவு அதிகரித்துள்ளது. திருவள்ளூர் மாவட்டத்திலிருந்து சென்னைக்கு குடிநீர் வழங்கக்கூடிய முக்கிய நீராதாரங்கள் இவை.\n📍 பூண்டி: 3,231 மில்லியன் கன அடி கொள்ளளவில் டிசம்பர் 30 காலை 116 மில்லியன் கன அடி நீர் உள்ளது (3.74%). இங்கிருந்து பேபி கால்வாய் வழியாக வினாடிக்கு 88 கன அடி நீர் அனுப்பப்படுகிறது.\n📍 புழல்: 3,300 மில்லியன் கன அடி கொள்ளளவில் டிசம்பர் 30 காலை 1,841 மில்லியன் கன அடி நீர் உள்ளது (60.75%). வினாடிக்கு 137 கன அடி நீர் அனுப்பப்படுகிறது.\n📍 செம்பரம்பாக்கம்: 3,645 மில்லியன் கன அடி கொள்ளளவில் 1,210 மில்லியன் கன அடி நீர் உள்ளது (44.10%). வினாடிக்கு 350 கன அடி நீர்வரத்து உள்ளது; சென்னைக்கு வினாடிக்கு 31 கன அடி அனுப்பப்படுகிறது.\n📍 சோழவரம்: 1,081 மில்லியன் கன அடி கொள்ளளவில் 0.183 மில்லியன் கன அடி நீர் உள்ளது (1.97%).\n📍 கண்ணன்கோட்டை - தேர்வாய் கண்டிகை: 500 மில்லியன் கன அடி கொள்ளளவில் 195 மில்லியன் கன அடி நீர் உள்ளது (0.975%). சென்னையின் குடிநீர் தேவைக்காக வினாடிக்கு 3 கன அடி அனுப்பப்படுகிறது.\n\nChennai lakes water storage rises 20 million cubic feet | Chennai news\n📍 திருவள்ளூர், சென்னை | 30 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Chennai #ChennaiRain #ChennaiNews",
-   "prompts": "A wide view of a large reservoir in the Chennai district outskirts, its water surface spread out under a grey monsoon sky after yesterday's rain. Rainwater shows along the banks and the reservoir level is visibly higher, with the far shore flooded in shallow sheets. Along a concrete embankment a few workers in shirts and veshti, seen from behind and far away, stand near a sluice gate, and a line of tall palm trees and scrub lines the distant edge. A worn dirt track leads toward the water, with a few parked two-wheelers and a small water-department pump house at the side. The light is soft daylight under dense clouds, and the camera sits at eye level on the embankment, shot at 35 mm wide enough to show the full lake and its shoreline. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a concrete sluice gate and water outlet channel on a reservoir embankment, with fresh rainwater flowing steadily through the gate into a canal. The metal gate frame is wet and dark, water surface rising right up to the top of the wall, and small ripples spread across the still pool in front. Behind the concrete edge, the grey water and some wet green grass fill the frame, with a few drops of rain visible on the surface. Blurred in the far background, a worker in a shirt stands with his back to the camera, looking at the channel. The light is flat, diffused daylight after rain, camera at a low angle close to the water level at 35 mm to show the flow and the rising water. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/lakes-supplying-drinking-water-chennai-increased-20-million-cubic-feet/amp",
-   "published": "2026-12-30T10:48:24+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: numbers not found in the article: 187; caption copies the article word for word (15 words in a row, 17% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/f37608de1582d78c.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/9e47d214efa6efb3.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "மதுராந்தகம் அருகே பேருந்துகள் மோதி 5 கல்லூரி மாணவர்கள் காயம்",
-   "english_headline": "Buses collide near Madurantakam on national highway; 5 college students injured",
-   "category": "Roads & Transport",
-   "location": "Madurantakam, Chengalpattu district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Chennai Minnal",
-   "slides_spec": {
-    "v": 3,
     "cat": "சாலை விபத்து",
-    "loc": "மதுராந்தகம், செங்கல்பட்டு",
-    "hl1": "மதுராந்தகம் அருகே பேருந்துகள் மோதி",
-    "hl2": "5 மாணவர்கள் காயம்",
+    "loc": "வண்ணாரப்பேட்டை, சென்னை",
+    "hl1": "வண்ணாரப்பேட்டையில் பேருந்து மோதி ஒருவர்",
+    "hl2": "பேருந்து ஓட்டுநர் கைது",
     "slides": [
      {
-      "title": "எங்கே நடந்தது?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "மதுராந்தகம் அருகே தேசிய நெடுஞ்சாலையில் விபத்து",
-       "திருச்சி - சென்னை தேசிய நெடுஞ்சாலை",
-       "செங்கல்பட்டு மாவட்டம்"
+       "வண்ணாரப்பேட்டை, பேசின் சாலையில் விபத்து",
+       "மாநகர பேருந்து ஸ்கூட்டர் மீது உரசியது",
+       "ஸ்கூட்டரில் சென்ற கார் ஓட்டுநர் வெங்கடேஷ், <b>47</b>, உயிரிழந்தார்"
       ]
      },
      {
       "title": "எப்படி நடந்தது?",
       "lines": [
-       "தனியார் பேருந்து கல்லூரிப் பேருந்தை முந்த முயன்றது",
-       "முன்னால் சென்ற கல்லூரிப் பேருந்து திடீரென பிரேக் பிடித்தது",
-       "ஆம்னி பேருந்து பின்பகுதியில் மோதியது"
+       "<b>டிச. 29</b> இரவு வேலை முடிந்து வீடு திரும்பினார்",
+       "சவுகார்பேட்டையில் இருந்து ஹோண்டா டியோ ஸ்கூட்டரில் சென்றார்",
+       "கீழே விழுந்ததில் பேருந்தின் பின்சக்கரம் ஏறி இறங்கியது"
       ]
      },
      {
-      "title": "என்ன பாதிப்பு?",
+      "title": "நடவடிக்கை",
       "lines": [
-       "ஒரு பேருந்து சாலையோர மரத்தின் மீது மோதியது",
-       "<b>5 பேர்</b> காயம்; கல்லூரி மாணவர்கள், ஓட்டுநர் உட்பட",
-       "சுமார் <b>5 கிலோமீட்டர்</b> போக்குவரத்து நெரிசல்"
-      ]
-     },
-     {
-      "title": "போலீஸ் நடவடிக்கை",
-      "lines": [
-       "மதுராந்தகம் போலீசார் சம்பவ இடத்திற்கு வந்தனர்",
-       "காயமடைந்தவர்கள் மருத்துவமனைக்கு அனுப்பப்பட்டனர்",
-       "விபத்து குறித்து விசாரணை நடந்து வருகிறது"
+       "பேருந்து ஓட்டுநர் அஜித்குமார், <b>47</b>, கைது செய்யப்பட்டார்",
+       "போக்குவரத்து புலனாய்வுப் பிரிவு போலீசார் விசாரிக்கின்றனர்",
+       "உடல் ஸ்டான்லி அரசு மருத்துவமனைக்கு அனுப்பப்பட்டது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "மதுராந்தகம் அருகே பேருந்துகள் அடுத்தடுத்து மோதி விபத்து ஏற்பட்டது. தேசிய நெடுஞ்சாலையில் 2 ஆம்னி பேருந்துகளும், கல்லூரிப் பேருந்துகளும் மோதிக்கொண்டன. இதில் 5-க்கும் மேற்பட்ட கல்லூரி மாணவர்கள் காயமடைந்தனர். திருச்சியிலிருந்து சென்னை நோக்கிச் சென்ற கல்லூரிப் பேருந்தை தனியார் பேருந்து முந்திச் செல்ல முயன்றது. அப்போது முன்னால் சென்ற கல்லூரிப் பேருந்து திடீரென பிரேக் பிடித்தது. பின்னால் வந்த ஆம்னி பேருந்து கல்லூரிப் பேருந்தின் பின்பகுதியில் மோதியது. கட்டுப்பாட்டை இழந்த மற்றொரு பேருந்து சாலையோர மரத்தின் மீது மோதியது. ஓட்டுநர் உட்பட 5 பேர் காயமடைந்தனர். இதனால் சுமார் 5 கிலோமீட்டர் தூரத்திற்கு போக்குவரத்து நெரிசல் ஏற்பட்டது. சம்பவ இடத்திற்கு வந்த மதுராந்தகம் போலீசார், காயமடைந்தவர்களை மீட்டு மருத்துவமனைக்கு அனுப்பி வைத்தனர். இந்த விபத்து குறித்து போலீசார் விசாரணை நடத்தி வருகின்றனர். மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 மதுராந்தகம் அருகே பேருந்துகள் அடுத்தடுத்து மோதி விபத்து: 5 மாணவர்கள் காயம்\n\n📰 முழு விவரம்:\nமதுராந்தகம் அருகே தேசிய நெடுஞ்சாலையில் 2 ஆம்னி பேருந்துகளும், கல்லூரிப் பேருந்துகளும் அடுத்தடுத்து மோதி விபத்துக்குள்ளாகின. இதில் 5-க்கும் மேற்பட்ட கல்லூரி மாணவர்கள் காயமடைந்தனர். திருச்சியிலிருந்து சென்னை நோக்கிச் சென்ற கல்லூரிப் பேருந்தை தனியார் பேருந்து முந்திச் செல்ல முயன்றபோது, முன்னால் சென்ற கல்லூரிப் பேருந்து திடீரென பிரேக் பிடித்ததால் விபத்து நேர்ந்தது. கட்டுப்பாட்டை இழந்த மற்றொரு பேருந்து சாலையோர மரத்தின் மீது மோதியது. ஓட்டுநர் உட்பட 5 பேர் காயமடைந்தனர்.\n📍 இடம்: மதுராந்தகம் அருகே, திருச்சி - சென்னை தேசிய நெடுஞ்சாலை, செங்கல்பட்டு மாவட்டம்\n🚦 போக்குவரத்து: சுமார் 5 கிலோமீட்டர் தூரத்திற்கு கடுமையான நெரிசல்\n👮 நடவடிக்கை: மதுராந்தகம் போலீசார் வந்து காயமடைந்தவர்களை மீட்டு மருத்துவமனைக்கு அனுப்பினர்; விபத்து குறித்து விசாரணை நடந்து வருகிறது.\n\nMadurantakam bus accident, 5 students injured | Chengalpattu news\n📍 மதுராந்தகம், செங்கல்பட்டு மாவட்டம் | 30 டிசம்பர் 2026\n\nநெடுஞ்சாலைப் பயணத்தில் கவனமாக இருங்கள். தேவைப்படுவோருக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Madurantakam #ChennaiNews #சென்னை",
-   "prompts": "Two damaged buses, one a private omni coach with its front crushed and another with its rear dented, stand askew on a national highway near Madurantakam in Chengalpattu district, Tamil Nadu. One bus has its front pressed into a roadside tree whose bark and branches are broken. A long queue of cars, two-wheelers and lorries stretches back along the four-lane tarmac, jammed for several kilometres. Khaki-uniformed Tamil Nadu police stand at a distance near the wreck, directing traffic with their hands, while a few onlookers in shirts and sarees watch from the edge of the road. Dry roadside grass, electric poles and a flat rural horizon frame the scene. Late morning, bright daylight, clear sky. Camera at eye level, 35 mm, wide enough to show the highway, the tree and the jam, with all people seen from behind or far away. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the rear end of a college bus with its back panel crumpled inward and the bumper hanging loose on the national highway at Madurantakam, Chengalpattu district. Shattered tail-light glass lies scattered on the tarmac beside a few broken branches and dry leaves from a roadside tree. Near the damage, a khaki-clad Tamil Nadu police constable's boot and a short stretch of white road-marking line are visible, while the blurred shapes of waiting cars and two-wheelers sit in the background. Bright daylight, clear sky, no people's faces shown. Camera slightly low, 35 mm, tight enough to make the crumpled metal and scattered glass the clear focus. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/madhurantakam-bus-collision-accident-5-students-injured/amp",
-   "published": "2026-12-30T10:31:51+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption copies the article word for word (17 words in a row, 38% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
+   "reel_script": "வண்ணாரப்பேட்டையில் மாநகர பேருந்து மோதி ஸ்கூட்டரில் சென்ற கார் ஓட்டுநர் உயிரிழந்தார். டிசம்பர் 29ஆம் தேதி இரவு, பேசின் சாலையில் இந்த விபத்து நடந்தது. திருவொற்றியூர், ஏகவல்லியம்மன் கோவில் தெருவைச் சேர்ந்த 47 வயது வெங்கடேஷ் அன்று வேலை முடித்து சவுகார்பேட்டையில் இருந்து ஹோண்டா டியோ ஸ்கூட்டரில் வீடு திரும்பிக்கொண்டிருந்தார். அம்பத்தூரில் இருந்து ஐ ஓ சி நோக்கிச் சென்ற 17எப் தடம் எண் பேருந்து அவரது ஸ்கூட்டர் மீது உரசியது. நிலைதடுமாறி கீழே விழுந்த அவர் மீது பேருந்தின் பின்சக்கரம் ஏறி இறங்கியது. சம்பவ இடத்திலேயே அவர் உயிரிழந்தார். போக்குவரத்து புலனாய்வுப் பிரிவு போலீசார் உடலை மீட்டு, ஸ்டான்லி அரசு மருத்துவமனைக்கு பிரேத பரிசோதனைக்கு அனுப்பினர். விபத்துக்குக் காரணமான பேருந்து ஓட்டுநர் திருவள்ளூர் மாவட்டத்தைச் சேர்ந்த 47 வயது அஜித்குமார் கைது செய்யப்பட்டு, விசாரணை நடைபெற்று வருகிறது. மேலும் செய்திகளுக்கு சென்னை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 வண்ணாரப்பேட்டையில் பேருந்து மோதி ஸ்கூட்டர் ஓட்டுநர் உயிரிழப்பு; பேருந்து ஓட்டுநர் கைது\n\n📰 முழு விவரம்:\nடிசம்பர் 29ஆம் தேதி இரவு வண்ணாரப்பேட்டை, பேசின் சாலையில் மாநகர பேருந்து ஸ்கூட்டர் மீது உரசியதில், ஸ்கூட்டரில் சென்ற கார் ஓட்டுநர் வெங்கடேஷ் (47 வயது), கீழே விழுந்தார். அவர் மீது பேருந்தின் பின்சக்கரம் ஏறி இறங்கியதில் சம்பவ இடத்திலேயே உயிரிழந்தார்.\nவெங்கடேஷ் சவுகார்பேட்டையில் வேலை முடித்து ஹோண்டா டியோ ஸ்கூட்டரில் வீடு திரும்பிக்கொண்டிருந்தார்.\n👮 போக்குவரத்து புலனாய்வுப் பிரிவு போலீசார் உடலை மீட்டு ஸ்டான்லி அரசு மருத்துவமனைக்கு பிரேத பரிசோதனைக்கு அனுப்பினர்.\n👮 விபத்துக்குக் காரணமான பேருந்து ஓட்டுநர் திருவள்ளூர் மாவட்டத்தைச் சேர்ந்த அஜித்குமார் (47 வயது), கைது செய்யப்பட்டு விசாரிக்கப்படுகிறார்.\n\nVannarapettai bus accident, scooter rider dies | Chennai news\n📍 வண்ணாரப்பேட்டை, சென்னை | 29 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#ChennaiMinnal #Chennai #Vannarapettai #விபத்து #ChennaiNews",
+   "prompts": "A Chennai city MTC bus, route 17F, stands stopped on Basin Road in Vannarapettai at night, its rear wheels halted beside a small crowd of onlookers and traffic investigation police in khaki who keep a cordon at a distance. A lone Honda Dio scooter lies overturned near the kerb, its front wheel bent, and a few parked two-wheelers and an autorickshaw line the road. Shops with dim lights and a flickering street lamp line the busy road, with a few pedestrians and a closed tea stall in the background. Seen from eye level across the road, 35 mm, wide enough to show the bus, the scooter and the buildings, with the crowd seen from behind and far away. Night light from street lamps and headlights, dim and slightly wet asphalt, no visible injuries or bodies, no readable signboards. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of the overturned Honda Dio scooter lying on the wet asphalt beside the rear wheel of a city bus, the bent front fender and handlebar clearly visible while the bus tyre stands still a little way off. In the background, a police constable in khaki stands with his back to the camera, and a blurred row of parked two-wheelers and a shop front with dim light stretches along Basin Road. Night time, illumination from street lamps and the bus's headlights, a light drizzle reflecting on the road. Shot at low to eye level, 35 mm, shallow depth of field, no faces, no body, no blood, no readable text or logos. Photorealistic press photograph from Chennai city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/driver-killed-in-bus-scooter-collision/4417235",
+   "published": "2026-12-30T15:52:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('வண்ணாரப்பேட்டை, பேசின் சாலையில் சென்றபோது, அம்பத்தூரில் இருந')",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/cfefc0812ff652b8.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/b2e025991c605c49.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/462a4fff8717c471.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/chennaiminnal/20261230/1ff7fae4080d8e77.jpg"
    ]
   }
  ]
