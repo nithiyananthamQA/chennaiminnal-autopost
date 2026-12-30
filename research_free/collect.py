@@ -104,6 +104,25 @@ def pictures_per_reel():
         return 1
 
 
+def _photo_library_on():
+    """poster/config.json photo_library (owner 29 Dec 2026)"""
+    try:
+        return json.loads((HERE.parent / "poster" / "config.json").read_text(encoding="utf-8")).get("photo_library") is True
+    except Exception:
+        return False
+
+
+def _photo_ask(system, user):
+    """the last check of a library photo: free models first, Claude (one very short call) only when none answers, as for image_scenes.
+    29 Dec, first live round: every free model was at its limit after the writing, so a fitting photo was not used (RN-1031)"""
+    try:
+        return llm.ask_json(system, user)[0]
+    except Exception:
+        if not llm.claude_available():
+            raise
+        return llm.ask_claude(system, user, max_tokens=300)[0]
+
+
 def image_scenes(art, d):
     """ONE detailed image prompt (the main scene of this news) built from the article itself (not a generic scene); returns a 1-item list.
     owner 29 Oct: a scene that is too short or does not name the main things of the headline is sent back once."""
@@ -657,10 +676,19 @@ def make_images(group, log=None):
         prompts = [p.strip() for p in str(st.get("prompts", "")).split("\n---\n") if p.strip()][:pictures_per_reel()]      # owner 30 Oct: 2 per reel
         if not prompts:
             continue
+        sid = st.get("english_headline", "")[:40]
+        if _photo_library_on():      # owner 29 Dec: our own real photo when it fits this news exactly; any doubt = the AI pictures below
+            import photolib
+            pic = photolib.for_story(st, PAGE_NAME, _photo_ask, log=lambda m: (print(m, flush=True), log is not None and log.append(m)))
+            if pic:
+                try:
+                    st["images"] = [_upload_image(pic)]
+                    continue
+                except Exception as e:
+                    print(f"library photo not uploaded for '{sid}' (AI pictures are used): {str(e)[:120]}")
         if IMG_DOWN[0]:
             st["auto_images"] = True
             continue
-        sid = st.get("english_headline", "")[:40]
         if IMG_MAX and sum(imagegen.USED.values()) + len(prompts) > IMG_MAX:
             st["auto_images"] = True
             msg = f"image cap {IMG_MAX} per run reached (credit guard): the remaining stories get their images in the posting job"
