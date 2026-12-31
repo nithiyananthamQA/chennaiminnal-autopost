@@ -1,9 +1,9 @@
-05:06:00 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
-05:06:00 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:06:04 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:06:09 1 held news to fix: ['RN-962']
+09:05:02 hold lifted: RN-87 - not grounded: location 'உயர்நீதிமன்றம்' is not in the article - the location IS in the article (checked again)
+09:05:02 hold lifted: RN-101 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:05:05 hold lifted: RN-165 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:05:09 2 held news to fix: ['RN-966', 'RN-967']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -14,29 +14,115 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+ok groq/openai/gpt-oss-120b (2s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Slide 2 line 1 claims the attack was caused because driver Harun hit something, implying the attackers were angry – the article does not state this cause, it’s an invented detail
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: Slide 2 line 1 claims the attack was caused because driver Harun hit something, implying the attackers were angry – the article does not state this cause, it’s an invented detail
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('அதேபோல, சட்டம் – ஒழுங்கு போலீசார், கியூ பிரிவு மற்றும் உளவு '); 6 ('அதேபோல, சட்டம் – ஒழுங்கு போலீசார், கியூ பிரிவு மற்றும் உளவு ')
-  day word wrong: the draft says நாளை, written from the paper of 30 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  Reel script and caption say the 3 youths attacked the driver, but the article says they attacked the conductor and driver (the caption and reel include conductor too, which is fine), however the reel_script omits that the attack was done by 3 youths and only one was arrested; the arrest of only one person (Praveenraj) is not clearly stated, which is a missing key fact
+  Slide 1 says the attackers came 'on a bike' and 'from the opposite direction' while the slide line 'எதிர்திசையில் பைக்கில் வந்த 3 வாலிபர்கள் டிரைவர்' is an incomplete sentence that does not state what was done (attacked), making it unclear and ungrammatical
+  Caption says the 3 youths were drunk ('மது போதையில்') - this is in the article, so fine; but the reel_script does not mention the conductor being injured by name in the same clear way as the driver - acceptable
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Reel script and caption say the 3 youths attacked the driver, but the article says they attacked the conductor and driver (the caption and reel include conductor too, which is fine), however the reel_script omits that the attack was done by 3 youths and only one was arrested; the arrest of only one person (Praveenraj) is not clearly stated, which is a missing key fact
+  fact-check: Slide 1 says the attackers came 'on a bike' and 'from the opposite direction' while the slide line 'எதிர்திசையில் பைக்கில் வந்த 3 வாலிபர்கள் டிரைவர்' is an incomplete sentence that does not state what was done (attacked), making it unclear and ungrammatical
+  fact-check: Caption says the 3 youths were drunk ('மது போதையில்') - this is in the article, so fine; but the reel_script does not mention the conductor being injured by name in the same clear way as the driver - acceptable
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script copies the article word for word (18 words in a row, 32% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and slides_spec say the bus driver's hit happened because the driver 'honked' and describe it as a 'dispute' (தகராறு); the article only says the driver honked and then the three youths attacked the driver and conductor — the slide line 'பஸ் டிரைவர் ஹாரன் அடித்ததால் தகராறு' adds a cause/dispute not stated in the article
+  The reel_script says the attack was on the driver and conductor 'and they fled' but the slides say the attack was by 3 youths 'in a bike' while article says they came on a bike under alcohol influence — consistent; however the reel_script says the youths 'attacked' only and the article's arrest refers to one accused, while the draft says 'the arrested youth' attacked without noting the other two were not arrested — the missing fact that only one of three youths was arrested is omitted
+  The reel_script states the 'attack' and 'arrest' happened in Pudhuvannarapettai, but the bus route began at Thiruvottiyur and the article says the event occurred near Pudhuvannarapettai cross road; the reel_script's first sentence places the arrest location correctly, so no issue there, but the slides_spec 'hl1' headline says 'புதுவண்ணாரப்பேட்டையில் பஸ் டிரைவர் மீது' which is fine
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script and slides_spec say the bus driver's hit happened because the driver 'honked' and describe it as a 'dispute' (தகராறு); the article only says the driver honked and then the three youths attacked the driver and conductor — the slide line 'பஸ் டிரைவர் ஹாரன் அடித்ததால் தகராறு' adds a cause/dispute not stated in the article
+  fact-check: The reel_script says the attack was on the driver and conductor 'and they fled' but the slides say the attack was by 3 youths 'in a bike' while article says they came on a bike under alcohol influence — consistent; however the reel_script says the youths 'attacked' only and the article's arrest refers to one accused, while the draft says 'the arrested youth' attacked without noting the other two were not arrested — the missing fact that only one of three youths was arrested is omitted
+  fact-check: The reel_script states the 'attack' and 'arrest' happened in Pudhuvannarapettai, but the bus route began at Thiruvottiyur and the article says the event occurred near Pudhuvannarapettai cross road; the reel_script's first sentence places the arrest location correctly, so no issue there, but the slides_spec 'hl1' headline says 'புதுவண்ணாரப்பேட்டையில் பஸ் டிரைவர் மீது' which is fine
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1943. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+09:06:08 RN-966 FIXED - posts with the corrected text: சென்னை புதுவண்ணாரப்பேட்டையில் பஸ் டிரைவரை தாக்கிய வாலிபர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft names the victim's mother's age (41 வயது பெண்) and the article's reporting approach is fine, but the reel_script and caption identify the complainant's role as a parent is acceptable; however, the caption and slides state 'போக்சோ' case details that are fine — the main issue: the draft does not name the victim, so no name violation exists
+  The caption describes the complainant as 'அம்பத்தூர் பகுதியைச் சேர்ந்த 41 வயது பெண்' and the reel/slides say 'நடவடிக்கை' etc.; no new invented facts found in those parts
+  The caption states 'பாதுகாப்பில் பெற்றோர் கவனமாக இருங்கள்' which is an added recommendation not in the article
+  The caption says the accused was 'மதுபோதையில் இருந்த முதியவரை போலீசார் பிடித்து விசாரித்தனர்' — the article says he was intoxicated per the complaint, not that police found him intoxicated, a mismatch of cause/attribution
+  The date 'டிசம்பர் 29ஆம் தேதி' is given in reel_script as the day the girl was playing, consistent with article (நேற்று டிச.29), but the caption presents the 2026 year in the 'நாள்' line, which the article does not state
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft names the victim's mother's age (41 வயது பெண்) and the article's reporting approach is fine, but the reel_script and caption identify the complainant's role as a parent is acceptable; however, the caption and slides state 'போக்சோ' case details that are fine — the main issue: the draft does not name the victim, so no name violation exists
+  fact-check: The caption describes the complainant as 'அம்பத்தூர் பகுதியைச் சேர்ந்த 41 வயது பெண்' and the reel/slides say 'நடவடிக்கை' etc.; no new invented facts found in those parts
+  fact-check: The caption states 'பாதுகாப்பில் பெற்றோர் கவனமாக இருங்கள்' which is an added recommendation not in the article
+  fact-check: The caption says the accused was 'மதுபோதையில் இருந்த முதியவரை போலீசார் பிடித்து விசாரித்தனர்' — the article says he was intoxicated per the complaint, not that police found him intoxicated, a mismatch of cause/attribution
+  fact-check: The date 'டிசம்பர் 29ஆம் தேதி' is given in reel_script as the day the girl was playing, consistent with article (நேற்று டிச.29), but the caption presents the 2026 year in the 'நாள்' line, which the article does not state
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 9 problems
+  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
+  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
+  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
+  stray Tamil sign 'ா' after 'ு' in «்பத்துாரில»
+  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
+  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
+  stray Tamil sign 'ா' after 'ு' in «்பத்துார் »
+  stray Tamil sign 'ா' after 'ு' in «்பத்துார்,»
+  stray Tamil sign 'ா' after 'ு' in «்பத்துார்,»
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (1s)
-factcheck by groq/openai/gpt-oss-120b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script describes the victim's child-related details only loosely, but the draft's slides_spec and caption do not name the victim, so no name is exposed; however, the article does not name the 41-year-old complainant's relationship as mother in the draft text, and the draft's caption states the complainant is 'அதே பகுதியில் வசிக்கும்' accused, which is consistent; no name problems found.
+  The caption's English line 'Ambattur man arrested for assaulting girl, POCSO case | Chennai news' is an unnecessary addition not from the article, but it is an English summary of the arrest and POCSO case, consistent with article facts.
+  The reel_script states the 68-year-old was arrested and jailed but says the incident happened on 'டிசம்பர் 29ஆம் தேதி' - the article says the child was playing 'நேற்று (டிச.,29)' relative to the complaint, so this matches; no date mismatch found.
+  The caption says the accused was 'மதுபோதையில் அத்துமீறியதாகக் கூறப்பட்டுள்ளது' and the reel_script says 'அந்த முதியவர் மதுபோதையில் இருந்ததாகப் புகாரில் கூறப்பட்டுள்ளது' - both are attributed to the complaint, consistent with the article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script describes the victim's child-related details only loosely, but the draft's slides_spec and caption do not name the victim, so no name is exposed; however, the article does not name the 41-year-old complainant's relationship as mother in the draft text, and the draft's caption states the complainant is 'அதே பகுதியில் வசிக்கும்' accused, which is consistent; no name problems found.
+  fact-check: The caption's English line 'Ambattur man arrested for assaulting girl, POCSO case | Chennai news' is an unnecessary addition not from the article, but it is an English summary of the arrest and POCSO case, consistent with article facts.
+  fact-check: The reel_script states the 68-year-old was arrested and jailed but says the incident happened on 'டிசம்பர் 29ஆம் தேதி' - the article says the child was playing 'நேற்று (டிச.,29)' relative to the complaint, so this matches; no date mismatch found.
+  fact-check: The caption says the accused was 'மதுபோதையில் அத்துமீறியதாகக் கூறப்பட்டுள்ளது' and the reel_script says 'அந்த முதியவர் மதுபோதையில் இருந்ததாகப் புகாரில் கூறப்பட்டுள்ளது' - both are attributed to the complaint, consistent with the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (4s)
-proofread rejected (3 problems)
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-05:06:34 RN-962 FIXED - posts with the corrected text: ஹோட்டல், விடுதிகளில் போதைப் பொருள் பதுக்கல்: போலீசார் அதிரடி சோதனை
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1943. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+09:06:39 RN-967 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The reel_script describes the victim's child-related details only loosely, but the draft's slides_spec and caption do not name the victim, so no nam
