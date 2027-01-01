@@ -1,14 +1,9 @@
-writing [N]: முன்விரோதம் காரணமாக இளைஞர் குத்திக்கொலை: 2 பேர் கைது
-writing [N]: தொழிலதிபர் வீட்டில் ரூ.70 லட்சம் மதிப்புள்ள நகை-பணம் கொள்ளை:
+writing [N]: ஜிஎஸ்டி அதிகாரிகள் எனக்கூறி ரூ. 4 லட்சம் மின்வயா்கள் பறிப்பு
+writing [N]: சென்னையில் பள்ளி விளையாட்டு மைதானத்தில் வாலிபர் உடல் மீட்பு:
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,159 +14,145 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+writing [N]: பைக் ‘ஆர்.சி., புக்’ அடமானம் வைத்த தகராறு புத்தாண்டு தினத்தி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok gemini/gemini-3-flash-preview (9s)
+ok gemini/gemini-3-flash-preview (10s)
 attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இது தொடர்பாக 2 பேரை போலீசார் கைது செய்துள்ளனர்..முன்விரோதம்ச'); 3 ('இதையடுத்து இன்று (வெள்ளிக்கிழமை) அதிகாலை அங்கு வந்த ஆகாஷ் மற'); 2 ('இதில் படுகாயமடைந்த ஸ்டீபன் ரத்த வெள்ளத்தில் சரிந்து பரிதாபமா'); 2 ('மேலும், இது குறித்து வழக்குப் பதிவு செய்த போலீசார், கொலையில்'); 2 ('முன்விரோதம் காரணமாக இளைஞர் குத்திக்கொலை: 2 பேர் கைது')
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3.6-flash (18s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/qwen/qwen3.8-27b (4s)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 2 problems
+  Name 'சேத்தன் சீர்வி' used in draft is not present in the article (article names 'சேத்தன் சீா்வி')
+  Slide 2 line 1 is incomplete/ungrammatical: 'ராகேஷ்குமாரை மிரட்டி ரூ.4 லட்சம் மதிப்புள்ள' lacks a noun
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Name 'சேத்தன் சீர்வி' used in draft is not present in the article (article names 'சேத்தன் சீா்வி')
+  fact-check: Slide 2 line 1 is incomplete/ungrammatical: 'ராகேஷ்குமாரை மிரட்டி ரூ.4 லட்சம் மதிப்புள்ள' lacks a noun
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  Reel script says the stolen items were recovered from the accused's hands ('அக்ஷய் ஜெயின் கையில் இருந்த' - 'in Akshay Jain's hand'); the article only says items were recovered from him, which is a minor wording shift but reads as a different physical detail.
-  Reel script says the police recovered items but omits the fact that the accused Akshay Jain was arrested by police from the CCTV investigation in the sense of the key fact is present; however the slides_spec 'கைது மற்றும்' title is a truncated, ungrammatical heading with no clear meaning.
-  Slides_spec line 'காமிரா காட்சி மூலம் கைது; பொருட்கள் மீட்கப்பட்டன' mixes the CCTV investigation and the arrest/recovery result into one line, combining two distinct facts.
-  Caption gives the accused's name as 'அக்ஷய் ஜெயனை' in one place but 'அக்ஷய் ஜெயின்' elsewhere; the name spelling is inconsistent with the article.
-  Caption says the stolen items were taken from the 'லாக்கரில்' without the article's specific detail; reel script says the key was a 'கள்ளச்சாவி' (duplicate key), which the article supports - no issue here, but the caption also says 'மர்ம நபர்' entered by opening the door, which is consistent.
-  Reel script states the theft occurred 'கடந்த 27ஆம் தேதி' and the caption repeats the date as the posting day label '🗓️ நாள்: 27ஆம் தேதி', conflating the incident date with the posting date, which the footer rules define as today's date, not a claim from the article.
-attempt 1 groq/qwen/qwen3.8-27b: 6 problems
-  fact-check: Reel script says the stolen items were recovered from the accused's hands ('அக்ஷய் ஜெயின் கையில் இருந்த' - 'in Akshay Jain's hand'); the article only says items were recovered from him, which is a minor wording shift but reads as a different physical detail.
-  fact-check: Reel script says the police recovered items but omits the fact that the accused Akshay Jain was arrested by police from the CCTV investigation in the sense of the key fact is present; however the slides_spec 'கைது மற்றும்' title is a truncated, ungrammatical heading with no clear meaning.
-  fact-check: Slides_spec line 'காமிரா காட்சி மூலம் கைது; பொருட்கள் மீட்கப்பட்டன' mixes the CCTV investigation and the arrest/recovery result into one line, combining two distinct facts.
-  fact-check: Caption gives the accused's name as 'அக்ஷய் ஜெயனை' in one place but 'அக்ஷய் ஜெயின்' elsewhere; the name spelling is inconsistent with the article.
-  fact-check: Caption says the stolen items were taken from the 'லாக்கரில்' without the article's specific detail; reel script says the key was a 'கள்ளச்சாவி' (duplicate key), which the article supports - no issue here, but the caption also says 'மர்ம நபர்' entered by opening the door, which is consistent.
-  fact-check: Reel script states the theft occurred 'கடந்த 27ஆம் தேதி' and the caption repeats the date as the posting day label '🗓️ நாள்: 27ஆம் தேதி', conflating the incident date with the posting date, which the footer rules define as today's date, not a claim from the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('சென்னை பூக்கடை கந்தப்பா நாயகன் தெருவைச் சோ்ந்தவா் ராகேஷ்கும')
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('இதையடுத்து இன்று (வெள்ளிக்கிழமை) அதிகாலை அங்கு வந்த ஆகாஷ் மற')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('கடந்த 18ம் தேதி, அந்த பெண்ணை திருமணம் செய்வதற்காக, வேலூர் அழ')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft says the accused Akshay Jain is the businessman's friend's son, which the article says; but the slides_spec 'வீட்டு உரிமையாளர் அபய்குமார் பெய்த்' is fine. However, the reel_script says 'அவர் தொழிலதிபரின் நண்பர் மகன்' correctly, so no issue there.
-  The caption says 'ஆன்லைன் சூதாட்டத்தில் பணத்தை இழந்ததால்' and 'அவரிடமிருந்து நகை, பணம் மீட்கப்பட்டன' — consistent with the article.
-  The caption's English hashtag/footer line is outside scope.
-  The reel_script states the suspect entered after opening the door ('கதவைத் திறந்து மர்ம நபர் உள்ளே நுழைந்தார்') and the article does not say he entered by a specific method beyond 'கதவைத் திறந்து' — this matches the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft says the accused Akshay Jain is the businessman's friend's son, which the article says; but the slides_spec 'வீட்டு உரிமையாளர் அபய்குமார் பெய்த்' is fine. However, the reel_script says 'அவர் தொழிலதிபரின் நண்பர் மகன்' correctly, so no issue there.
-  fact-check: The caption says 'ஆன்லைன் சூதாட்டத்தில் பணத்தை இழந்ததால்' and 'அவரிடமிருந்து நகை, பணம் மீட்கப்பட்டன' — consistent with the article.
-  fact-check: The caption's English hashtag/footer line is outside scope.
-  fact-check: The reel_script states the suspect entered after opening the door ('கதவைத் திறந்து மர்ம நபர் உள்ளே நுழைந்தார்') and the article does not say he entered by a specific method beyond 'கதவைத் திறந்து' — this matches the article.
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The caption's 'நேரம்' line says 'இன்று வெள்ளிக்கிழமை அதிகாலை' as the time of the incident, which matches the article, so no issue there; however the reel_script and caption both name the victim's relative 'மாமா முத்து' and the 'Stephen' name is fine, so the actual problems are: the caption adds 'ஸ்டீபன் என்கிற வெங்கடேஷ்' as a 19-year-old victim described as 'இளைஞர்' while the article's age applies to the victim (acceptable), and the reel_script omits that the victim was found dead in the sense of the body being sent to Stanley hospital for postmortem (not a major omission)
-  The slides_spec line 'ஸ்டீபனின் உடல் பிரேத பரிசோதனைக்கு அனுப்பப்பட்டது' is accurate, but the reel_script says 'ரத்த வெள்ளத்தில் உயிரிழந்தார்' and omits 'பரபரப்பு' consistency only minor; the caption's 'மறைத்து வைத்திருந்த கத்தியால் ஸ்டீபனைக் குத்திவிட்டுத் தப்பியோடினர்' is consistent
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The caption's 'நேரம்' line says 'இன்று வெள்ளிக்கிழமை அதிகாலை' as the time of the incident, which matches the article, so no issue there; however the reel_script and caption both name the victim's relative 'மாமா முத்து' and the 'Stephen' name is fine, so the actual problems are: the caption adds 'ஸ்டீபன் என்கிற வெங்கடேஷ்' as a 19-year-old victim described as 'இளைஞர்' while the article's age applies to the victim (acceptable), and the reel_script omits that the victim was found dead in the sense of the body being sent to Stanley hospital for postmortem (not a major omission)
-  fact-check: The slides_spec line 'ஸ்டீபனின் உடல் பிரேத பரிசோதனைக்கு அனுப்பப்பட்டது' is accurate, but the reel_script says 'ரத்த வெள்ளத்தில் உயிரிழந்தார்' and omits 'பரபரப்பு' consistency only minor; the caption's 'மறைத்து வைத்திருந்த கத்தியால் ஸ்டீபனைக் குத்திவிட்டுத் தப்பியோடினர்' is consistent
-ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1202. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says the thief was 'a mysterious person' (மர்ம நபர்) who entered and stole, while the article states the person was identified as Akshay Jain via CCTV; this is a minor framing, not an error, so none here.
-  reel_script states the burglar entered 'through the door' and the article says the door was opened by a fake key; the draft omits that it was the key method in the first part, which is acceptable.
-  The reel_script and caption name the accused 'Akshay Jain' (28) and state he is the 'friend's son' of Abhaykumar Paith; the article says the accused is the son of Abhaykumar's friend, which matches.
-  The slides_spec line 'கள்ளச்சாவி மூலம் வீட்டைத் திறந்த அக்ஷய் ஜெயின் (28) கைது' and the caption's 'ஒப்புக்கொண்ட அக்ஷய் ஜெயின் கைது செய்யப்பட்டார்' are consistent with the article.
-  The caption's stated value placement is slightly inaccurate: it says 'ரூ.70 லட்சம் மதிப்புள்ள 50 சவரன் தங்க, வைர நகைகள், 20 கிலோ வெள்ளிப் பொருட்கள் மற்றும் ரூ.10 லட்சம் பணம்', attaching the Rs 70 lakh value to the gold/diamond jewellery alone, whereas the article gives Rs 70 lakh as the total value of the jewellery, silver and cash combined.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says the thief was 'a mysterious person' (மர்ம நபர்) who entered and stole, while the article states the person was identified as Akshay Jain via CCTV; this is a minor framing, not an error, so none here.
-  fact-check: reel_script states the burglar entered 'through the door' and the article says the door was opened by a fake key; the draft omits that it was the key method in the first part, which is acceptable.
-  fact-check: The reel_script and caption name the accused 'Akshay Jain' (28) and state he is the 'friend's son' of Abhaykumar Paith; the article says the accused is the son of Abhaykumar's friend, which matches.
-  fact-check: The slides_spec line 'கள்ளச்சாவி மூலம் வீட்டைத் திறந்த அக்ஷய் ஜெயின் (28) கைது' and the caption's 'ஒப்புக்கொண்ட அக்ஷய் ஜெயின் கைது செய்யப்பட்டார்' are consistent with the article.
-  fact-check: The caption's stated value placement is slightly inaccurate: it says 'ரூ.70 லட்சம் மதிப்புள்ள 50 சவரன் தங்க, வைர நகைகள், 20 கிலோ வெள்ளிப் பொருட்கள் மற்றும் ரூ.10 லட்சம் பணம்', attaching the Rs 70 lakh value to the gold/diamond jewellery alone, whereas the article gives Rs 70 lakh as the total value of the jewellery, silver and cash combined.
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+real photo step skipped for 'Young man's body found in school playgro': real photos switched off
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('இதையடுத்து இன்று (வெள்ளிக்கிழமை) அதிகாலை அங்கு வந்த ஆகாஷ் மற')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+  hl1 (the first headline on screen) must name the place 'பூக்கடை', e.g. 'பூக்கடை: ...' or 'பூக்கடை-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the businessman's house was robbed while the family was in Puducherry, but the article says the businessman was away; this matches. However, the reel_script says the businessman's house theft was reported by complaint and the accused was Akshay Jain, who is the son of the businessman's friend - the reel_script omits this relationship, which is an important fact but not a clear error.
-  The reel_script states the 'மர்ம நபர்' entered and took items, but the caption and reel_script say the theft involved 'லாக்கரில் இருந்த' items; the article says 'லாக்கரில் இருந்த ரூ.70 லட்சம் மதிப்பிலான' items, and the draft's reel_script says 'மொத்த மதிப்பு ரூ.70 லட்சம்' which is consistent, so no error there.
-  The slides_spec line 'லாக்கரில் இருந்த ரூ.10 லட்சம் பணமும் திருட்டு' places the Rs 10 lakh cash in the locker, which the article also states, so this is consistent.
-  The slides_spec 'கைது செய்தது யார்?' slide lists the arrested person's role as 'கள்ளச்சாவி மூலம் வீட்டைத் திறந்த அக்ஷய் ஜெயின்' which is supported by the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the businessman's house was robbed while the family was in Puducherry, but the article says the businessman was away; this matches. However, the reel_script says the businessman's house theft was reported by complaint and the accused was Akshay Jain, who is the son of the businessman's friend - the reel_script omits this relationship, which is an important fact but not a clear error.
-  fact-check: The reel_script states the 'மர்ம நபர்' entered and took items, but the caption and reel_script say the theft involved 'லாக்கரில் இருந்த' items; the article says 'லாக்கரில் இருந்த ரூ.70 லட்சம் மதிப்பிலான' items, and the draft's reel_script says 'மொத்த மதிப்பு ரூ.70 லட்சம்' which is consistent, so no error there.
-  fact-check: The slides_spec line 'லாக்கரில் இருந்த ரூ.10 லட்சம் பணமும் திருட்டு' places the Rs 10 lakh cash in the locker, which the article also states, so this is consistent.
-  fact-check: The slides_spec 'கைது செய்தது யார்?' slide lists the arrested person's role as 'கள்ளச்சாவி மூலம் வீட்டைத் திறந்த அக்ஷய் ஜெயின்' which is supported by the article.
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Rs 70 lakh jewellery and cash stolen fro': real photos switched off
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match: True The photo shows Indian police officers cordoning off a school playground area, which aligns with an active crime scene i
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Rs 70 lakh jewellery and cash stolen fro'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2105","first":"RN-992"}
+images made: 2 for 'Young man's body found in school playgro'
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Missing key fact: The reel_script does not mention that the victim's friend Akash (ஆகாஷ்) is identified as one of the perpetrators, which is a crucial detail in the article's conclusion.
+  Missing key fact: The reel_script omits the specific cause of the dispute (that the victim bought the friend's bike RC book and pawned it without returning it), only stating a dispute arose over the RC book.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Missing key fact: The reel_script does not mention that the victim's friend Akash (ஆகாஷ்) is identified as one of the perpetrators, which is a crucial detail in the article's conclusion.
+  fact-check: Missing key fact: The reel_script omits the specific cause of the dispute (that the victim bought the friend's bike RC book and pawned it without returning it), only stating a dispute arose over the RC book.
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0104","first":"RN-994"}
 posting job started at once
-real photo step skipped for 'Youth stabbed to death over old enmity i': real photos switched off
+real photo step skipped for 'Two men posing as GST officials seized R': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Youth stabbed to death over old enmity i'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2105","first":"RN-993"}
+images made: 2 for 'Two men posing as GST officials seized R'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('கடந்த 18ம் தேதி, அந்த பெண்ணை திருமணம் செய்வதற்காக, வேலூர் அழ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0104","first":"RN-995"}
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Youth stabbed to death in Thandaiyarpett': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Youth stabbed to death in Thandaiyarpett'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0105","first":"RN-996"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/jewelry-and-cash-worth-rs70-lakh-stolen-from-businessmans-house-young-man-arrested
-manual link added: https://www.dailythanthi.com/news/tamilnadu/youth-stabbed-to-death-due-to-prior-enmity-2-arrested
-candidate filter: collected=2
-to write: 2 Chennai district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Chennai; time left 79 min
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/youth-stabbed-to
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/jewelry-and-cash
+manual link added: https://www.dinamani.com/all-editions/edition-chennai/chennai/2027/Jan/01/rs-4-lakh-in-cash-seized-by-individuals-posing-as-gst-officials-2-arrested
+manual link added: https://www.dailythanthi.com/news/tamilnadu/body-of-a-young-man-recovered-from-a-school-playground-in-chennai-was-it-murder-police-investigating
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/bike-rc-book-mortgage-dispute-youth-stabbing-on-new-year-s-day-friend-hate/4419467
+candidate filter: collected=3
+to write: 3 Chennai district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Chennai; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/body-of-a-young-
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-chennai/chenna
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Chennai district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Chennai district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
